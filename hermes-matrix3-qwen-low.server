@@ -1,0 +1,796 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-12-28 13:41:27,598 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/settings.json
+2026-12-28 13:41:27,598 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: server.port: 8000 -> 18217
+2026-12-28 13:41:27,599 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: model.model_dirs: [] -> ['/Users/tylermclean/.omlx/models']
+2026-12-28 13:41:27,599 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: model.model_dir: None -> '/Users/tylermclean/.omlx/models'
+2026-12-28 13:41:27,599 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: scheduler.max_concurrent_requests: 8 -> 1
+INFO:     Uvicorn running on http://127.0.0.1:18217 (Press CTRL+C to quit)
+2026-12-28 13:41:27,968 - omlx.scheduler - INFO - ChunkedKVCache patch: methods already present upstream, skipped: size
+2026-12-28 13:41:28,422 - omlx.server - INFO - Headless mode: serving the API without the web UI
+2026-12-28 13:41:28,429 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/settings.json
+2026-12-28 13:41:28,429 - omlx.server - INFO - Generated and saved new auth secret key
+2026-12-28 13:41:28,429 - omlx.server - INFO - CORS origins: ['*']
+2026-12-28 13:41:28,429 - omlx.model_settings - INFO - Loaded settings for 1 models
+2026-12-28 13:41:28,446 - omlx.model_discovery - INFO - Treating HF cache model as MLX-compatible speculative-decoding helper: incoai/Qwen4-35B-A3B-DFlash2
+2026-12-28 13:41:28,446 - omlx.model_discovery - INFO - Model type 'qwen3' has both embedding and LLM variants, but architecture ['DFlash2DraftModel'] is not an embedding architecture — treating as LLM
+2026-12-28 13:41:28,446 - omlx.model_discovery - INFO - Discovered model: incoai--Qwen4-35B-A3B-DFlash2 (type: llm, engine: batched, size: 0.77GB)
+2026-12-28 13:41:28,447 - omlx.model_discovery - INFO - Treating HF cache model as MLX-compatible speculative-decoding helper: meta-models/Muse-Glimmer-1.5-30B-assistant
+2026-12-28 13:41:28,447 - omlx.model_discovery - INFO - Model type 'qwen3' has both embedding and LLM variants, but architecture ['DFlash2DraftModel'] is not an embedding architecture — treating as LLM
+2026-12-28 13:41:28,447 - omlx.model_discovery - INFO - Discovered model: meta-models--Muse-Glimmer-1.5-30B-assistant (type: llm, engine: batched, size: 5.42GB)
+2026-12-28 13:41:28,457 - omlx.model_discovery - INFO - Discovered model: mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit (type: vlm, engine: vlm, size: 19.08GB, text-only: 15.32GB)
+2026-12-28 13:41:28,458 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen3-Coder-Next-4bit (type: llm, engine: batched, size: 43.85GB)
+2026-12-28 13:41:28,470 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen3.8-27B-8bit (type: vlm, engine: vlm, size: 28.85GB, text-only: 27.95GB)
+2026-12-28 13:41:28,482 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-6bit-text (type: llm, engine: vlm, size: 44.14GB)
+2026-12-28 13:41:28,484 - omlx.model_discovery - INFO - qwen4_moe detected as mlx-vlm native text model
+2026-12-28 13:41:28,486 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-8bit (type: vlm, engine: vlm, size: 58.56GB, text-only: 57.69GB)
+2026-12-28 13:41:28,488 - omlx.model_discovery - INFO - qwen4_moe detected as mlx-vlm native text model
+2026-12-28 13:41:28,490 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-Uncensored-v2-MLX-8bit (type: vlm, engine: vlm, size: 60.24GB, text-only: 59.36GB)
+2026-12-28 13:41:28,856 - omlx.model_discovery - INFO - Discovered GGUF model: Qwen4-35B-A3B-UD-Q4_K_M (qwen4_exp, /Users/tylermclean/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf)
+2026-12-28 13:41:28,857 - omlx.engine_pool - INFO - Pinned model: mlx-community--Qwen4-35B-A3B-6bit-text
+2026-12-28 13:41:28,857 - omlx.engine_pool - INFO - Discovered 9 models
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 64}
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen3-Coder-Next-4bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 40}
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen3.8-27B-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen4-35B-A3B-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen4-35B-A3B-Uncensored-v2-MLX-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20, 'mtp_enabled': True}
+2026-12-28 13:41:28,861 - omlx.engine_pool - INFO - Applied initial settings for Qwen4-35B-A3B-UD-Q4_K_M: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 13:41:28,863 - omlx.server - INFO - Server initialized with 9 models
+2026-12-28 13:41:28,863 - omlx.server - INFO - Default model: incoai--Qwen4-35B-A3B-DFlash2
+2026-12-28 13:41:28,863 - omlx.server - INFO - Memory guard tier: balanced (guard on)
+2026-12-28 13:41:28,863 - omlx.server - INFO - Default max tokens: 32768
+2026-12-28 13:41:28,863 - omlx.server - INFO - HF Downloader initialized
+2026-12-28 13:41:28,882 - omlx.server - INFO - ModelScope Downloader initialized
+2026-12-28 13:41:28,887 - omlx.server - INFO - oQ Quantizer initialized
+2026-12-28 13:41:28,887 - omlx.server - INFO - HF Uploader initialized
+INFO:     Started server process [25975]
+INFO:     Waiting for application startup.
+2026-12-28 13:41:28,902 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/settings.json
+2026-12-28 13:41:28,902 - omlx.server - INFO - Auto-detected server aliases: ['localhost', '127.0.0.1', 'TylersMacStudio.home.arpa', 'TylersMacStudio.home.arpa.local', 'tylersmacstudio.home.arpa', '192.168.1.226', '192.168.1.234']
+2026-12-28 13:41:28,917 - omlx.process_memory_enforcer - WARNING - Metal cap (77.8GB, Apple max_recommended_working_set_size) is below the oMLX memory ceiling (88.3GB); leaving Apple's default Metal cap active because iogpu.wired_limit_mb is unset. Raise it with: sudo sysctl iogpu.wired_limit_mb=90439
+2026-12-28 13:41:28,917 - omlx.process_memory_enforcer - INFO - Process memory enforcer started (tier=balanced, ceiling=74.7GB, interval=1.0s)
+2026-12-28 13:41:28,922 - omlx.engine_pool - INFO - Preloading pinned model: mlx-community--Qwen4-35B-A3B-6bit-text
+2026-12-28 13:41:28,925 - omlx.engine_pool - INFO - Loading model: mlx-community--Qwen4-35B-A3B-6bit-text
+INFO:     Application startup complete.
+2026-12-28 13:41:28,927 - omlx.utils.model_loading - INFO - M5 sorted gather_qmm reroute installed (issue #2267)
+2026-12-28 13:41:28,939 - omlx.patches.mlx_vlm_qwen4_exp_compat - INFO - Qwen4-Exp mlx-vlm compatibility patch applied
+2026-12-28 13:41:28,939 - omlx.utils.model_loading - INFO - Qwen4-Exp mlx-vlm compatibility patch applied for /Users/tylermclean/.cache/huggingface/hub/models--mlx-community--Qwen4-35B-A3B-6bit-text/snapshots/fecea25b27ab18ee40217e20f1e5277ec10cf472
+2026-12-28 13:41:28,940 - omlx.patches.mlx_vlm_qwen4_exp_compat - INFO - Qwen4-Exp PLE mode for /Users/tylermclean/.cache/huggingface/hub/models--mlx-community--Qwen4-35B-A3B-6bit-text/snapshots/fecea25b27ab18ee40217e20f1e5277ec10cf472: resident
+2026-12-28 13:41:28,983 - omlx.engine.vlm - INFO - qwen4_moe pre-quantization sanitize active for fecea25b27ab18ee40217e20f1e5277ec10cf472
+2026-12-28 13:41:29,132 - mlx_vlm.models.qwen4_exp.qwen4_exp - INFO - Enabled Qwen4-Exp hyper-connection optimizations: 80 exact hybrid projection pairs, 81 compiled decode paths
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+2026-12-28 13:41:36,121 - omlx.patches.qwen35_moe_gate_up - INFO - MoE gate+up fusion applied: 40 layers
+2026-12-28 13:41:36,128 - omlx.engine.vlm - INFO - Vision feature cache enabled (SSD: /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/cache/vision_features)
+2026-12-28 13:41:36,671 - omlx.scheduler - INFO - Loaded 1 additional EOS token(s) from generation_config.json: {248044}
+2026-12-28 13:41:36,672 - omlx.scheduler - INFO - Paged cache block_size=256 set to 8192 for the model's cache layers
+2026-12-28 13:41:36,673 - omlx.scheduler - INFO - Decode KV cache materialization interval set to 256 row steps
+2026-12-28 13:41:36,673 - omlx.memory_monitor - INFO - MemoryMonitor initialized (estimator-only, eviction disabled)
+2026-12-28 13:41:36,683 - omlx.memory_monitor - INFO - Model info set: 40 layers (10 KVCache), 2 KV heads, 16 Q heads, 256 head_dim. Estimated memory per 64-token block: 1.42 MB, KV override 22.73 KB/tok
+2026-12-28 13:41:36,683 - omlx.scheduler - INFO - paged SSD-only mode: max_blocks=100000, block_size=8192 tokens
+2026-12-28 13:41:36,683 - omlx.cache.paged_cache - INFO - PagedCacheManager initialized: block_size=8192, initial_blocks=256, max_blocks=100000, max_tokens=819200000
+2026-12-28 13:41:36,684 - omlx.cache.paged_ssd_cache - INFO - Scanning SSD cache directory: /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/cache
+2026-12-28 13:41:36,684 - omlx.cache.paged_ssd_cache - INFO - SSD cache scan complete: scanned=0, indexed=0, errors=0, total_size=0 B, gdn_sidecars=0
+2026-12-28 13:41:36,684 - omlx.cache.paged_ssd_cache - INFO - PagedSSDCacheManager initialized: dir=/Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/cache, max_size=141.28 GB, auto_size=True, existing_files=0, disk_free=282.56 GB, cache_used=0 B, incompatible_files=0
+2026-12-28 13:41:36,684 - omlx.cache.paged_cache - INFO - paged SSD cache manager connected to PagedCacheManager
+2026-12-28 13:41:36,685 - omlx.scheduler - INFO - paged SSD cache enabled: cache_dir=/Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/cache, max_size=141.28 GB, block_size=8192 tokens
+2026-12-28 13:41:36,685 - omlx.scheduler - INFO - paged SSD cache enabled: /Users/tylermclean/local-llm/omlx-hermes-matrix3-qwen-low/cache, block_size=8192, max_blocks=100000
+2026-12-28 13:41:36,686 - omlx.engine_core - INFO - Engine started
+2026-12-28 13:41:36,686 - omlx.patches.sdpa256_attention - INFO - sdpa256 attention patch applied (head_dim=256 prefill, kv_len>=8192, always force bounded for qualifying calls (#2025))
+2026-12-28 13:41:36,686 - omlx.patches.qwen35_fa256_attention - INFO - Qwen FA-256 steel patch skipped: NAX GPU, MLX native fused SDPA is faster
+2026-12-28 13:41:36,687 - omlx.patches.qwen35_gdn_prework - INFO - mlx-vlm Qwen3.5 GDN q/k normalization follows mlx-lm normalize_qk
+2026-12-28 13:41:36,687 - omlx.patches.qwen35_gdn_verify_fused - INFO - GDN verify replay commit patch applied
+2026-12-28 13:41:36,687 - omlx.patches.qwen35_gdn_prework - INFO - Qwen fused GDN prework patch applied
+2026-12-28 13:41:36,897 - omlx.patches.qwen35_verify_sdpa_split - INFO - Qwen3.5/3.6 verify-width causal vector attention patch applied
+2026-12-28 13:41:36,898 - omlx.patches.qwen35_gdn_chunked - INFO - Qwen3.5/3.6 GDN prefill kernel patch applied (Metal, impl=pipelined, min_t=64)
+2026-12-28 13:41:36,900 - omlx.patches.qwen35_q4_mlp - INFO - Qwen quantized MLP prefill patch applied (variant=8, min_tokens=2048, q8_min_tokens=16384)
+2026-12-28 13:41:36,903 - omlx.patches.qwen35_moe_router - INFO - Qwen MoE fused router top-k patch applied
+2026-12-28 13:41:36,905 - omlx.patches.qwen35_moe_routed_decode - INFO - Qwen MoE fused routed-expert decode patch applied
+2026-12-28 13:41:36,906 - omlx.patches.qwen35_moe_weighted_sum - INFO - Qwen3.5/3.6 MoE weighted-sum patch applied (min_tokens=1024)
+2026-12-28 13:41:36,906 - omlx.patches.qwen35_ragged_decode - INFO - qwen3_5 ragged decode threadgroup fallback patch applied
+2026-12-28 13:41:36,906 - omlx.patches.qwen35_padded_row_attention - INFO - qwen3_5 padded-row attention patch applied
+2026-12-28 13:41:36,906 - omlx.patches.qwen35_deferred_realign - INFO - qwen3_5 deferred ragged-rollback realignment patch applied
+2026-12-28 13:41:36,914 - omlx.cache.paged_ssd_cache - INFO - PagedSSDCacheManager updated layer cache signature (40 layers, 2 unique types, turboquant_kv_bits=None, cachelist_subtypes=no, numerics=gdn-qk-norm-2)
+2026-12-28 13:41:36,954 - omlx.engine.vlm - INFO - VLM tool calling enabled: parser=qwen3_coder
+2026-12-28 13:41:36,956 - omlx.engine.vlm - INFO - VLMBatchedEngine loaded: /Users/tylermclean/.cache/huggingface/hub/models--mlx-community--Qwen4-35B-A3B-6bit-text/snapshots/fecea25b27ab18ee40217e20f1e5277ec10cf472
+2026-12-28 13:41:36,958 - omlx.engine_pool - INFO - Loaded model: mlx-community--Qwen4-35B-A3B-6bit-text (actual: 42.55GB, local estimate: 44.14GB, full model: 44.14GB, total: 44.14GB)
+2026-12-28 13:41:36,975 - omlx.scheduler - INFO - Enabled boundary cache snapshots for stateful non-sliceable cache layers
+2026-12-28 13:41:37,857 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 4811 tokens across 10 caches
+2026-12-28 13:41:37,858 - omlx.scheduler - INFO - Prefill lm_head skip enabled: chunk logits are discarded, vocabulary projection deferred to first decode step.
+2026-12-28 13:41:37,877 - omlx.patches.qwen35_gdn_prework - INFO - Qwen4 fused GDN prefill prework and norm-gate engaged
+2026-12-28 13:41:38,488 - omlx.scheduler - INFO - Reserved prefill capacity for 4811 tokens across 10 caches (+0.16GB)
+2026-12-28 13:41:38,525 - omlx.patches.qwen35_gdn_prework - INFO - Qwen4 fused B1/T1 GDN decode prework and norm-gate engaged
+2026-12-28 13:41:38,528 - omlx.patches.qwen35_moe_routed_decode - INFO - Qwen MoE fused routed-expert decode engaged
+2026-12-28 13:41:46,442 - omlx.scheduler - INFO - Using boundary cache snapshot for c47cd2f5-9b37-43a0-b457-c5b5ec0051f1: storing 4807/6138 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:41:46,443 - omlx.scheduler - INFO - Cache phase timings: cleanup_finished_sync=3.6ms/1, prefix_cache_lookup=0.2ms/1, store_cache_main_boundary=2.3ms/1, store_cache_main_collect=0.0ms/1, store_cache_main_dispatch=0.6ms/1
+2026-12-28 13:41:46,445 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1327 tokens in 9.47s (168.4 tok/s), prompt: 4811, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.59s, stream_visible_ttft=1.72s
+2026-12-28 13:41:46,899 - omlx.scheduler - INFO - Prefix cache restore for 3b1d2b99-1595-4a8c-8f25-a0512e9b652a: source=paged cached=4807 suffix=1414 blocks=1 lookup=0.254ms reconstruct=6.216ms promote=True
+2026-12-28 13:41:46,901 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 6221 tokens across 10 caches
+2026-12-28 13:41:46,921 - omlx.scheduler - INFO - Reserved prefill capacity for 6221 tokens across 10 caches (+0.23GB)
+2026-12-28 13:41:51,689 - omlx.scheduler - INFO - Using boundary cache snapshot for 3b1d2b99-1595-4a8c-8f25-a0512e9b652a: storing 6217/6999 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:41:51,689 - omlx.scheduler - INFO - Cache phase timings: cleanup_finished_sync=6.6ms/2, prefix_cache_lookup=0.5ms/2, prefix_cache_reconstruct=6.2ms/1, store_cache_main_boundary=4.5ms/2, store_cache_main_collect=0.0ms/2, store_cache_main_dispatch=0.7ms/2, store_cache_worker_sync=0.2ms/1
+2026-12-28 13:41:51,691 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 778 tokens in 4.82s (172.9 tok/s), prompt: 6221, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:41:52,096 - omlx.scheduler - INFO - Prefix cache restore for 7a9222e8-1271-46c8-b4ed-8be7bf4dd76a: source=paged cached=6217 suffix=2310 blocks=1 lookup=0.471ms reconstruct=7.676ms promote=True
+2026-12-28 13:41:52,098 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 8527 tokens across 10 caches
+2026-12-28 13:41:52,129 - omlx.scheduler - INFO - Reserved prefill capacity for 8527 tokens across 10 caches (+0.38GB)
+2026-12-28 13:42:03,799 - omlx.scheduler - INFO - Using boundary cache snapshot for 7a9222e8-1271-46c8-b4ed-8be7bf4dd76a: storing 8523/10463 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:42:03,799 - omlx.scheduler - INFO - Cache phase timings: cleanup_finished_sync=9.2ms/3, prefix_cache_lookup=0.9ms/3, prefix_cache_reconstruct=13.9ms/2, store_cache_main_boundary=6.5ms/3, store_cache_main_collect=0.0ms/3, store_cache_main_dispatch=0.8ms/3, store_cache_worker_sync=0.3ms/2
+2026-12-28 13:42:03,802 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1936 tokens in 11.72s (171.5 tok/s), prompt: 8527, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.42s, stream_visible_ttft=0.43s
+2026-12-28 13:42:04,338 - omlx.scheduler - INFO - Prefix cache restore for fd81e1d9-d582-4061-bab8-41d934c7fab9: source=paged cached=8523 suffix=2032 blocks=2 lookup=0.510ms reconstruct=5.849ms promote=True
+2026-12-28 13:42:04,340 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 10555 tokens across 10 caches
+2026-12-28 13:42:04,382 - omlx.scheduler - INFO - Reserved prefill capacity for 10555 tokens across 10 caches (+0.33GB)
+2026-12-28 13:42:37,420 - omlx.scheduler - INFO - Using boundary cache snapshot for fd81e1d9-d582-4061-bab8-41d934c7fab9: storing 10551/16138 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:42:37,421 - omlx.scheduler - INFO - Cache phase timings: cleanup_finished_sync=11.3ms/4, prefix_cache_lookup=1.5ms/4, prefix_cache_reconstruct=19.7ms/3, store_cache_main_boundary=9.1ms/4, store_cache_main_collect=0.1ms/4, store_cache_main_dispatch=1.4ms/4, store_cache_worker_sync=0.3ms/3
+2026-12-28 13:42:37,437 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 5583 tokens in 33.11s (170.3 tok/s), prompt: 10555, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.33s
+2026-12-28 13:42:38,059 - omlx.scheduler - INFO - Prefix cache restore for 5c933300-d081-4a03-83e5-b235b1d6c811: source=paged cached=10551 suffix=5770 blocks=2 lookup=0.648ms reconstruct=7.501ms promote=True
+2026-12-28 13:42:38,060 - omlx.scheduler - INFO - prefix cache: request 5c933300-d081-4a03-83e5-b235b1d6c811 re-prefills 5770 of 16321 tokens (reused 10551); closest stored sequence fd81e1d9-d582-4061-bab8-41d934c7fab9 shares the first 10551 of 10551 comparable tokens before diverging
+2026-12-28 13:42:38,062 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 16321 tokens across 10 caches
+2026-12-28 13:42:38,101 - omlx.scheduler - INFO - Reserved prefill capacity for 16321 tokens across 10 caches (+0.28GB)
+2026-12-28 13:42:42,526 - omlx.scheduler - INFO - Using boundary cache snapshot for 5c933300-d081-4a03-83e5-b235b1d6c811: storing 16384/16946 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:42:42,527 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.1ms/1, boundary_capture_sync=1.1ms/1, boundary_snapshot_save=4.1ms/1, cleanup_finished_sync=13.3ms/5, prefix_cache_lookup=2.1ms/5, prefix_cache_reconstruct=27.2ms/4, store_cache_main_boundary=11.5ms/5, store_cache_main_collect=0.1ms/5, store_cache_main_dispatch=1.9ms/5, store_cache_worker_sync=0.4ms/4
+2026-12-28 13:42:42,532 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 625 tokens in 4.48s (166.3 tok/s), prompt: 16321, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.73s, stream_visible_ttft=0.73s
+2026-12-28 13:42:42,836 - omlx.scheduler - INFO - SSD prefetch for 4c5af781-c136-4308-bf14-23b5c7a7b0c0 started: 2 blocks, 0.35 GB
+2026-12-28 13:42:42,889 - omlx.scheduler - INFO - SSD prefetch for 4c5af781-c136-4308-bf14-23b5c7a7b0c0 done: 2/2 blocks, 0.35 GB in 0.1s (6875 MB/s)
+2026-12-28 13:42:42,895 - omlx.scheduler - INFO - Prefix cache restore for 4c5af781-c136-4308-bf14-23b5c7a7b0c0: source=paged cached=16384 suffix=1106 blocks=2 lookup=0.915ms reconstruct=5.130ms promote=True
+2026-12-28 13:42:42,898 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 17490 tokens across 10 caches
+2026-12-28 13:42:42,954 - omlx.scheduler - INFO - Reserved prefill capacity for 17490 tokens across 10 caches (+0.33GB)
+2026-12-28 13:42:54,147 - omlx.scheduler - INFO - Using boundary cache snapshot for 4c5af781-c136-4308-bf14-23b5c7a7b0c0: storing 17486/19325 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:42:54,148 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.1ms/1, boundary_capture_sync=1.1ms/1, boundary_snapshot_save=4.1ms/1, cleanup_finished_sync=16.8ms/6, prefix_cache_lookup=3.0ms/6, prefix_cache_reconstruct=32.4ms/5, store_cache_main_boundary=13.8ms/6, store_cache_main_collect=0.1ms/6, store_cache_main_dispatch=2.4ms/6, store_cache_worker_sync=0.5ms/5
+2026-12-28 13:42:54,157 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1835 tokens in 11.32s (166.9 tok/s), prompt: 17490, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.33s
+2026-12-28 13:42:54,528 - omlx.scheduler - INFO - SSD prefetch for b859eaa8-5226-451d-a616-d970f7288ea5 started: 3 blocks, 0.38 GB
+2026-12-28 13:42:54,581 - omlx.scheduler - INFO - SSD prefetch for b859eaa8-5226-451d-a616-d970f7288ea5 done: 3/3 blocks, 0.38 GB in 0.1s (7364 MB/s)
+2026-12-28 13:42:54,591 - omlx.scheduler - INFO - Prefix cache restore for b859eaa8-5226-451d-a616-d970f7288ea5: source=paged cached=17486 suffix=1953 blocks=3 lookup=0.854ms reconstruct=9.407ms promote=True
+2026-12-28 13:42:54,595 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 19439 tokens across 10 caches
+2026-12-28 13:42:54,651 - omlx.scheduler - INFO - Reserved prefill capacity for 19439 tokens across 10 caches (+0.31GB)
+2026-12-28 13:43:13,910 - omlx.scheduler - INFO - Using boundary cache snapshot for b859eaa8-5226-451d-a616-d970f7288ea5: storing 19435/22603 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:13,910 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.1ms/1, boundary_capture_sync=1.1ms/1, boundary_snapshot_save=4.1ms/1, cleanup_finished_sync=19.5ms/7, prefix_cache_lookup=3.8ms/7, prefix_cache_reconstruct=41.8ms/6, store_cache_main_boundary=16.2ms/7, store_cache_main_collect=0.1ms/7, store_cache_main_dispatch=2.5ms/7, store_cache_worker_sync=0.6ms/6
+2026-12-28 13:43:13,926 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 3164 tokens in 19.40s (166.5 tok/s), prompt: 19439, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.40s, stream_visible_ttft=0.40s
+2026-12-28 13:43:14,283 - omlx.scheduler - INFO - SSD prefetch for 6b9351cc-a151-4d34-9f3b-e5e315dd4887 started: 3 blocks, 0.42 GB
+2026-12-28 13:43:14,342 - omlx.scheduler - INFO - SSD prefetch for 6b9351cc-a151-4d34-9f3b-e5e315dd4887 done: 3/3 blocks, 0.42 GB in 0.1s (7182 MB/s)
+2026-12-28 13:43:14,350 - omlx.scheduler - INFO - Prefix cache restore for 6b9351cc-a151-4d34-9f3b-e5e315dd4887: source=paged cached=19435 suffix=3320 blocks=3 lookup=0.984ms reconstruct=5.967ms promote=True
+2026-12-28 13:43:14,353 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 22755 tokens across 10 caches
+2026-12-28 13:43:14,411 - omlx.scheduler - INFO - Reserved prefill capacity for 22755 tokens across 10 caches (+0.27GB)
+2026-12-28 13:43:16,372 - omlx.scheduler - INFO - Using boundary cache snapshot for 6b9351cc-a151-4d34-9f3b-e5e315dd4887: storing 22751/23011 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:16,372 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.1ms/1, boundary_capture_sync=1.1ms/1, boundary_snapshot_save=4.1ms/1, cleanup_finished_sync=22.2ms/8, prefix_cache_lookup=4.8ms/8, prefix_cache_reconstruct=47.7ms/7, store_cache_main_boundary=18.4ms/8, store_cache_main_collect=0.1ms/8, store_cache_main_dispatch=2.7ms/8, store_cache_worker_sync=0.6ms/7
+2026-12-28 13:43:16,375 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 256 tokens in 2.09s (165.5 tok/s), prompt: 22755, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.55s, stream_visible_ttft=0.55s
+2026-12-28 13:43:16,882 - omlx.scheduler - INFO - SSD prefetch for cb958428-9132-4e7c-bfa4-e43858f3c49c started: 3 blocks, 0.49 GB
+2026-12-28 13:43:16,935 - omlx.scheduler - INFO - SSD prefetch for cb958428-9132-4e7c-bfa4-e43858f3c49c done: 3/3 blocks, 0.49 GB in 0.1s (9561 MB/s)
+2026-12-28 13:43:16,941 - omlx.scheduler - INFO - Prefix cache restore for cb958428-9132-4e7c-bfa4-e43858f3c49c: source=paged cached=22751 suffix=613 blocks=3 lookup=0.915ms reconstruct=5.137ms promote=True
+2026-12-28 13:43:16,945 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 23364 tokens across 10 caches
+2026-12-28 13:43:17,004 - omlx.scheduler - INFO - Reserved prefill capacity for 23364 tokens across 10 caches (+0.20GB)
+2026-12-28 13:43:35,099 - omlx.scheduler - INFO - Using boundary cache snapshot for cb958428-9132-4e7c-bfa4-e43858f3c49c: storing 24576/26342 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:43:35,100 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=25.3ms/9, prefix_cache_lookup=5.7ms/9, prefix_cache_reconstruct=52.9ms/8, store_cache_main_boundary=20.7ms/9, store_cache_main_collect=0.1ms/9, store_cache_main_dispatch=3.3ms/9, store_cache_worker_sync=0.7ms/8
+2026-12-28 13:43:35,113 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2978 tokens in 18.23s (165.9 tok/s), prompt: 23364, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.28s, stream_visible_ttft=0.28s
+2026-12-28 13:43:35,697 - omlx.scheduler - INFO - SSD prefetch for b7007e90-5a1f-4843-949f-3b7787de6ad7 started: 3 blocks, 0.53 GB
+2026-12-28 13:43:35,750 - omlx.scheduler - INFO - SSD prefetch for b7007e90-5a1f-4843-949f-3b7787de6ad7 done: 3/3 blocks, 0.53 GB in 0.1s (10316 MB/s)
+2026-12-28 13:43:35,756 - omlx.scheduler - INFO - Prefix cache restore for b7007e90-5a1f-4843-949f-3b7787de6ad7: source=paged cached=24576 suffix=1921 blocks=3 lookup=1.066ms reconstruct=5.508ms promote=True
+2026-12-28 13:43:35,760 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 26497 tokens across 10 caches
+2026-12-28 13:43:35,827 - omlx.scheduler - INFO - Reserved prefill capacity for 26497 tokens across 10 caches (+0.33GB)
+2026-12-28 13:43:38,248 - omlx.scheduler - INFO - Using boundary cache snapshot for b7007e90-5a1f-4843-949f-3b7787de6ad7: storing 26493/26852 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:38,249 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=28.0ms/10, prefix_cache_lookup=6.8ms/10, prefix_cache_reconstruct=58.4ms/9, store_cache_main_boundary=22.9ms/10, store_cache_main_collect=0.1ms/10, store_cache_main_dispatch=3.8ms/10, store_cache_worker_sync=0.8ms/9
+2026-12-28 13:43:38,251 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 355 tokens in 2.56s (165.5 tok/s), prompt: 26497, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.41s, stream_visible_ttft=0.41s
+2026-12-28 13:43:38,783 - omlx.scheduler - INFO - SSD prefetch for 9f563909-d4cb-4e48-8fe4-684f34d146bb started: 4 blocks, 0.57 GB
+2026-12-28 13:43:38,835 - omlx.scheduler - INFO - SSD prefetch for 9f563909-d4cb-4e48-8fe4-684f34d146bb done: 4/4 blocks, 0.57 GB in 0.1s (11096 MB/s)
+2026-12-28 13:43:38,842 - omlx.scheduler - INFO - Prefix cache restore for 9f563909-d4cb-4e48-8fe4-684f34d146bb: source=paged cached=26493 suffix=853 blocks=4 lookup=0.960ms reconstruct=5.222ms promote=True
+2026-12-28 13:43:38,846 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 27346 tokens across 10 caches
+2026-12-28 13:43:38,913 - omlx.scheduler - INFO - Reserved prefill capacity for 27346 tokens across 10 caches (+0.29GB)
+2026-12-28 13:43:40,022 - omlx.scheduler - INFO - Using boundary cache snapshot for 9f563909-d4cb-4e48-8fe4-684f34d146bb: storing 27342/27498 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:40,023 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=30.9ms/11, prefix_cache_lookup=7.7ms/11, prefix_cache_reconstruct=63.6ms/10, store_cache_main_boundary=25.1ms/11, store_cache_main_collect=0.1ms/11, store_cache_main_dispatch=4.3ms/11, store_cache_worker_sync=0.9ms/10
+2026-12-28 13:43:40,024 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 152 tokens in 1.24s (163.7 tok/s), prompt: 27346, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:43:40,573 - omlx.scheduler - INFO - SSD prefetch for 0e9268d1-147c-4692-b733-056703f4c10b started: 4 blocks, 0.59 GB
+2026-12-28 13:43:40,625 - omlx.scheduler - INFO - SSD prefetch for 0e9268d1-147c-4692-b733-056703f4c10b done: 4/4 blocks, 0.59 GB in 0.1s (11477 MB/s)
+2026-12-28 13:43:40,633 - omlx.scheduler - INFO - Prefix cache restore for 0e9268d1-147c-4692-b733-056703f4c10b: source=paged cached=27342 suffix=347 blocks=4 lookup=1.161ms reconstruct=5.814ms promote=True
+2026-12-28 13:43:40,637 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 27689 tokens across 10 caches
+2026-12-28 13:43:40,705 - omlx.scheduler - INFO - Reserved prefill capacity for 27689 tokens across 10 caches (+0.27GB)
+2026-12-28 13:43:41,471 - omlx.scheduler - INFO - Using boundary cache snapshot for 0e9268d1-147c-4692-b733-056703f4c10b: storing 27685/27794 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:41,472 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=34.0ms/12, prefix_cache_lookup=8.9ms/12, prefix_cache_reconstruct=69.4ms/11, store_cache_main_boundary=27.3ms/12, store_cache_main_collect=0.2ms/12, store_cache_main_dispatch=4.9ms/12, store_cache_worker_sync=1.0ms/11
+2026-12-28 13:43:41,474 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 105 tokens in 0.90s (163.6 tok/s), prompt: 27689, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.26s, stream_visible_ttft=0.26s
+2026-12-28 13:43:42,156 - omlx.scheduler - INFO - SSD prefetch for c0bae5b3-5a74-4cde-85e8-4d77e0c6745d started: 4 blocks, 0.60 GB
+2026-12-28 13:43:42,208 - omlx.scheduler - INFO - SSD prefetch for c0bae5b3-5a74-4cde-85e8-4d77e0c6745d done: 4/4 blocks, 0.60 GB in 0.1s (11811 MB/s)
+2026-12-28 13:43:42,214 - omlx.scheduler - INFO - Prefix cache restore for c0bae5b3-5a74-4cde-85e8-4d77e0c6745d: source=paged cached=27685 suffix=441 blocks=4 lookup=1.012ms reconstruct=5.528ms promote=True
+2026-12-28 13:43:42,219 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 28126 tokens across 10 caches
+2026-12-28 13:43:42,288 - omlx.scheduler - INFO - Reserved prefill capacity for 28126 tokens across 10 caches (+0.27GB)
+2026-12-28 13:43:43,216 - omlx.scheduler - INFO - Using boundary cache snapshot for c0bae5b3-5a74-4cde-85e8-4d77e0c6745d: storing 28122/28256 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:43,216 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=36.7ms/13, prefix_cache_lookup=9.9ms/13, prefix_cache_reconstruct=74.9ms/12, store_cache_main_boundary=29.4ms/13, store_cache_main_collect=0.2ms/13, store_cache_main_dispatch=5.4ms/13, store_cache_worker_sync=1.1ms/12
+2026-12-28 13:43:43,218 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 130 tokens in 1.06s (164.3 tok/s), prompt: 28126, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.27s, stream_visible_ttft=0.27s
+2026-12-28 13:43:43,461 - omlx.scheduler - INFO - SSD prefetch for e78f684e-8c0a-43f3-b6fa-c37c9afb50f7 started: 4 blocks, 0.61 GB
+2026-12-28 13:43:43,513 - omlx.scheduler - INFO - SSD prefetch for e78f684e-8c0a-43f3-b6fa-c37c9afb50f7 done: 4/4 blocks, 0.61 GB in 0.1s (11856 MB/s)
+2026-12-28 13:43:43,518 - omlx.scheduler - INFO - Prefix cache restore for e78f684e-8c0a-43f3-b6fa-c37c9afb50f7: source=paged cached=28122 suffix=288 blocks=4 lookup=1.011ms reconstruct=3.884ms promote=True
+2026-12-28 13:43:43,522 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 28410 tokens across 10 caches
+2026-12-28 13:43:43,597 - omlx.scheduler - INFO - Reserved prefill capacity for 28410 tokens across 10 caches (+0.26GB)
+2026-12-28 13:43:45,138 - omlx.scheduler - INFO - Using boundary cache snapshot for e78f684e-8c0a-43f3-b6fa-c37c9afb50f7: storing 28406/28643 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:45,139 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=38.8ms/14, prefix_cache_lookup=10.9ms/14, prefix_cache_reconstruct=78.8ms/13, store_cache_main_boundary=31.7ms/14, store_cache_main_collect=0.2ms/14, store_cache_main_dispatch=5.5ms/14, store_cache_worker_sync=1.2ms/13
+2026-12-28 13:43:45,141 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 233 tokens in 1.68s (164.0 tok/s), prompt: 28410, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.26s, stream_visible_ttft=0.26s
+2026-12-28 13:43:45,652 - omlx.scheduler - INFO - SSD prefetch for b12278ad-7de1-4a49-a43f-e4211306f101 started: 4 blocks, 0.61 GB
+2026-12-28 13:43:45,705 - omlx.scheduler - INFO - SSD prefetch for b12278ad-7de1-4a49-a43f-e4211306f101 done: 4/4 blocks, 0.61 GB in 0.1s (11855 MB/s)
+2026-12-28 13:43:45,713 - omlx.scheduler - INFO - Prefix cache restore for b12278ad-7de1-4a49-a43f-e4211306f101: source=paged cached=28406 suffix=622 blocks=4 lookup=1.105ms reconstruct=7.130ms promote=True
+2026-12-28 13:43:45,717 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 29028 tokens across 10 caches
+2026-12-28 13:43:45,787 - omlx.scheduler - INFO - Reserved prefill capacity for 29028 tokens across 10 caches (+0.25GB)
+2026-12-28 13:43:46,879 - omlx.scheduler - INFO - Using boundary cache snapshot for b12278ad-7de1-4a49-a43f-e4211306f101: storing 29024/29182 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:46,880 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=41.8ms/15, prefix_cache_lookup=12.0ms/15, prefix_cache_reconstruct=85.9ms/14, store_cache_main_boundary=33.9ms/15, store_cache_main_collect=0.2ms/15, store_cache_main_dispatch=6.1ms/15, store_cache_worker_sync=1.3ms/14
+2026-12-28 13:43:46,881 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 154 tokens in 1.23s (164.5 tok/s), prompt: 29028, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.30s, stream_visible_ttft=0.30s
+2026-12-28 13:43:47,368 - omlx.scheduler - INFO - SSD prefetch for 38eb5478-5563-48d1-947c-68a6ea884ae1 started: 4 blocks, 0.63 GB
+2026-12-28 13:43:47,421 - omlx.scheduler - INFO - SSD prefetch for 38eb5478-5563-48d1-947c-68a6ea884ae1 done: 4/4 blocks, 0.63 GB in 0.1s (12195 MB/s)
+2026-12-28 13:43:47,429 - omlx.scheduler - INFO - Prefix cache restore for 38eb5478-5563-48d1-947c-68a6ea884ae1: source=paged cached=29024 suffix=351 blocks=4 lookup=0.990ms reconstruct=6.718ms promote=True
+2026-12-28 13:43:47,432 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 29375 tokens across 10 caches
+2026-12-28 13:43:47,504 - omlx.scheduler - INFO - Reserved prefill capacity for 29375 tokens across 10 caches (+0.24GB)
+2026-12-28 13:43:48,481 - omlx.scheduler - INFO - Using boundary cache snapshot for 38eb5478-5563-48d1-947c-68a6ea884ae1: storing 29371/29515 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:48,482 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=44.2ms/16, prefix_cache_lookup=13.0ms/16, prefix_cache_reconstruct=92.6ms/15, store_cache_main_boundary=36.2ms/16, store_cache_main_collect=0.2ms/16, store_cache_main_dispatch=6.2ms/16, store_cache_worker_sync=1.3ms/15
+2026-12-28 13:43:48,483 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 140 tokens in 1.12s (164.5 tok/s), prompt: 29375, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.27s, stream_visible_ttft=0.27s
+2026-12-28 13:43:48,754 - omlx.scheduler - INFO - SSD prefetch for c646e665-0d5d-4381-ac46-8b9508dd6442 started: 4 blocks, 0.63 GB
+2026-12-28 13:43:48,806 - omlx.scheduler - INFO - SSD prefetch for c646e665-0d5d-4381-ac46-8b9508dd6442 done: 4/4 blocks, 0.63 GB in 0.1s (12339 MB/s)
+2026-12-28 13:43:48,811 - omlx.scheduler - INFO - Prefix cache restore for c646e665-0d5d-4381-ac46-8b9508dd6442: source=paged cached=29371 suffix=194 blocks=4 lookup=1.064ms reconstruct=3.636ms promote=True
+2026-12-28 13:43:48,816 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 29565 tokens across 10 caches
+2026-12-28 13:43:48,884 - omlx.scheduler - INFO - Reserved prefill capacity for 29565 tokens across 10 caches (+0.23GB)
+2026-12-28 13:43:49,715 - omlx.scheduler - INFO - Using boundary cache snapshot for c646e665-0d5d-4381-ac46-8b9508dd6442: storing 29561/29683 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:49,715 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=46.7ms/17, prefix_cache_lookup=14.1ms/17, prefix_cache_reconstruct=96.3ms/16, store_cache_main_boundary=38.4ms/17, store_cache_main_collect=0.2ms/17, store_cache_main_dispatch=6.3ms/17, store_cache_worker_sync=1.3ms/16
+2026-12-28 13:43:49,717 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 118 tokens in 0.96s (162.6 tok/s), prompt: 29565, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.24s, stream_visible_ttft=0.24s
+2026-12-28 13:43:50,015 - omlx.scheduler - INFO - SSD prefetch for 8206cfe4-9eda-48ec-9f3d-3d9548463bc6 started: 4 blocks, 0.64 GB
+2026-12-28 13:43:50,068 - omlx.scheduler - INFO - SSD prefetch for 8206cfe4-9eda-48ec-9f3d-3d9548463bc6 done: 4/4 blocks, 0.64 GB in 0.1s (12414 MB/s)
+2026-12-28 13:43:50,073 - omlx.scheduler - INFO - Prefix cache restore for 8206cfe4-9eda-48ec-9f3d-3d9548463bc6: source=paged cached=29561 suffix=322 blocks=4 lookup=1.123ms reconstruct=3.841ms promote=True
+2026-12-28 13:43:50,078 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 29883 tokens across 10 caches
+2026-12-28 13:43:50,150 - omlx.scheduler - INFO - Reserved prefill capacity for 29883 tokens across 10 caches (+0.23GB)
+2026-12-28 13:43:52,244 - omlx.scheduler - INFO - Using boundary cache snapshot for 8206cfe4-9eda-48ec-9f3d-3d9548463bc6: storing 29879/30207 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:52,245 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=49.1ms/18, prefix_cache_lookup=15.2ms/18, prefix_cache_reconstruct=100.1ms/17, store_cache_main_boundary=40.8ms/18, store_cache_main_collect=0.2ms/18, store_cache_main_dispatch=6.5ms/18, store_cache_worker_sync=1.4ms/17
+2026-12-28 13:43:52,248 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 324 tokens in 2.23s (164.4 tok/s), prompt: 29883, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.26s, stream_visible_ttft=0.27s
+2026-12-28 13:43:53,023 - omlx.scheduler - INFO - SSD prefetch for c4e5298d-8191-45c4-88fa-6ac5549b0019 started: 4 blocks, 0.64 GB
+2026-12-28 13:43:53,076 - omlx.scheduler - INFO - SSD prefetch for c4e5298d-8191-45c4-88fa-6ac5549b0019 done: 4/4 blocks, 0.64 GB in 0.1s (12553 MB/s)
+2026-12-28 13:43:53,082 - omlx.scheduler - INFO - Prefix cache restore for c4e5298d-8191-45c4-88fa-6ac5549b0019: source=paged cached=29879 suffix=952 blocks=4 lookup=1.067ms reconstruct=5.030ms promote=True
+2026-12-28 13:43:53,086 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 30831 tokens across 10 caches
+2026-12-28 13:43:53,159 - omlx.scheduler - INFO - Reserved prefill capacity for 30831 tokens across 10 caches (+0.22GB)
+2026-12-28 13:43:59,434 - omlx.scheduler - INFO - Using boundary cache snapshot for c4e5298d-8191-45c4-88fa-6ac5549b0019: storing 30827/31830 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:43:59,435 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=50.7ms/19, prefix_cache_lookup=16.2ms/19, prefix_cache_reconstruct=105.1ms/18, store_cache_main_boundary=43.0ms/19, store_cache_main_collect=0.2ms/19, store_cache_main_dispatch=7.0ms/19, store_cache_worker_sync=1.5ms/18
+2026-12-28 13:43:59,439 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 999 tokens in 6.42s (164.1 tok/s), prompt: 30831, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.33s
+2026-12-28 13:44:00,490 - omlx.scheduler - INFO - SSD prefetch for 179ea829-6385-45c4-b1d8-0f23a80bf490 started: 4 blocks, 0.66 GB
+2026-12-28 13:44:00,543 - omlx.scheduler - INFO - SSD prefetch for 179ea829-6385-45c4-b1d8-0f23a80bf490 done: 4/4 blocks, 0.66 GB in 0.1s (12988 MB/s)
+2026-12-28 13:44:00,549 - omlx.scheduler - INFO - Prefix cache restore for 179ea829-6385-45c4-b1d8-0f23a80bf490: source=paged cached=30827 suffix=1636 blocks=4 lookup=1.049ms reconstruct=4.949ms promote=True
+2026-12-28 13:44:00,553 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 32463 tokens across 10 caches
+2026-12-28 13:44:00,624 - omlx.scheduler - INFO - Reserved prefill capacity for 32463 tokens across 10 caches (+0.20GB)
+2026-12-28 13:44:02,673 - omlx.scheduler - INFO - Using boundary cache snapshot for 179ea829-6385-45c4-b1d8-0f23a80bf490: storing 32459/32758 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:02,674 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=51.7ms/20, prefix_cache_lookup=17.3ms/20, prefix_cache_reconstruct=110.1ms/19, store_cache_main_boundary=45.4ms/20, store_cache_main_collect=0.3ms/20, store_cache_main_dispatch=7.5ms/20, store_cache_worker_sync=1.6ms/19
+2026-12-28 13:44:02,677 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 295 tokens in 2.19s (163.3 tok/s), prompt: 32463, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.38s, stream_visible_ttft=0.38s
+2026-12-28 13:44:03,164 - omlx.scheduler - INFO - SSD prefetch for 684ab85a-93e5-47ea-b689-e33264d929b6 started: 4 blocks, 0.70 GB
+2026-12-28 13:44:03,217 - omlx.scheduler - INFO - SSD prefetch for 684ab85a-93e5-47ea-b689-e33264d929b6 done: 4/4 blocks, 0.70 GB in 0.1s (13644 MB/s)
+2026-12-28 13:44:03,223 - omlx.scheduler - INFO - Prefix cache restore for 684ab85a-93e5-47ea-b689-e33264d929b6: source=paged cached=32459 suffix=552 blocks=4 lookup=1.375ms reconstruct=4.676ms promote=True
+2026-12-28 13:44:03,227 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 33011 tokens across 10 caches
+2026-12-28 13:44:03,308 - omlx.scheduler - INFO - Reserved prefill capacity for 33011 tokens across 10 caches (+0.34GB)
+2026-12-28 13:44:05,990 - omlx.scheduler - INFO - Using boundary cache snapshot for 684ab85a-93e5-47ea-b689-e33264d929b6: storing 33007/33414 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:44:05,990 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=54.3ms/21, prefix_cache_lookup=18.6ms/21, prefix_cache_reconstruct=114.8ms/20, store_cache_main_boundary=47.6ms/21, store_cache_main_collect=0.3ms/21, store_cache_main_dispatch=8.1ms/21, store_cache_worker_sync=1.7ms/20
+2026-12-28 13:44:05,992 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 403 tokens in 2.83s (162.6 tok/s), prompt: 33011, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:44:06,538 - omlx.scheduler - INFO - SSD prefetch for ceb9aad0-f9fc-40b0-8a6e-415c2baa10e2 started: 5 blocks, 0.71 GB
+2026-12-28 13:44:06,591 - omlx.scheduler - INFO - SSD prefetch for ceb9aad0-f9fc-40b0-8a6e-415c2baa10e2 done: 5/5 blocks, 0.71 GB in 0.1s (13885 MB/s)
+2026-12-28 13:44:06,597 - omlx.scheduler - INFO - Prefix cache restore for ceb9aad0-f9fc-40b0-8a6e-415c2baa10e2: source=paged cached=33007 suffix=701 blocks=5 lookup=1.076ms reconstruct=5.078ms promote=True
+2026-12-28 13:44:06,601 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 33708 tokens across 10 caches
+2026-12-28 13:44:06,683 - omlx.scheduler - INFO - Reserved prefill capacity for 33708 tokens across 10 caches (+0.33GB)
+2026-12-28 13:44:07,619 - omlx.scheduler - INFO - Using boundary cache snapshot for ceb9aad0-f9fc-40b0-8a6e-415c2baa10e2: storing 33704/33833 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:07,620 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=56.9ms/22, prefix_cache_lookup=19.7ms/22, prefix_cache_reconstruct=119.8ms/21, store_cache_main_boundary=50.2ms/22, store_cache_main_collect=0.3ms/22, store_cache_main_dispatch=8.6ms/22, store_cache_worker_sync=1.8ms/21
+2026-12-28 13:44:07,622 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 125 tokens in 1.09s (161.9 tok/s), prompt: 33708, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.31s, stream_visible_ttft=0.31s
+2026-12-28 13:44:07,711 - omlx.scheduler - INFO - SSD prefetch for ce4d33c5-66c7-41cd-a59a-1bbcd5c93f66 started: 5 blocks, 0.73 GB
+2026-12-28 13:44:07,763 - omlx.scheduler - INFO - SSD prefetch for ce4d33c5-66c7-41cd-a59a-1bbcd5c93f66 done: 5/5 blocks, 0.73 GB in 0.1s (14200 MB/s)
+2026-12-28 13:44:07,768 - omlx.scheduler - INFO - Prefix cache restore for ce4d33c5-66c7-41cd-a59a-1bbcd5c93f66: source=paged cached=33704 suffix=589 blocks=5 lookup=1.004ms reconstruct=3.731ms promote=True
+2026-12-28 13:44:07,772 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 34293 tokens across 10 caches
+2026-12-28 13:44:07,847 - omlx.scheduler - INFO - Reserved prefill capacity for 34293 tokens across 10 caches (+0.31GB)
+2026-12-28 13:44:09,130 - omlx.scheduler - INFO - Using boundary cache snapshot for ce4d33c5-66c7-41cd-a59a-1bbcd5c93f66: storing 34289/34475 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:09,130 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=57.9ms/23, prefix_cache_lookup=20.7ms/23, prefix_cache_reconstruct=123.6ms/22, store_cache_main_boundary=52.4ms/23, store_cache_main_collect=0.3ms/23, store_cache_main_dispatch=8.8ms/23, store_cache_worker_sync=1.8ms/22
+2026-12-28 13:44:09,132 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 182 tokens in 1.42s (161.1 tok/s), prompt: 34293, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.29s, stream_visible_ttft=0.29s
+2026-12-28 13:44:09,561 - omlx.scheduler - INFO - SSD prefetch for b9149916-d86a-43dd-a804-f0d6dfa91876 started: 5 blocks, 0.74 GB
+2026-12-28 13:44:09,612 - omlx.scheduler - INFO - SSD prefetch for b9149916-d86a-43dd-a804-f0d6dfa91876 done: 5/5 blocks, 0.74 GB in 0.1s (14820 MB/s)
+2026-12-28 13:44:09,618 - omlx.scheduler - INFO - Prefix cache restore for b9149916-d86a-43dd-a804-f0d6dfa91876: source=paged cached=34289 suffix=455 blocks=5 lookup=1.219ms reconstruct=5.207ms promote=True
+2026-12-28 13:44:09,623 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 34744 tokens across 10 caches
+2026-12-28 13:44:09,700 - omlx.scheduler - INFO - Reserved prefill capacity for 34744 tokens across 10 caches (+0.30GB)
+2026-12-28 13:44:10,636 - omlx.scheduler - INFO - Using boundary cache snapshot for b9149916-d86a-43dd-a804-f0d6dfa91876: storing 34740/34873 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:10,637 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=60.3ms/24, prefix_cache_lookup=21.9ms/24, prefix_cache_reconstruct=128.8ms/23, store_cache_main_boundary=54.7ms/24, store_cache_main_collect=0.3ms/24, store_cache_main_dispatch=9.2ms/24, store_cache_worker_sync=1.9ms/23
+2026-12-28 13:44:10,639 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 129 tokens in 1.08s (162.1 tok/s), prompt: 34744, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.28s, stream_visible_ttft=0.28s
+2026-12-28 13:44:10,785 - omlx.scheduler - INFO - SSD prefetch for f30e6386-6ba2-4025-9bcc-d436ba069b59 started: 5 blocks, 0.75 GB
+2026-12-28 13:44:10,837 - omlx.scheduler - INFO - SSD prefetch for f30e6386-6ba2-4025-9bcc-d436ba069b59 done: 5/5 blocks, 0.75 GB in 0.1s (14844 MB/s)
+2026-12-28 13:44:10,842 - omlx.scheduler - INFO - Prefix cache restore for f30e6386-6ba2-4025-9bcc-d436ba069b59: source=paged cached=34740 suffix=191 blocks=5 lookup=1.029ms reconstruct=3.768ms promote=True
+2026-12-28 13:44:10,846 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 34931 tokens across 10 caches
+2026-12-28 13:44:10,920 - omlx.scheduler - INFO - Reserved prefill capacity for 34931 tokens across 10 caches (+0.29GB)
+2026-12-28 13:44:12,125 - omlx.scheduler - INFO - Using boundary cache snapshot for f30e6386-6ba2-4025-9bcc-d436ba069b59: storing 34927/35109 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:12,126 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=60.4ms/25, prefix_cache_lookup=22.9ms/25, prefix_cache_reconstruct=132.5ms/24, store_cache_main_boundary=57.2ms/25, store_cache_main_collect=0.3ms/25, store_cache_main_dispatch=9.6ms/25, store_cache_worker_sync=2.0ms/24
+2026-12-28 13:44:12,128 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 178 tokens in 1.34s (161.4 tok/s), prompt: 34931, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.24s, stream_visible_ttft=0.24s
+2026-12-28 13:44:12,282 - omlx.scheduler - INFO - SSD prefetch for ffdd4049-a759-47bb-8df0-914321e59724 started: 5 blocks, 0.75 GB
+2026-12-28 13:44:12,334 - omlx.scheduler - INFO - SSD prefetch for ffdd4049-a759-47bb-8df0-914321e59724 done: 5/5 blocks, 0.75 GB in 0.1s (14701 MB/s)
+2026-12-28 13:44:12,339 - omlx.scheduler - INFO - Prefix cache restore for ffdd4049-a759-47bb-8df0-914321e59724: source=paged cached=34927 suffix=274 blocks=5 lookup=1.019ms reconstruct=3.746ms promote=True
+2026-12-28 13:44:12,343 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 35201 tokens across 10 caches
+2026-12-28 13:44:12,417 - omlx.scheduler - INFO - Reserved prefill capacity for 35201 tokens across 10 caches (+0.29GB)
+2026-12-28 13:44:13,854 - omlx.scheduler - INFO - Using boundary cache snapshot for ffdd4049-a759-47bb-8df0-914321e59724: storing 35197/35415 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:13,855 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=62.7ms/26, prefix_cache_lookup=24.0ms/26, prefix_cache_reconstruct=136.3ms/25, store_cache_main_boundary=59.5ms/26, store_cache_main_collect=0.3ms/26, store_cache_main_dispatch=9.8ms/26, store_cache_worker_sync=2.1ms/25
+2026-12-28 13:44:13,857 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 214 tokens in 1.58s (162.2 tok/s), prompt: 35201, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.26s, stream_visible_ttft=0.26s
+2026-12-28 13:44:14,903 - omlx.scheduler - INFO - SSD prefetch for 71541fe3-2672-45b1-9ddd-9e1b1b31a2fa started: 5 blocks, 0.76 GB
+2026-12-28 13:44:14,956 - omlx.scheduler - INFO - SSD prefetch for 71541fe3-2672-45b1-9ddd-9e1b1b31a2fa done: 5/5 blocks, 0.76 GB in 0.1s (14827 MB/s)
+2026-12-28 13:44:14,962 - omlx.scheduler - INFO - Prefix cache restore for 71541fe3-2672-45b1-9ddd-9e1b1b31a2fa: source=paged cached=35197 suffix=705 blocks=5 lookup=1.180ms reconstruct=5.496ms promote=True
+2026-12-28 13:44:14,967 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 35902 tokens across 10 caches
+2026-12-28 13:44:15,054 - omlx.scheduler - INFO - Reserved prefill capacity for 35902 tokens across 10 caches (+0.28GB)
+2026-12-28 13:44:16,667 - omlx.scheduler - INFO - Using boundary cache snapshot for 71541fe3-2672-45b1-9ddd-9e1b1b31a2fa: storing 35898/36137 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:16,668 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=65.1ms/27, prefix_cache_lookup=25.1ms/27, prefix_cache_reconstruct=141.8ms/26, store_cache_main_boundary=61.7ms/27, store_cache_main_collect=0.3ms/27, store_cache_main_dispatch=10.5ms/27, store_cache_worker_sync=2.2ms/26
+2026-12-28 13:44:16,670 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 235 tokens in 1.77s (162.2 tok/s), prompt: 35902, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:44:17,165 - omlx.scheduler - INFO - SSD prefetch for 01999d06-bfc2-4ee2-bc00-9119b694dc92 started: 5 blocks, 0.77 GB
+2026-12-28 13:44:17,218 - omlx.scheduler - INFO - SSD prefetch for 01999d06-bfc2-4ee2-bc00-9119b694dc92 done: 5/5 blocks, 0.77 GB in 0.1s (15091 MB/s)
+2026-12-28 13:44:17,224 - omlx.scheduler - INFO - Prefix cache restore for 01999d06-bfc2-4ee2-bc00-9119b694dc92: source=paged cached=35898 suffix=297 blocks=5 lookup=1.164ms reconstruct=5.111ms promote=True
+2026-12-28 13:44:17,228 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 36195 tokens across 10 caches
+2026-12-28 13:44:17,316 - omlx.scheduler - INFO - Reserved prefill capacity for 36195 tokens across 10 caches (+0.27GB)
+2026-12-28 13:44:30,421 - omlx.scheduler - INFO - Using boundary cache snapshot for 01999d06-bfc2-4ee2-bc00-9119b694dc92: storing 36191/38303 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:30,421 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=65.4ms/28, prefix_cache_lookup=26.3ms/28, prefix_cache_reconstruct=146.9ms/27, store_cache_main_boundary=64.5ms/28, store_cache_main_collect=0.4ms/28, store_cache_main_dispatch=10.6ms/28, store_cache_worker_sync=2.3ms/27
+2026-12-28 13:44:30,431 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2108 tokens in 13.27s (162.2 tok/s), prompt: 36195, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.28s, stream_visible_ttft=0.28s
+2026-12-28 13:44:30,983 - omlx.scheduler - INFO - SSD prefetch for a85ee1e3-cccf-475e-ba27-af08972ac64a started: 5 blocks, 0.78 GB
+2026-12-28 13:44:31,036 - omlx.scheduler - INFO - SSD prefetch for a85ee1e3-cccf-475e-ba27-af08972ac64a done: 5/5 blocks, 0.78 GB in 0.1s (15081 MB/s)
+2026-12-28 13:44:31,043 - omlx.scheduler - INFO - Prefix cache restore for a85ee1e3-cccf-475e-ba27-af08972ac64a: source=paged cached=36191 suffix=2258 blocks=5 lookup=1.071ms reconstruct=5.219ms promote=True
+2026-12-28 13:44:31,048 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 38449 tokens across 10 caches
+2026-12-28 13:44:31,134 - omlx.scheduler - INFO - Reserved prefill capacity for 38449 tokens across 10 caches (+0.26GB)
+2026-12-28 13:44:44,390 - omlx.scheduler - INFO - Using boundary cache snapshot for a85ee1e3-cccf-475e-ba27-af08972ac64a: storing 38445/40546 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:44:44,391 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/2, boundary_capture_sync=4.7ms/2, boundary_snapshot_save=9.5ms/2, cleanup_finished_sync=67.5ms/29, prefix_cache_lookup=27.3ms/29, prefix_cache_reconstruct=152.1ms/28, store_cache_main_boundary=66.9ms/29, store_cache_main_collect=0.4ms/29, store_cache_main_dispatch=11.1ms/29, store_cache_worker_sync=2.4ms/28
+2026-12-28 13:44:44,400 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2097 tokens in 13.42s (162.1 tok/s), prompt: 38449, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.48s, stream_visible_ttft=0.48s
+2026-12-28 13:44:44,897 - omlx.scheduler - INFO - SSD prefetch for a8c79d68-f49e-443f-a272-f22ebedf48d9 started: 5 blocks, 0.83 GB
+2026-12-28 13:44:44,949 - omlx.scheduler - INFO - SSD prefetch for a8c79d68-f49e-443f-a272-f22ebedf48d9 done: 5/5 blocks, 0.83 GB in 0.1s (16196 MB/s)
+2026-12-28 13:44:44,956 - omlx.scheduler - INFO - Prefix cache restore for a8c79d68-f49e-443f-a272-f22ebedf48d9: source=paged cached=38445 suffix=2213 blocks=5 lookup=1.185ms reconstruct=5.065ms promote=True
+2026-12-28 13:44:44,960 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 40658 tokens across 10 caches
+2026-12-28 13:44:45,054 - omlx.scheduler - INFO - Reserved prefill capacity for 40658 tokens across 10 caches (+0.37GB)
+2026-12-28 13:45:08,831 - omlx.scheduler - INFO - Using boundary cache snapshot for a8c79d68-f49e-443f-a272-f22ebedf48d9: storing 40960/44461 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:45:08,832 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=69.2ms/30, prefix_cache_lookup=28.5ms/30, prefix_cache_reconstruct=157.2ms/29, store_cache_main_boundary=69.4ms/30, store_cache_main_collect=0.4ms/30, store_cache_main_dispatch=11.8ms/30, store_cache_worker_sync=2.5ms/29
+2026-12-28 13:45:08,848 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 3803 tokens in 23.95s (162.0 tok/s), prompt: 40658, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.48s, stream_visible_ttft=0.48s
+2026-12-28 13:45:09,858 - omlx.scheduler - INFO - SSD prefetch for db4fb629-4038-4381-9339-d52f61c4767e started: 5 blocks, 0.88 GB
+2026-12-28 13:45:09,910 - omlx.scheduler - INFO - SSD prefetch for db4fb629-4038-4381-9339-d52f61c4767e done: 5/5 blocks, 0.88 GB in 0.1s (17239 MB/s)
+2026-12-28 13:45:09,917 - omlx.scheduler - INFO - Prefix cache restore for db4fb629-4038-4381-9339-d52f61c4767e: source=paged cached=40960 suffix=4093 blocks=5 lookup=1.482ms reconstruct=5.099ms promote=True
+2026-12-28 13:45:09,922 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 45053 tokens across 10 caches
+2026-12-28 13:45:10,013 - omlx.scheduler - INFO - Reserved prefill capacity for 45053 tokens across 10 caches (+0.33GB)
+2026-12-28 13:45:11,315 - omlx.scheduler - INFO - Using boundary cache snapshot for db4fb629-4038-4381-9339-d52f61c4767e: storing 45049/45176 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:11,316 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=71.4ms/31, prefix_cache_lookup=30.0ms/31, prefix_cache_reconstruct=162.2ms/30, store_cache_main_boundary=71.9ms/31, store_cache_main_collect=0.4ms/31, store_cache_main_dispatch=12.2ms/31, store_cache_worker_sync=2.6ms/30
+2026-12-28 13:45:11,318 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 123 tokens in 1.46s (158.2 tok/s), prompt: 45053, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.68s, stream_visible_ttft=0.68s
+2026-12-28 13:45:11,569 - omlx.scheduler - INFO - SSD prefetch for e2c54f29-d2b0-4e51-8faa-9780be43b9b5 started: 6 blocks, 0.97 GB
+2026-12-28 13:45:11,622 - omlx.scheduler - INFO - SSD prefetch for e2c54f29-d2b0-4e51-8faa-9780be43b9b5 done: 6/6 blocks, 0.97 GB in 0.1s (18984 MB/s)
+2026-12-28 13:45:11,627 - omlx.scheduler - INFO - Prefix cache restore for e2c54f29-d2b0-4e51-8faa-9780be43b9b5: source=paged cached=45049 suffix=191 blocks=6 lookup=1.246ms reconstruct=4.223ms promote=True
+2026-12-28 13:45:11,632 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 45240 tokens across 10 caches
+2026-12-28 13:45:11,724 - omlx.scheduler - INFO - Reserved prefill capacity for 45240 tokens across 10 caches (+0.24GB)
+2026-12-28 13:45:12,809 - omlx.scheduler - INFO - Using boundary cache snapshot for e2c54f29-d2b0-4e51-8faa-9780be43b9b5: storing 45236/45397 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:12,810 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=73.8ms/32, prefix_cache_lookup=31.2ms/32, prefix_cache_reconstruct=166.5ms/31, store_cache_main_boundary=74.3ms/32, store_cache_main_collect=0.4ms/32, store_cache_main_dispatch=12.7ms/32, store_cache_worker_sync=2.7ms/31
+2026-12-28 13:45:12,811 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 157 tokens in 1.24s (160.2 tok/s), prompt: 45240, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.26s, stream_visible_ttft=0.27s
+2026-12-28 13:45:13,489 - omlx.scheduler - INFO - SSD prefetch for 5b500381-8dc1-4d2a-9ca2-c600e33f1c14 started: 6 blocks, 0.98 GB
+2026-12-28 13:45:13,541 - omlx.scheduler - INFO - SSD prefetch for 5b500381-8dc1-4d2a-9ca2-c600e33f1c14 done: 6/6 blocks, 0.98 GB in 0.1s (19061 MB/s)
+2026-12-28 13:45:13,548 - omlx.scheduler - INFO - Prefix cache restore for 5b500381-8dc1-4d2a-9ca2-c600e33f1c14: source=paged cached=45236 suffix=435 blocks=6 lookup=1.245ms reconstruct=5.082ms promote=True
+2026-12-28 13:45:13,552 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 45671 tokens across 10 caches
+2026-12-28 13:45:13,660 - omlx.scheduler - INFO - Reserved prefill capacity for 45671 tokens across 10 caches (+0.24GB)
+2026-12-28 13:45:15,960 - omlx.scheduler - INFO - Using boundary cache snapshot for 5b500381-8dc1-4d2a-9ca2-c600e33f1c14: storing 45667/46020 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:15,960 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=76.0ms/33, prefix_cache_lookup=32.5ms/33, prefix_cache_reconstruct=171.5ms/32, store_cache_main_boundary=76.6ms/33, store_cache_main_collect=0.4ms/33, store_cache_main_dispatch=13.1ms/33, store_cache_worker_sync=2.8ms/32
+2026-12-28 13:45:15,963 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 349 tokens in 2.48s (161.3 tok/s), prompt: 45671, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.31s, stream_visible_ttft=0.31s
+2026-12-28 13:45:16,308 - omlx.scheduler - INFO - SSD prefetch for dab86d5e-c606-4aee-bee9-4ccc040c081e started: 6 blocks, 0.99 GB
+2026-12-28 13:45:16,365 - omlx.scheduler - INFO - SSD prefetch for dab86d5e-c606-4aee-bee9-4ccc040c081e done: 6/6 blocks, 0.99 GB in 0.1s (17701 MB/s)
+2026-12-28 13:45:16,377 - omlx.scheduler - INFO - Prefix cache restore for dab86d5e-c606-4aee-bee9-4ccc040c081e: source=paged cached=45667 suffix=777 blocks=6 lookup=1.262ms reconstruct=10.240ms promote=True
+2026-12-28 13:45:16,382 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 46444 tokens across 10 caches
+2026-12-28 13:45:16,476 - omlx.scheduler - INFO - Reserved prefill capacity for 46444 tokens across 10 caches (+0.23GB)
+2026-12-28 13:45:17,947 - omlx.scheduler - INFO - Using boundary cache snapshot for dab86d5e-c606-4aee-bee9-4ccc040c081e: storing 46440/46652 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:17,948 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=78.2ms/34, prefix_cache_lookup=33.7ms/34, prefix_cache_reconstruct=181.8ms/33, store_cache_main_boundary=78.9ms/34, store_cache_main_collect=0.4ms/34, store_cache_main_dispatch=13.6ms/34, store_cache_worker_sync=2.9ms/33
+2026-12-28 13:45:17,949 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 208 tokens in 1.64s (160.7 tok/s), prompt: 46444, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:45:18,424 - omlx.scheduler - INFO - SSD prefetch for d295738a-d85b-4c09-8799-922c263fba0c started: 6 blocks, 1.00 GB
+2026-12-28 13:45:18,477 - omlx.scheduler - INFO - SSD prefetch for d295738a-d85b-4c09-8799-922c263fba0c done: 6/6 blocks, 1.00 GB in 0.1s (19525 MB/s)
+2026-12-28 13:45:18,483 - omlx.scheduler - INFO - Prefix cache restore for d295738a-d85b-4c09-8799-922c263fba0c: source=paged cached=46440 suffix=260 blocks=6 lookup=1.309ms reconstruct=5.196ms promote=True
+2026-12-28 13:45:18,487 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 46700 tokens across 10 caches
+2026-12-28 13:45:18,592 - omlx.scheduler - INFO - Reserved prefill capacity for 46700 tokens across 10 caches (+0.21GB)
+2026-12-28 13:45:24,198 - omlx.scheduler - INFO - Using boundary cache snapshot for d295738a-d85b-4c09-8799-922c263fba0c: storing 46696/47580 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:24,199 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=80.3ms/35, prefix_cache_lookup=35.0ms/35, prefix_cache_reconstruct=187.0ms/34, store_cache_main_boundary=81.3ms/35, store_cache_main_collect=0.4ms/35, store_cache_main_dispatch=14.1ms/35, store_cache_worker_sync=2.9ms/34
+2026-12-28 13:45:24,200 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 880 tokens in 5.78s (160.4 tok/s), prompt: 46700, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.29s, stream_visible_ttft=0.29s
+2026-12-28 13:45:24,363 - omlx.scheduler - INFO - SSD prefetch for 894b7e8e-6309-489a-a280-cc01c549fb6f started: 6 blocks, 1.01 GB
+2026-12-28 13:45:24,416 - omlx.scheduler - INFO - SSD prefetch for 894b7e8e-6309-489a-a280-cc01c549fb6f done: 6/6 blocks, 1.01 GB in 0.1s (19669 MB/s)
+2026-12-28 13:45:24,421 - omlx.scheduler - INFO - Prefix cache restore for 894b7e8e-6309-489a-a280-cc01c549fb6f: source=paged cached=46696 suffix=914 blocks=6 lookup=1.284ms reconstruct=3.823ms promote=True
+2026-12-28 13:45:24,426 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 47610 tokens across 10 caches
+2026-12-28 13:45:24,516 - omlx.scheduler - INFO - Reserved prefill capacity for 47610 tokens across 10 caches (+0.21GB)
+2026-12-28 13:45:26,178 - omlx.scheduler - INFO - Using boundary cache snapshot for 894b7e8e-6309-489a-a280-cc01c549fb6f: storing 47606/47846 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:45:26,179 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.3ms/3, boundary_capture_sync=7.2ms/3, boundary_snapshot_save=13.1ms/3, cleanup_finished_sync=82.7ms/36, prefix_cache_lookup=36.3ms/36, prefix_cache_reconstruct=190.8ms/35, store_cache_main_boundary=83.6ms/36, store_cache_main_collect=0.5ms/36, store_cache_main_dispatch=14.5ms/36, store_cache_worker_sync=3.0ms/35
+2026-12-28 13:45:26,181 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 236 tokens in 1.82s (159.5 tok/s), prompt: 47610, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.34s, stream_visible_ttft=0.34s
+2026-12-28 13:45:26,790 - omlx.scheduler - INFO - SSD prefetch for aa771d45-5647-4ea2-9bb5-4e061076cf44 started: 6 blocks, 1.03 GB
+2026-12-28 13:45:26,841 - omlx.scheduler - INFO - SSD prefetch for aa771d45-5647-4ea2-9bb5-4e061076cf44 done: 6/6 blocks, 1.03 GB in 0.1s (20631 MB/s)
+2026-12-28 13:45:26,848 - omlx.scheduler - INFO - Prefix cache restore for aa771d45-5647-4ea2-9bb5-4e061076cf44: source=paged cached=47606 suffix=579 blocks=6 lookup=1.435ms reconstruct=5.195ms promote=True
+2026-12-28 13:45:26,853 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 48185 tokens across 10 caches
+2026-12-28 13:45:26,952 - omlx.scheduler - INFO - Reserved prefill capacity for 48185 tokens across 10 caches (+0.19GB)
+2026-12-28 13:45:59,729 - omlx.scheduler - INFO - Using boundary cache snapshot for aa771d45-5647-4ea2-9bb5-4e061076cf44: storing 49152/53413 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:45:59,730 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=84.4ms/37, prefix_cache_lookup=37.7ms/37, prefix_cache_reconstruct=196.0ms/36, store_cache_main_boundary=86.2ms/37, store_cache_main_collect=0.5ms/37, store_cache_main_dispatch=15.0ms/37, store_cache_worker_sync=3.1ms/36
+2026-12-28 13:45:59,749 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 5228 tokens in 32.96s (160.2 tok/s), prompt: 48185, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:46:00,450 - omlx.scheduler - INFO - SSD prefetch for 704d5cfb-7b02-4664-9269-81f18bccd856 started: 6 blocks, 1.06 GB
+2026-12-28 13:46:00,501 - omlx.scheduler - INFO - SSD prefetch for 704d5cfb-7b02-4664-9269-81f18bccd856 done: 6/6 blocks, 1.06 GB in 0.1s (21203 MB/s)
+2026-12-28 13:46:00,508 - omlx.scheduler - INFO - Prefix cache restore for 704d5cfb-7b02-4664-9269-81f18bccd856: source=paged cached=49152 suffix=4552 blocks=6 lookup=1.379ms reconstruct=5.490ms promote=True
+2026-12-28 13:46:00,511 - omlx.scheduler - INFO - prefix cache: request 704d5cfb-7b02-4664-9269-81f18bccd856 re-prefills 4552 of 53704 tokens (reused 49152); closest stored sequence aa771d45-5647-4ea2-9bb5-4e061076cf44 shares the first 49152 of 49152 comparable tokens before diverging
+2026-12-28 13:46:00,513 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 53704 tokens across 10 caches
+2026-12-28 13:46:00,622 - omlx.scheduler - INFO - Reserved prefill capacity for 53704 tokens across 10 caches (+0.33GB)
+2026-12-28 13:46:01,949 - omlx.scheduler - INFO - Using boundary cache snapshot for 704d5cfb-7b02-4664-9269-81f18bccd856: storing 53700/53825 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:01,950 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=86.9ms/38, prefix_cache_lookup=39.1ms/38, prefix_cache_reconstruct=201.5ms/37, store_cache_main_boundary=88.4ms/38, store_cache_main_collect=0.5ms/38, store_cache_main_dispatch=15.3ms/38, store_cache_worker_sync=3.2ms/37
+2026-12-28 13:46:01,952 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 121 tokens in 1.50s (159.1 tok/s), prompt: 53704, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.74s, stream_visible_ttft=0.74s
+2026-12-28 13:46:03,818 - omlx.scheduler - INFO - SSD prefetch for 90ba6408-093e-4ea7-b0b7-032a28dbf8c9 started: 7 blocks, 1.16 GB
+2026-12-28 13:46:03,871 - omlx.scheduler - INFO - SSD prefetch for 90ba6408-093e-4ea7-b0b7-032a28dbf8c9 done: 7/7 blocks, 1.16 GB in 0.1s (22590 MB/s)
+2026-12-28 13:46:03,878 - omlx.scheduler - INFO - Prefix cache restore for 90ba6408-093e-4ea7-b0b7-032a28dbf8c9: source=paged cached=53700 suffix=153 blocks=7 lookup=1.463ms reconstruct=5.180ms promote=True
+2026-12-28 13:46:03,883 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 53853 tokens across 10 caches
+2026-12-28 13:46:03,992 - omlx.scheduler - INFO - Reserved prefill capacity for 53853 tokens across 10 caches (+0.23GB)
+2026-12-28 13:46:04,800 - omlx.scheduler - INFO - Using boundary cache snapshot for 90ba6408-093e-4ea7-b0b7-032a28dbf8c9: storing 53849/53966 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:04,801 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=89.3ms/39, prefix_cache_lookup=40.6ms/39, prefix_cache_reconstruct=206.7ms/38, store_cache_main_boundary=90.7ms/39, store_cache_main_collect=0.5ms/39, store_cache_main_dispatch=15.8ms/39, store_cache_worker_sync=3.4ms/38
+2026-12-28 13:46:04,803 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 113 tokens in 0.99s (159.4 tok/s), prompt: 53853, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.28s, stream_visible_ttft=0.28s
+2026-12-28 13:46:05,336 - omlx.scheduler - INFO - SSD prefetch for 126c0a50-9264-4604-9244-ffb5fff00544 started: 7 blocks, 1.16 GB
+2026-12-28 13:46:05,389 - omlx.scheduler - INFO - SSD prefetch for 126c0a50-9264-4604-9244-ffb5fff00544 done: 7/7 blocks, 1.16 GB in 0.1s (22686 MB/s)
+2026-12-28 13:46:05,396 - omlx.scheduler - INFO - Prefix cache restore for 126c0a50-9264-4604-9244-ffb5fff00544: source=paged cached=53849 suffix=214 blocks=7 lookup=1.488ms reconstruct=5.250ms promote=True
+2026-12-28 13:46:05,401 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 54063 tokens across 10 caches
+2026-12-28 13:46:05,515 - omlx.scheduler - INFO - Reserved prefill capacity for 54063 tokens across 10 caches (+0.23GB)
+2026-12-28 13:46:06,960 - omlx.scheduler - INFO - Using boundary cache snapshot for 126c0a50-9264-4604-9244-ffb5fff00544: storing 54059/54277 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:06,961 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=91.5ms/40, prefix_cache_lookup=42.1ms/40, prefix_cache_reconstruct=211.9ms/39, store_cache_main_boundary=93.0ms/40, store_cache_main_collect=0.5ms/40, store_cache_main_dispatch=16.2ms/40, store_cache_worker_sync=3.5ms/39
+2026-12-28 13:46:06,963 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 214 tokens in 1.63s (160.2 tok/s), prompt: 54063, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.29s, stream_visible_ttft=0.29s
+2026-12-28 13:46:07,392 - omlx.scheduler - INFO - SSD prefetch for d1d23211-1747-4209-b948-6a0c7d810dba started: 7 blocks, 1.17 GB
+2026-12-28 13:46:07,444 - omlx.scheduler - INFO - SSD prefetch for d1d23211-1747-4209-b948-6a0c7d810dba done: 7/7 blocks, 1.17 GB in 0.1s (22770 MB/s)
+2026-12-28 13:46:07,456 - omlx.scheduler - INFO - Prefix cache restore for d1d23211-1747-4209-b948-6a0c7d810dba: source=paged cached=54059 suffix=488 blocks=7 lookup=1.478ms reconstruct=9.802ms promote=True
+2026-12-28 13:46:07,461 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 54547 tokens across 10 caches
+2026-12-28 13:46:07,572 - omlx.scheduler - INFO - Reserved prefill capacity for 54547 tokens across 10 caches (+0.23GB)
+2026-12-28 13:46:08,826 - omlx.scheduler - INFO - Using boundary cache snapshot for d1d23211-1747-4209-b948-6a0c7d810dba: storing 54543/54723 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:08,827 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=93.6ms/41, prefix_cache_lookup=43.5ms/41, prefix_cache_reconstruct=221.7ms/40, store_cache_main_boundary=95.3ms/41, store_cache_main_collect=0.5ms/41, store_cache_main_dispatch=16.4ms/41, store_cache_worker_sync=3.6ms/40
+2026-12-28 13:46:08,828 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 176 tokens in 1.44s (158.6 tok/s), prompt: 54547, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.33s
+2026-12-28 13:46:08,996 - omlx.scheduler - INFO - SSD prefetch for d39ae77b-be60-42fe-8dc7-af3779bec996 started: 7 blocks, 1.18 GB
+2026-12-28 13:46:09,048 - omlx.scheduler - INFO - SSD prefetch for d39ae77b-be60-42fe-8dc7-af3779bec996 done: 7/7 blocks, 1.18 GB in 0.1s (22967 MB/s)
+2026-12-28 13:46:09,054 - omlx.scheduler - INFO - Prefix cache restore for d39ae77b-be60-42fe-8dc7-af3779bec996: source=paged cached=54543 suffix=233 blocks=7 lookup=1.496ms reconstruct=4.287ms promote=True
+2026-12-28 13:46:09,059 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 54776 tokens across 10 caches
+2026-12-28 13:46:09,165 - omlx.scheduler - INFO - Reserved prefill capacity for 54776 tokens across 10 caches (+0.22GB)
+2026-12-28 13:46:10,041 - omlx.scheduler - INFO - Using boundary cache snapshot for d39ae77b-be60-42fe-8dc7-af3779bec996: storing 54772/54897 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:10,042 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=95.8ms/42, prefix_cache_lookup=45.0ms/42, prefix_cache_reconstruct=226.0ms/41, store_cache_main_boundary=97.7ms/42, store_cache_main_collect=0.5ms/42, store_cache_main_dispatch=16.8ms/42, store_cache_worker_sync=3.7ms/41
+2026-12-28 13:46:10,043 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 121 tokens in 1.05s (158.2 tok/s), prompt: 54776, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.29s, stream_visible_ttft=0.29s
+2026-12-28 13:46:11,112 - omlx.scheduler - INFO - SSD prefetch for 80195076-63da-41b9-9257-9033f565e813 started: 7 blocks, 1.18 GB
+2026-12-28 13:46:11,164 - omlx.scheduler - INFO - SSD prefetch for 80195076-63da-41b9-9257-9033f565e813 done: 7/7 blocks, 1.18 GB in 0.1s (23469 MB/s)
+2026-12-28 13:46:11,171 - omlx.scheduler - INFO - Prefix cache restore for 80195076-63da-41b9-9257-9033f565e813: source=paged cached=54772 suffix=601 blocks=7 lookup=1.462ms reconstruct=5.399ms promote=True
+2026-12-28 13:46:11,177 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 55373 tokens across 10 caches
+2026-12-28 13:46:11,294 - omlx.scheduler - INFO - Reserved prefill capacity for 55373 tokens across 10 caches (+0.21GB)
+2026-12-28 13:46:15,787 - omlx.scheduler - INFO - Using boundary cache snapshot for 80195076-63da-41b9-9257-9033f565e813: storing 55369/56068 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:15,788 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=96.6ms/43, prefix_cache_lookup=46.5ms/43, prefix_cache_reconstruct=231.4ms/42, store_cache_main_boundary=100.0ms/43, store_cache_main_collect=0.5ms/43, store_cache_main_dispatch=17.3ms/43, store_cache_worker_sync=3.8ms/42
+2026-12-28 13:46:15,791 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 695 tokens in 4.68s (160.3 tok/s), prompt: 55373, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:46:16,587 - omlx.scheduler - INFO - SSD prefetch for 8edf5e12-56c3-4a3e-b305-2c37a1f7cb05 started: 7 blocks, 1.19 GB
+2026-12-28 13:46:16,639 - omlx.scheduler - INFO - SSD prefetch for 8edf5e12-56c3-4a3e-b305-2c37a1f7cb05 done: 7/7 blocks, 1.19 GB in 0.1s (23315 MB/s)
+2026-12-28 13:46:16,646 - omlx.scheduler - INFO - Prefix cache restore for 8edf5e12-56c3-4a3e-b305-2c37a1f7cb05: source=paged cached=55369 suffix=768 blocks=7 lookup=1.516ms reconstruct=5.034ms promote=True
+2026-12-28 13:46:16,651 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 56137 tokens across 10 caches
+2026-12-28 13:46:16,764 - omlx.scheduler - INFO - Reserved prefill capacity for 56137 tokens across 10 caches (+0.20GB)
+2026-12-28 13:46:20,835 - omlx.scheduler - INFO - Using boundary cache snapshot for 8edf5e12-56c3-4a3e-b305-2c37a1f7cb05: storing 56133/56761 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:20,836 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=98.9ms/44, prefix_cache_lookup=48.0ms/44, prefix_cache_reconstruct=236.4ms/43, store_cache_main_boundary=102.3ms/44, store_cache_main_collect=0.6ms/44, store_cache_main_dispatch=17.7ms/44, store_cache_worker_sync=3.9ms/43
+2026-12-28 13:46:20,839 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 624 tokens in 4.25s (159.9 tok/s), prompt: 56137, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:46:21,542 - omlx.scheduler - INFO - SSD prefetch for 9b60ef3f-bfe4-4e8e-8a84-94d2af52d507 started: 7 blocks, 1.21 GB
+2026-12-28 13:46:21,595 - omlx.scheduler - INFO - SSD prefetch for 9b60ef3f-bfe4-4e8e-8a84-94d2af52d507 done: 7/7 blocks, 1.21 GB in 0.1s (23646 MB/s)
+2026-12-28 13:46:21,602 - omlx.scheduler - INFO - Prefix cache restore for 9b60ef3f-bfe4-4e8e-8a84-94d2af52d507: source=paged cached=56133 suffix=717 blocks=7 lookup=1.629ms reconstruct=5.464ms promote=True
+2026-12-28 13:46:21,607 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 56850 tokens across 10 caches
+2026-12-28 13:46:21,727 - omlx.scheduler - INFO - Reserved prefill capacity for 56850 tokens across 10 caches (+0.34GB)
+2026-12-28 13:46:24,970 - omlx.scheduler - INFO - Using boundary cache snapshot for 9b60ef3f-bfe4-4e8e-8a84-94d2af52d507: storing 56846/57342 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:24,971 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=101.2ms/45, prefix_cache_lookup=49.6ms/45, prefix_cache_reconstruct=241.9ms/44, store_cache_main_boundary=104.6ms/45, store_cache_main_collect=0.6ms/45, store_cache_main_dispatch=18.2ms/45, store_cache_worker_sync=4.0ms/44
+2026-12-28 13:46:24,974 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 492 tokens in 3.43s (159.9 tok/s), prompt: 56850, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.36s, stream_visible_ttft=0.36s
+2026-12-28 13:46:25,504 - omlx.scheduler - INFO - SSD prefetch for fd888729-f9a6-4eb2-8225-114641a8ae40 started: 7 blocks, 1.23 GB
+2026-12-28 13:46:25,557 - omlx.scheduler - INFO - SSD prefetch for fd888729-f9a6-4eb2-8225-114641a8ae40 done: 7/7 blocks, 1.23 GB in 0.1s (23904 MB/s)
+2026-12-28 13:46:25,570 - omlx.scheduler - INFO - Prefix cache restore for fd888729-f9a6-4eb2-8225-114641a8ae40: source=paged cached=56846 suffix=1230 blocks=7 lookup=1.823ms reconstruct=11.473ms promote=True
+2026-12-28 13:46:25,575 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 58076 tokens across 10 caches
+2026-12-28 13:46:25,686 - omlx.scheduler - INFO - Reserved prefill capacity for 58076 tokens across 10 caches (+0.34GB)
+2026-12-28 13:46:27,129 - omlx.scheduler - INFO - Using boundary cache snapshot for fd888729-f9a6-4eb2-8225-114641a8ae40: storing 58072/58262 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:46:27,130 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=103.6ms/46, prefix_cache_lookup=51.4ms/46, prefix_cache_reconstruct=253.3ms/45, store_cache_main_boundary=106.9ms/46, store_cache_main_collect=0.6ms/46, store_cache_main_dispatch=18.7ms/46, store_cache_worker_sync=4.1ms/45
+2026-12-28 13:46:27,131 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 186 tokens in 1.63s (159.6 tok/s), prompt: 58076, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.46s, stream_visible_ttft=0.46s
+2026-12-28 13:46:29,193 - omlx.scheduler - INFO - SSD prefetch for 93a1c734-edd1-444e-a012-c045c7d798a7 started: 8 blocks, 1.25 GB
+2026-12-28 13:46:29,246 - omlx.scheduler - INFO - SSD prefetch for 93a1c734-edd1-444e-a012-c045c7d798a7 done: 8/8 blocks, 1.25 GB in 0.1s (24426 MB/s)
+2026-12-28 13:46:29,253 - omlx.scheduler - INFO - Prefix cache restore for 93a1c734-edd1-444e-a012-c045c7d798a7: source=paged cached=58072 suffix=402 blocks=8 lookup=1.554ms reconstruct=5.610ms promote=True
+2026-12-28 13:46:29,259 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 58474 tokens across 10 caches
+2026-12-28 13:46:29,373 - omlx.scheduler - INFO - Reserved prefill capacity for 58474 tokens across 10 caches (+0.32GB)
+2026-12-28 13:46:41,536 - omlx.scheduler - INFO - Using boundary cache snapshot for 93a1c734-edd1-444e-a012-c045c7d798a7: storing 58470/60399 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:41,537 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=105.2ms/47, prefix_cache_lookup=53.0ms/47, prefix_cache_reconstruct=259.0ms/46, store_cache_main_boundary=109.7ms/47, store_cache_main_collect=0.6ms/47, store_cache_main_dispatch=18.8ms/47, store_cache_worker_sync=4.2ms/46
+2026-12-28 13:46:41,542 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1925 tokens in 12.35s (160.0 tok/s), prompt: 58474, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:46:42,012 - omlx.scheduler - INFO - SSD prefetch for 9d4d5caa-2af0-4520-a86f-9933a5130821 started: 8 blocks, 1.26 GB
+2026-12-28 13:46:42,065 - omlx.scheduler - INFO - SSD prefetch for 9d4d5caa-2af0-4520-a86f-9933a5130821 done: 8/8 blocks, 1.26 GB in 0.1s (24474 MB/s)
+2026-12-28 13:46:42,072 - omlx.scheduler - INFO - Prefix cache restore for 9d4d5caa-2af0-4520-a86f-9933a5130821: source=paged cached=58470 suffix=2603 blocks=8 lookup=1.531ms reconstruct=5.324ms promote=True
+2026-12-28 13:46:42,078 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 61073 tokens across 10 caches
+2026-12-28 13:46:42,191 - omlx.scheduler - INFO - Reserved prefill capacity for 61073 tokens across 10 caches (+0.31GB)
+2026-12-28 13:46:52,024 - omlx.scheduler - INFO - Using boundary cache snapshot for 9d4d5caa-2af0-4520-a86f-9933a5130821: storing 61069/62584 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:52,025 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=107.2ms/48, prefix_cache_lookup=54.5ms/48, prefix_cache_reconstruct=264.3ms/47, store_cache_main_boundary=112.0ms/48, store_cache_main_collect=0.6ms/48, store_cache_main_dispatch=19.3ms/48, store_cache_worker_sync=4.4ms/47
+2026-12-28 13:46:52,027 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1511 tokens in 10.02s (159.5 tok/s), prompt: 61073, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.55s, stream_visible_ttft=0.55s
+2026-12-28 13:46:52,193 - omlx.scheduler - INFO - SSD prefetch for 5f48549e-f750-4ed0-b0d2-c8f31e6e4dad started: 8 blocks, 1.32 GB
+2026-12-28 13:46:52,244 - omlx.scheduler - INFO - SSD prefetch for 5f48549e-f750-4ed0-b0d2-c8f31e6e4dad done: 8/8 blocks, 1.32 GB in 0.1s (26719 MB/s)
+2026-12-28 13:46:52,250 - omlx.scheduler - INFO - Prefix cache restore for 5f48549e-f750-4ed0-b0d2-c8f31e6e4dad: source=paged cached=61069 suffix=1556 blocks=8 lookup=1.640ms reconstruct=4.349ms promote=True
+2026-12-28 13:46:52,256 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 62625 tokens across 10 caches
+2026-12-28 13:46:52,371 - omlx.scheduler - INFO - Reserved prefill capacity for 62625 tokens across 10 caches (+0.25GB)
+2026-12-28 13:46:58,711 - omlx.scheduler - INFO - Using boundary cache snapshot for 5f48549e-f750-4ed0-b0d2-c8f31e6e4dad: storing 62621/63594 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:46:58,712 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=109.6ms/49, prefix_cache_lookup=56.1ms/49, prefix_cache_reconstruct=268.6ms/48, store_cache_main_boundary=114.4ms/49, store_cache_main_collect=0.6ms/49, store_cache_main_dispatch=19.8ms/49, store_cache_worker_sync=4.5ms/48
+2026-12-28 13:46:58,715 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 969 tokens in 6.52s (158.9 tok/s), prompt: 62625, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.43s, stream_visible_ttft=0.43s
+2026-12-28 13:46:59,117 - omlx.scheduler - INFO - SSD prefetch for 96129e14-640f-4ee2-97ca-aefc37b1682a started: 8 blocks, 1.35 GB
+2026-12-28 13:46:59,170 - omlx.scheduler - INFO - SSD prefetch for 96129e14-640f-4ee2-97ca-aefc37b1682a done: 8/8 blocks, 1.35 GB in 0.1s (26307 MB/s)
+2026-12-28 13:46:59,184 - omlx.scheduler - INFO - Prefix cache restore for 96129e14-640f-4ee2-97ca-aefc37b1682a: source=paged cached=62621 suffix=1417 blocks=8 lookup=1.783ms reconstruct=12.364ms promote=True
+2026-12-28 13:46:59,190 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 64038 tokens across 10 caches
+2026-12-28 13:46:59,312 - omlx.scheduler - INFO - Reserved prefill capacity for 64038 tokens across 10 caches (+0.22GB)
+2026-12-28 13:47:07,623 - omlx.scheduler - INFO - Using boundary cache snapshot for 96129e14-640f-4ee2-97ca-aefc37b1682a: storing 64034/65319 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:47:07,624 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=111.5ms/50, prefix_cache_lookup=57.9ms/50, prefix_cache_reconstruct=281.0ms/49, store_cache_main_boundary=117.0ms/50, store_cache_main_collect=0.6ms/50, store_cache_main_dispatch=19.9ms/50, store_cache_worker_sync=4.7ms/49
+2026-12-28 13:47:07,629 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1281 tokens in 8.51s (158.5 tok/s), prompt: 64038, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.43s, stream_visible_ttft=0.43s
+2026-12-28 13:47:08,218 - omlx.scheduler - INFO - SSD prefetch for 26efd73c-1524-45ba-9cc0-98e956822b84 started: 8 blocks, 1.38 GB
+2026-12-28 13:47:08,270 - omlx.scheduler - INFO - SSD prefetch for 26efd73c-1524-45ba-9cc0-98e956822b84 done: 8/8 blocks, 1.38 GB in 0.1s (26948 MB/s)
+2026-12-28 13:47:08,278 - omlx.scheduler - INFO - Prefix cache restore for 26efd73c-1524-45ba-9cc0-98e956822b84: source=paged cached=64034 suffix=2067 blocks=8 lookup=1.956ms reconstruct=5.728ms promote=True
+2026-12-28 13:47:08,284 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 66101 tokens across 10 caches
+2026-12-28 13:47:08,407 - omlx.scheduler - INFO - Reserved prefill capacity for 66101 tokens across 10 caches (+0.37GB)
+2026-12-28 13:47:10,793 - omlx.scheduler - INFO - Using boundary cache snapshot for 26efd73c-1524-45ba-9cc0-98e956822b84: storing 66097/66411 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:47:10,793 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=113.7ms/51, prefix_cache_lookup=59.9ms/51, prefix_cache_reconstruct=286.7ms/50, store_cache_main_boundary=119.3ms/51, store_cache_main_collect=0.6ms/51, store_cache_main_dispatch=20.1ms/51, store_cache_worker_sync=4.8ms/50
+2026-12-28 13:47:10,795 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 310 tokens in 2.58s (153.3 tok/s), prompt: 66101, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.56s, stream_visible_ttft=0.56s
+2026-12-28 13:47:12,678 - omlx.scheduler - INFO - SSD prefetch for 885df7b1-7f50-45bb-b176-f451007cb53c started: 9 blocks, 1.43 GB
+2026-12-28 13:47:12,730 - omlx.scheduler - INFO - SSD prefetch for 885df7b1-7f50-45bb-b176-f451007cb53c done: 9/9 blocks, 1.43 GB in 0.1s (28572 MB/s)
+2026-12-28 13:47:12,793 - omlx.scheduler - INFO - Prefix cache restore for 885df7b1-7f50-45bb-b176-f451007cb53c: source=paged cached=66097 suffix=402 blocks=9 lookup=1.705ms reconstruct=61.055ms promote=True
+2026-12-28 13:47:12,798 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 66499 tokens across 10 caches
+2026-12-28 13:47:12,865 - omlx.scheduler - INFO - Reserved prefill capacity for 66499 tokens across 10 caches (+0.32GB)
+2026-12-28 13:47:33,872 - omlx.scheduler - INFO - Using boundary cache snapshot for 885df7b1-7f50-45bb-b176-f451007cb53c: storing 66495/69718 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:47:33,874 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=115.4ms/52, prefix_cache_lookup=61.6ms/52, prefix_cache_reconstruct=347.8ms/51, store_cache_main_boundary=122.0ms/52, store_cache_main_collect=0.7ms/52, store_cache_main_dispatch=21.1ms/52, store_cache_worker_sync=4.9ms/51
+2026-12-28 13:47:33,885 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 3219 tokens in 21.21s (154.2 tok/s), prompt: 66499, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.33s
+2026-12-28 13:47:34,038 - omlx.scheduler - INFO - SSD prefetch for 0d1bab0f-689f-402f-bd9a-bb73c011b923 started: 9 blocks, 1.43 GB
+2026-12-28 13:47:34,091 - omlx.scheduler - INFO - SSD prefetch for 0d1bab0f-689f-402f-bd9a-bb73c011b923 done: 9/9 blocks, 1.43 GB in 0.1s (27856 MB/s)
+2026-12-28 13:47:34,153 - omlx.scheduler - INFO - Prefix cache restore for 0d1bab0f-689f-402f-bd9a-bb73c011b923: source=paged cached=66495 suffix=3424 blocks=9 lookup=1.750ms reconstruct=59.769ms promote=True
+2026-12-28 13:47:34,159 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 69919 tokens across 10 caches
+2026-12-28 13:47:34,218 - omlx.scheduler - INFO - Reserved prefill capacity for 69919 tokens across 10 caches (+0.31GB)
+2026-12-28 13:47:35,412 - omlx.scheduler - INFO - Using boundary cache snapshot for 0d1bab0f-689f-402f-bd9a-bb73c011b923: storing 69915/70032 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:47:35,413 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.4ms/4, boundary_capture_sync=9.6ms/4, boundary_snapshot_save=20.7ms/4, cleanup_finished_sync=118.1ms/53, prefix_cache_lookup=63.3ms/53, prefix_cache_reconstruct=407.5ms/52, store_cache_main_boundary=124.3ms/53, store_cache_main_collect=0.7ms/53, store_cache_main_dispatch=21.5ms/53, store_cache_worker_sync=5.1ms/52
+2026-12-28 13:47:35,415 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 113 tokens in 1.38s (151.0 tok/s), prompt: 69919, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.63s, stream_visible_ttft=0.63s
+2026-12-28 13:47:35,527 - omlx.scheduler - INFO - SSD prefetch for 6b6ac8b8-edae-4d70-9376-d5e27fd3b4a1 started: 9 blocks, 1.51 GB
+2026-12-28 13:47:35,579 - omlx.scheduler - INFO - SSD prefetch for 6b6ac8b8-edae-4d70-9376-d5e27fd3b4a1 done: 9/9 blocks, 1.51 GB in 0.1s (29514 MB/s)
+2026-12-28 13:47:35,640 - omlx.scheduler - INFO - Prefix cache restore for 6b6ac8b8-edae-4d70-9376-d5e27fd3b4a1: source=paged cached=69915 suffix=2847 blocks=9 lookup=1.931ms reconstruct=58.073ms promote=True
+2026-12-28 13:47:35,646 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 72762 tokens across 10 caches
+2026-12-28 13:47:35,711 - omlx.scheduler - INFO - Reserved prefill capacity for 72762 tokens across 10 caches (+0.39GB)
+2026-12-28 13:47:50,989 - omlx.scheduler - INFO - Using boundary cache snapshot for 6b6ac8b8-edae-4d70-9376-d5e27fd3b4a1: storing 73728/75057 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:47:50,990 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=120.4ms/54, prefix_cache_lookup=65.2ms/54, prefix_cache_reconstruct=465.6ms/53, store_cache_main_boundary=126.8ms/54, store_cache_main_collect=0.7ms/54, store_cache_main_dispatch=22.1ms/54, store_cache_worker_sync=5.2ms/53
+2026-12-28 13:47:51,001 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2295 tokens in 15.48s (153.9 tok/s), prompt: 72762, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.57s, stream_visible_ttft=0.57s
+2026-12-28 13:47:51,756 - omlx.scheduler - INFO - SSD prefetch for e5103263-2257-448b-935d-589201977c30 started: 9 blocks, 1.59 GB
+2026-12-28 13:47:51,861 - omlx.scheduler - INFO - SSD prefetch for e5103263-2257-448b-935d-589201977c30 done: 9/9 blocks, 1.59 GB in 0.1s (15555 MB/s)
+2026-12-28 13:47:51,934 - omlx.scheduler - INFO - Prefix cache restore for e5103263-2257-448b-935d-589201977c30: source=paged cached=73728 suffix=1474 blocks=9 lookup=2.283ms reconstruct=70.602ms promote=True
+2026-12-28 13:47:51,940 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 75202 tokens across 10 caches
+2026-12-28 13:47:52,004 - omlx.scheduler - INFO - Reserved prefill capacity for 75202 tokens across 10 caches (+0.33GB)
+2026-12-28 13:47:54,340 - omlx.scheduler - INFO - Using boundary cache snapshot for e5103263-2257-448b-935d-589201977c30: storing 75198/75524 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:47:54,341 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=122.6ms/55, prefix_cache_lookup=67.5ms/55, prefix_cache_reconstruct=536.2ms/54, store_cache_main_boundary=129.1ms/55, store_cache_main_collect=0.7ms/55, store_cache_main_dispatch=22.6ms/55, store_cache_worker_sync=5.4ms/54
+2026-12-28 13:47:54,344 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 322 tokens in 2.59s (153.5 tok/s), prompt: 75202, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.49s, stream_visible_ttft=0.49s
+2026-12-28 13:47:55,219 - omlx.scheduler - INFO - SSD prefetch for fcf7aaf6-0630-45cb-89f9-e0d157e57cdc started: 10 blocks, 1.62 GB
+2026-12-28 13:47:55,323 - omlx.scheduler - INFO - SSD prefetch for fcf7aaf6-0630-45cb-89f9-e0d157e57cdc done: 10/10 blocks, 1.62 GB in 0.1s (15885 MB/s)
+2026-12-28 13:47:55,399 - omlx.scheduler - INFO - Prefix cache restore for fcf7aaf6-0630-45cb-89f9-e0d157e57cdc: source=paged cached=75198 suffix=893 blocks=10 lookup=2.463ms reconstruct=72.865ms promote=True
+2026-12-28 13:47:55,405 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 76091 tokens across 10 caches
+2026-12-28 13:47:55,465 - omlx.scheduler - INFO - Reserved prefill capacity for 76091 tokens across 10 caches (+0.30GB)
+2026-12-28 13:48:12,446 - omlx.scheduler - INFO - Using boundary cache snapshot for fcf7aaf6-0630-45cb-89f9-e0d157e57cdc: storing 76087/78678 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:12,447 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=124.9ms/56, prefix_cache_lookup=70.0ms/56, prefix_cache_reconstruct=609.0ms/55, store_cache_main_boundary=131.6ms/56, store_cache_main_collect=0.7ms/56, store_cache_main_dispatch=23.1ms/56, store_cache_worker_sync=5.5ms/55
+2026-12-28 13:48:12,458 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2587 tokens in 17.24s (154.0 tok/s), prompt: 76091, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.44s, stream_visible_ttft=0.44s
+2026-12-28 13:48:12,837 - omlx.scheduler - INFO - SSD prefetch for 3c296190-02f0-4ccf-a46b-3d81fa02bf26 started: 10 blocks, 1.64 GB
+2026-12-28 13:48:12,941 - omlx.scheduler - INFO - SSD prefetch for 3c296190-02f0-4ccf-a46b-3d81fa02bf26 done: 10/10 blocks, 1.64 GB in 0.1s (16067 MB/s)
+2026-12-28 13:48:13,025 - omlx.scheduler - INFO - Prefix cache restore for 3c296190-02f0-4ccf-a46b-3d81fa02bf26: source=paged cached=76087 suffix=2736 blocks=10 lookup=2.423ms reconstruct=81.149ms promote=True
+2026-12-28 13:48:13,032 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 78823 tokens across 10 caches
+2026-12-28 13:48:13,105 - omlx.scheduler - INFO - Reserved prefill capacity for 78823 tokens across 10 caches (+0.28GB)
+2026-12-28 13:48:16,517 - omlx.scheduler - INFO - Using boundary cache snapshot for 3c296190-02f0-4ccf-a46b-3d81fa02bf26: storing 78819/79288 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:16,518 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=127.3ms/57, prefix_cache_lookup=72.4ms/57, prefix_cache_reconstruct=690.2ms/56, store_cache_main_boundary=134.0ms/57, store_cache_main_collect=0.7ms/57, store_cache_main_dispatch=23.5ms/57, store_cache_worker_sync=5.7ms/56
+2026-12-28 13:48:16,522 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 465 tokens in 3.69s (153.2 tok/s), prompt: 78823, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.65s, stream_visible_ttft=0.65s
+2026-12-28 13:48:17,522 - omlx.scheduler - INFO - SSD prefetch for 0a87911c-f015-4d28-b67c-9827285403e1 started: 10 blocks, 1.70 GB
+2026-12-28 13:48:17,626 - omlx.scheduler - INFO - SSD prefetch for 0a87911c-f015-4d28-b67c-9827285403e1 done: 10/10 blocks, 1.70 GB in 0.1s (16634 MB/s)
+2026-12-28 13:48:17,703 - omlx.scheduler - INFO - Prefix cache restore for 0a87911c-f015-4d28-b67c-9827285403e1: source=paged cached=78819 suffix=1351 blocks=10 lookup=2.495ms reconstruct=73.756ms promote=True
+2026-12-28 13:48:17,710 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 80170 tokens across 10 caches
+2026-12-28 13:48:17,771 - omlx.scheduler - INFO - Reserved prefill capacity for 80170 tokens across 10 caches (+0.22GB)
+2026-12-28 13:48:19,031 - omlx.scheduler - INFO - Using boundary cache snapshot for 0a87911c-f015-4d28-b67c-9827285403e1: storing 80166/80326 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:19,032 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=129.9ms/58, prefix_cache_lookup=74.9ms/58, prefix_cache_reconstruct=763.9ms/57, store_cache_main_boundary=136.4ms/58, store_cache_main_collect=0.7ms/58, store_cache_main_dispatch=24.1ms/58, store_cache_worker_sync=5.8ms/57
+2026-12-28 13:48:19,034 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 156 tokens in 1.52s (151.8 tok/s), prompt: 80170, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.49s, stream_visible_ttft=0.49s
+2026-12-28 13:48:20,114 - omlx.scheduler - INFO - SSD prefetch for d81229bc-978c-40be-9802-99eedac1b59e started: 10 blocks, 1.73 GB
+2026-12-28 13:48:20,219 - omlx.scheduler - INFO - SSD prefetch for d81229bc-978c-40be-9802-99eedac1b59e done: 10/10 blocks, 1.73 GB in 0.1s (16917 MB/s)
+2026-12-28 13:48:20,297 - omlx.scheduler - INFO - Prefix cache restore for d81229bc-978c-40be-9802-99eedac1b59e: source=paged cached=80166 suffix=195 blocks=10 lookup=2.508ms reconstruct=74.893ms promote=True
+2026-12-28 13:48:20,304 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 80361 tokens across 10 caches
+2026-12-28 13:48:20,365 - omlx.scheduler - INFO - Reserved prefill capacity for 80361 tokens across 10 caches (+0.19GB)
+2026-12-28 13:48:21,281 - omlx.scheduler - INFO - Using boundary cache snapshot for d81229bc-978c-40be-9802-99eedac1b59e: storing 80357/80484 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:21,282 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=132.5ms/59, prefix_cache_lookup=77.4ms/59, prefix_cache_reconstruct=838.8ms/58, store_cache_main_boundary=138.8ms/59, store_cache_main_collect=0.8ms/59, store_cache_main_dispatch=24.5ms/59, store_cache_worker_sync=6.0ms/58
+2026-12-28 13:48:21,284 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 123 tokens in 1.17s (151.8 tok/s), prompt: 80361, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.36s, stream_visible_ttft=0.36s
+2026-12-28 13:48:21,738 - omlx.scheduler - INFO - SSD prefetch for c5e8c582-9069-4220-93b6-be489eedfa38 started: 10 blocks, 1.73 GB
+2026-12-28 13:48:21,843 - omlx.scheduler - INFO - SSD prefetch for c5e8c582-9069-4220-93b6-be489eedfa38 done: 10/10 blocks, 1.73 GB in 0.1s (16969 MB/s)
+2026-12-28 13:48:21,926 - omlx.scheduler - INFO - Prefix cache restore for c5e8c582-9069-4220-93b6-be489eedfa38: source=paged cached=80357 suffix=264 blocks=10 lookup=2.449ms reconstruct=80.745ms promote=True
+2026-12-28 13:48:21,933 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 80621 tokens across 10 caches
+2026-12-28 13:48:21,997 - omlx.scheduler - INFO - Reserved prefill capacity for 80621 tokens across 10 caches (+0.19GB)
+2026-12-28 13:48:22,933 - omlx.scheduler - INFO - Using boundary cache snapshot for c5e8c582-9069-4220-93b6-be489eedfa38: storing 80617/80744 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:22,934 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/5, boundary_capture_sync=12.1ms/5, boundary_snapshot_save=25.6ms/5, cleanup_finished_sync=135.1ms/60, prefix_cache_lookup=79.8ms/60, prefix_cache_reconstruct=919.6ms/59, store_cache_main_boundary=141.0ms/60, store_cache_main_collect=0.8ms/60, store_cache_main_dispatch=24.9ms/60, store_cache_worker_sync=6.1ms/59
+2026-12-28 13:48:22,936 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 123 tokens in 1.20s (151.2 tok/s), prompt: 80621, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.39s, stream_visible_ttft=0.39s
+2026-12-28 13:48:25,102 - omlx.scheduler - INFO - SSD prefetch for b24fa937-8238-4919-b042-07ca7c6991fa started: 10 blocks, 1.74 GB
+2026-12-28 13:48:25,206 - omlx.scheduler - INFO - SSD prefetch for b24fa937-8238-4919-b042-07ca7c6991fa done: 10/10 blocks, 1.74 GB in 0.1s (17070 MB/s)
+2026-12-28 13:48:25,283 - omlx.scheduler - INFO - Prefix cache restore for b24fa937-8238-4919-b042-07ca7c6991fa: source=paged cached=80617 suffix=247 blocks=10 lookup=2.613ms reconstruct=74.543ms promote=True
+2026-12-28 13:48:25,289 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 80864 tokens across 10 caches
+2026-12-28 13:48:25,351 - omlx.scheduler - INFO - Reserved prefill capacity for 80864 tokens across 10 caches (+0.18GB)
+2026-12-28 13:48:37,638 - omlx.scheduler - INFO - Using boundary cache snapshot for b24fa937-8238-4919-b042-07ca7c6991fa: storing 81920/82722 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:48:37,640 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/6, boundary_capture_sync=14.6ms/6, boundary_snapshot_save=33.0ms/6, cleanup_finished_sync=137.4ms/61, prefix_cache_lookup=82.4ms/61, prefix_cache_reconstruct=994.1ms/60, store_cache_main_boundary=143.9ms/61, store_cache_main_collect=0.8ms/61, store_cache_main_dispatch=26.0ms/61, store_cache_worker_sync=6.3ms/60
+2026-12-28 13:48:37,648 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1858 tokens in 12.55s (152.6 tok/s), prompt: 80864, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.37s, stream_visible_ttft=0.37s
+2026-12-28 13:48:38,795 - omlx.scheduler - INFO - SSD prefetch for 73e381b2-3e57-40ae-909e-8738785ec1fb started: 10 blocks, 1.77 GB
+2026-12-28 13:48:38,900 - omlx.scheduler - INFO - SSD prefetch for 73e381b2-3e57-40ae-909e-8738785ec1fb done: 10/10 blocks, 1.77 GB in 0.1s (17278 MB/s)
+2026-12-28 13:48:38,978 - omlx.scheduler - INFO - Prefix cache restore for 73e381b2-3e57-40ae-909e-8738785ec1fb: source=paged cached=81920 suffix=2574 blocks=10 lookup=2.588ms reconstruct=75.434ms promote=True
+2026-12-28 13:48:38,985 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 84494 tokens across 10 caches
+2026-12-28 13:48:39,051 - omlx.scheduler - INFO - Reserved prefill capacity for 84494 tokens across 10 caches (+0.33GB)
+2026-12-28 13:48:43,278 - omlx.scheduler - INFO - Using boundary cache snapshot for 73e381b2-3e57-40ae-909e-8738785ec1fb: storing 84490/85085 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:43,279 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/6, boundary_capture_sync=14.6ms/6, boundary_snapshot_save=33.0ms/6, cleanup_finished_sync=140.0ms/62, prefix_cache_lookup=85.0ms/62, prefix_cache_reconstruct=1069.5ms/61, store_cache_main_boundary=146.2ms/62, store_cache_main_collect=0.8ms/62, store_cache_main_dispatch=26.5ms/62, store_cache_worker_sync=6.4ms/61
+2026-12-28 13:48:43,282 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 591 tokens in 4.49s (153.0 tok/s), prompt: 84494, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.63s, stream_visible_ttft=0.63s
+2026-12-28 13:48:43,771 - omlx.scheduler - INFO - SSD prefetch for 83e71bbb-4ec8-4fb8-8c74-6761554a6681 started: 11 blocks, 1.82 GB
+2026-12-28 13:48:43,875 - omlx.scheduler - INFO - SSD prefetch for 83e71bbb-4ec8-4fb8-8c74-6761554a6681 done: 11/11 blocks, 1.82 GB in 0.1s (17835 MB/s)
+2026-12-28 13:48:43,957 - omlx.scheduler - INFO - Prefix cache restore for 83e71bbb-4ec8-4fb8-8c74-6761554a6681: source=paged cached=84490 suffix=1113 blocks=11 lookup=2.720ms reconstruct=78.105ms promote=True
+2026-12-28 13:48:43,964 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 85603 tokens across 10 caches
+2026-12-28 13:48:44,030 - omlx.scheduler - INFO - Reserved prefill capacity for 85603 tokens across 10 caches (+0.28GB)
+2026-12-28 13:48:45,867 - omlx.scheduler - INFO - Using boundary cache snapshot for 83e71bbb-4ec8-4fb8-8c74-6761554a6681: storing 85599/85851 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:45,868 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/6, boundary_capture_sync=14.6ms/6, boundary_snapshot_save=33.0ms/6, cleanup_finished_sync=142.2ms/63, prefix_cache_lookup=87.7ms/63, prefix_cache_reconstruct=1147.6ms/62, store_cache_main_boundary=148.5ms/63, store_cache_main_collect=0.8ms/63, store_cache_main_dispatch=26.6ms/63, store_cache_worker_sync=6.6ms/62
+2026-12-28 13:48:45,869 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 248 tokens in 2.10s (152.3 tok/s), prompt: 85603, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.47s, stream_visible_ttft=0.47s
+2026-12-28 13:48:47,245 - omlx.scheduler - INFO - SSD prefetch for e0621760-26c8-4b4c-9e13-6630afe60c83 started: 11 blocks, 1.85 GB
+2026-12-28 13:48:47,350 - omlx.scheduler - INFO - SSD prefetch for e0621760-26c8-4b4c-9e13-6630afe60c83 done: 11/11 blocks, 1.85 GB in 0.1s (18041 MB/s)
+2026-12-28 13:48:47,433 - omlx.scheduler - INFO - Prefix cache restore for e0621760-26c8-4b4c-9e13-6630afe60c83: source=paged cached=85599 suffix=422 blocks=11 lookup=2.724ms reconstruct=79.926ms promote=True
+2026-12-28 13:48:47,440 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 86021 tokens across 10 caches
+2026-12-28 13:48:47,506 - omlx.scheduler - INFO - Reserved prefill capacity for 86021 tokens across 10 caches (+0.25GB)
+2026-12-28 13:48:48,214 - omlx.scheduler - INFO - Using boundary cache snapshot for e0621760-26c8-4b4c-9e13-6630afe60c83: storing 86017/86107 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:48,215 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/6, boundary_capture_sync=14.6ms/6, boundary_snapshot_save=33.0ms/6, cleanup_finished_sync=144.4ms/64, prefix_cache_lookup=90.4ms/64, prefix_cache_reconstruct=1227.5ms/63, store_cache_main_boundary=150.8ms/64, store_cache_main_collect=0.8ms/64, store_cache_main_dispatch=26.7ms/64, store_cache_worker_sync=6.8ms/63
+2026-12-28 13:48:48,216 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 86 tokens in 0.97s (151.5 tok/s), prompt: 86021, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.41s, stream_visible_ttft=0.41s
+2026-12-28 13:48:49,782 - omlx.scheduler - INFO - SSD prefetch for fe9c7f93-1508-4e76-9080-af4e6de05b55 started: 11 blocks, 1.86 GB
+2026-12-28 13:48:49,887 - omlx.scheduler - INFO - SSD prefetch for fe9c7f93-1508-4e76-9080-af4e6de05b55 done: 11/11 blocks, 1.86 GB in 0.1s (18160 MB/s)
+2026-12-28 13:48:49,971 - omlx.scheduler - INFO - Prefix cache restore for fe9c7f93-1508-4e76-9080-af4e6de05b55: source=paged cached=86017 suffix=523 blocks=11 lookup=2.705ms reconstruct=81.039ms promote=True
+2026-12-28 13:48:49,977 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 86540 tokens across 10 caches
+2026-12-28 13:48:50,043 - omlx.scheduler - INFO - Reserved prefill capacity for 86540 tokens across 10 caches (+0.24GB)
+2026-12-28 13:48:54,186 - omlx.scheduler - INFO - Using boundary cache snapshot for fe9c7f93-1508-4e76-9080-af4e6de05b55: storing 86536/87149 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:48:54,187 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/6, boundary_capture_sync=14.6ms/6, boundary_snapshot_save=33.0ms/6, cleanup_finished_sync=147.0ms/65, prefix_cache_lookup=93.1ms/65, prefix_cache_reconstruct=1308.6ms/64, store_cache_main_boundary=153.1ms/65, store_cache_main_collect=0.8ms/65, store_cache_main_dispatch=27.2ms/65, store_cache_worker_sync=6.9ms/64
+2026-12-28 13:48:54,189 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 609 tokens in 4.41s (152.6 tok/s), prompt: 86540, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.42s, stream_visible_ttft=0.42s
+2026-12-28 13:48:54,347 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 22861 tokens across 10 caches
+2026-12-28 13:48:55,212 - omlx.scheduler - INFO - Reserved prefill capacity for 22861 tokens across 10 caches (+0.47GB)
+2026-12-28 13:49:29,019 - omlx.scheduler - INFO - Using boundary cache snapshot for 89466503-5b08-4587-85ad-d70fe4fc0214: storing 24576/28203 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 13:49:29,020 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.8ms/7, boundary_capture_sync=16.8ms/7, boundary_snapshot_save=38.4ms/7, cleanup_finished_sync=149.5ms/66, prefix_cache_lookup=94.3ms/66, prefix_cache_reconstruct=1308.6ms/64, store_cache_main_boundary=155.5ms/66, store_cache_main_collect=0.8ms/66, store_cache_main_dispatch=27.3ms/66, store_cache_worker_sync=7.1ms/65
+2026-12-28 13:49:29,021 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 5342 tokens in 34.68s (165.8 tok/s), prompt: 22861, finish_reason=stop, max_tokens=32768, request_max_tokens=None, stream_model_ttft=2.46s, stream_visible_ttft=2.46s
+2026-12-28 13:49:29,130 - omlx.scheduler - INFO - SSD prefetch for e054878d-9c50-4b60-950c-be4ec6f4782c started: 11 blocks, 1.87 GB
+2026-12-28 13:49:29,234 - omlx.scheduler - INFO - SSD prefetch for e054878d-9c50-4b60-950c-be4ec6f4782c done: 11/11 blocks, 1.87 GB in 0.1s (18250 MB/s)
+2026-12-28 13:49:29,307 - omlx.scheduler - INFO - Prefix cache restore for e054878d-9c50-4b60-950c-be4ec6f4782c: source=paged cached=86536 suffix=696 blocks=11 lookup=2.681ms reconstruct=69.894ms promote=True
+2026-12-28 13:49:29,313 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 87232 tokens across 10 caches
+2026-12-28 13:49:29,380 - omlx.scheduler - INFO - Reserved prefill capacity for 87232 tokens across 10 caches (+0.23GB)
+2026-12-28 13:49:56,859 - omlx.scheduler - INFO - Using boundary cache snapshot for e054878d-9c50-4b60-950c-be4ec6f4782c: storing 90112/91399 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:49:56,860 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.9ms/8, boundary_capture_sync=19.3ms/8, boundary_snapshot_save=46.7ms/8, cleanup_finished_sync=151.0ms/67, prefix_cache_lookup=97.0ms/67, prefix_cache_reconstruct=1378.5ms/65, store_cache_main_boundary=158.1ms/67, store_cache_main_collect=0.9ms/67, store_cache_main_dispatch=27.5ms/67, store_cache_worker_sync=7.2ms/66
+2026-12-28 13:49:56,883 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 4167 tokens in 59.96s (152.5 tok/s), prompt: 87232, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=32.62s, stream_visible_ttft=32.63s
+2026-12-28 13:49:57,416 - omlx.scheduler - INFO - SSD prefetch for 3555a994-0ddc-4440-9351-feda804e7af5 started: 11 blocks, 1.87 GB
+2026-12-28 13:49:57,521 - omlx.scheduler - INFO - SSD prefetch for 3555a994-0ddc-4440-9351-feda804e7af5 done: 11/11 blocks, 1.87 GB in 0.1s (18278 MB/s)
+2026-12-28 13:49:57,599 - omlx.scheduler - INFO - Prefix cache restore for 3555a994-0ddc-4440-9351-feda804e7af5: source=paged cached=86536 suffix=5232 blocks=11 lookup=2.883ms reconstruct=75.624ms promote=True
+2026-12-28 13:49:57,604 - omlx.scheduler - INFO - prefix cache: request 3555a994-0ddc-4440-9351-feda804e7af5 re-prefills 5232 of 91768 tokens (reused 86536); closest stored sequence e054878d-9c50-4b60-950c-be4ec6f4782c shares the first 89058 of 90112 comparable tokens before diverging
+2026-12-28 13:49:57,604 - omlx.scheduler - INFO - prefix cache: request 3555a994-0ddc-4440-9351-feda804e7af5 leaves a stored prompt at token 89058 (reused 86536); its prefill stops there to keep a shared tail
+2026-12-28 13:49:57,606 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 91768 tokens across 10 caches
+2026-12-28 13:49:57,674 - omlx.scheduler - INFO - Reserved prefill capacity for 91768 tokens across 10 caches (+0.41GB)
+2026-12-28 13:50:04,341 - omlx.scheduler - INFO - Using boundary cache snapshot for 3555a994-0ddc-4440-9351-feda804e7af5: storing 91764/92651 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:50:04,344 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.9ms/8, boundary_capture_sync=19.3ms/8, boundary_snapshot_save=46.7ms/8, cleanup_finished_sync=152.6ms/68, prefix_cache_lookup=99.9ms/68, prefix_cache_reconstruct=1454.1ms/66, store_cache_main_boundary=163.3ms/68, store_cache_main_collect=0.9ms/68, store_cache_main_dispatch=27.6ms/68, store_cache_worker_sync=7.4ms/67
+2026-12-28 13:50:04,352 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 883 tokens in 6.94s (150.4 tok/s), prompt: 91768, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.07s, stream_visible_ttft=1.07s
+2026-12-28 13:50:04,828 - omlx.scheduler - INFO - SSD prefetch for d5bfb73d-600f-4b5c-b1e3-e382cc1e94f8 started: 12 blocks, 1.98 GB
+2026-12-28 13:50:04,931 - omlx.scheduler - INFO - SSD prefetch for d5bfb73d-600f-4b5c-b1e3-e382cc1e94f8 done: 12/12 blocks, 1.98 GB in 0.1s (19562 MB/s)
+2026-12-28 13:50:05,016 - omlx.scheduler - INFO - Prefix cache restore for d5bfb73d-600f-4b5c-b1e3-e382cc1e94f8: source=paged cached=91764 suffix=1969 blocks=12 lookup=2.840ms reconstruct=81.562ms promote=True
+2026-12-28 13:50:05,022 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 93733 tokens across 10 caches
+2026-12-28 13:50:05,092 - omlx.scheduler - INFO - Reserved prefill capacity for 93733 tokens across 10 caches (+0.30GB)
+2026-12-28 13:50:12,653 - omlx.scheduler - INFO - Using boundary cache snapshot for d5bfb73d-600f-4b5c-b1e3-e382cc1e94f8: storing 93729/94825 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:12,654 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.9ms/8, boundary_capture_sync=19.3ms/8, boundary_snapshot_save=46.7ms/8, cleanup_finished_sync=154.1ms/69, prefix_cache_lookup=102.7ms/69, prefix_cache_reconstruct=1535.6ms/67, store_cache_main_boundary=165.6ms/69, store_cache_main_collect=0.9ms/69, store_cache_main_dispatch=28.1ms/69, store_cache_worker_sync=7.4ms/68
+2026-12-28 13:50:12,660 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 1092 tokens in 7.84s (150.2 tok/s), prompt: 93733, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.57s, stream_visible_ttft=0.57s
+2026-12-28 13:50:13,316 - omlx.scheduler - INFO - SSD prefetch for 7fa0f1d4-29fe-4848-a9f7-55eb647f579f started: 12 blocks, 2.02 GB
+2026-12-28 13:50:13,421 - omlx.scheduler - INFO - SSD prefetch for 7fa0f1d4-29fe-4848-a9f7-55eb647f579f done: 12/12 blocks, 2.02 GB in 0.1s (19776 MB/s)
+2026-12-28 13:50:13,514 - omlx.scheduler - INFO - Prefix cache restore for 7fa0f1d4-29fe-4848-a9f7-55eb647f579f: source=paged cached=93729 suffix=1846 blocks=12 lookup=2.892ms reconstruct=89.935ms promote=True
+2026-12-28 13:50:13,521 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 95575 tokens across 10 caches
+2026-12-28 13:50:13,591 - omlx.scheduler - INFO - Reserved prefill capacity for 95575 tokens across 10 caches (+0.25GB)
+2026-12-28 13:50:17,282 - omlx.scheduler - INFO - Using boundary cache snapshot for 7fa0f1d4-29fe-4848-a9f7-55eb647f579f: storing 95571/96086 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:17,284 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.9ms/8, boundary_capture_sync=19.3ms/8, boundary_snapshot_save=46.7ms/8, cleanup_finished_sync=155.6ms/70, prefix_cache_lookup=105.6ms/70, prefix_cache_reconstruct=1625.6ms/68, store_cache_main_boundary=168.0ms/70, store_cache_main_collect=0.9ms/70, store_cache_main_dispatch=28.6ms/70, store_cache_worker_sync=7.5ms/69
+2026-12-28 13:50:17,286 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 511 tokens in 3.97s (149.9 tok/s), prompt: 95575, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.56s, stream_visible_ttft=0.57s
+2026-12-28 13:50:17,456 - omlx.scheduler - INFO - SSD prefetch for 3cc95d9d-ef87-4e73-8cde-6076f6df59e3 started: 12 blocks, 2.06 GB
+2026-12-28 13:50:17,560 - omlx.scheduler - INFO - SSD prefetch for 3cc95d9d-ef87-4e73-8cde-6076f6df59e3 done: 12/12 blocks, 2.06 GB in 0.1s (20172 MB/s)
+2026-12-28 13:50:17,639 - omlx.scheduler - INFO - Prefix cache restore for 3cc95d9d-ef87-4e73-8cde-6076f6df59e3: source=paged cached=95571 suffix=629 blocks=12 lookup=2.950ms reconstruct=74.884ms promote=True
+2026-12-28 13:50:17,646 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 96200 tokens across 10 caches
+2026-12-28 13:50:17,718 - omlx.scheduler - INFO - Reserved prefill capacity for 96200 tokens across 10 caches (+0.22GB)
+2026-12-28 13:50:19,319 - omlx.scheduler - INFO - Using boundary cache snapshot for 3cc95d9d-ef87-4e73-8cde-6076f6df59e3: storing 96196/96414 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:19,321 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.9ms/8, boundary_capture_sync=19.3ms/8, boundary_snapshot_save=46.7ms/8, cleanup_finished_sync=157.3ms/71, prefix_cache_lookup=108.5ms/71, prefix_cache_reconstruct=1700.4ms/69, store_cache_main_boundary=170.4ms/71, store_cache_main_collect=0.9ms/71, store_cache_main_dispatch=29.2ms/71, store_cache_worker_sync=7.7ms/70
+2026-12-28 13:50:19,323 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 214 tokens in 1.87s (148.9 tok/s), prompt: 96200, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.43s, stream_visible_ttft=0.43s
+2026-12-28 13:50:19,593 - omlx.scheduler - INFO - SSD prefetch for 10326f98-e1bb-4932-a9e4-1925eb7e5f02 started: 12 blocks, 2.08 GB
+2026-12-28 13:50:19,702 - omlx.scheduler - INFO - SSD prefetch for 10326f98-e1bb-4932-a9e4-1925eb7e5f02 done: 12/12 blocks, 2.08 GB in 0.1s (19512 MB/s)
+2026-12-28 13:50:19,818 - omlx.scheduler - INFO - Prefix cache restore for 10326f98-e1bb-4932-a9e4-1925eb7e5f02: source=paged cached=96196 suffix=249 blocks=12 lookup=2.909ms reconstruct=113.186ms promote=True
+2026-12-28 13:50:19,827 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 96445 tokens across 10 caches
+2026-12-28 13:50:19,891 - omlx.scheduler - INFO - Reserved prefill capacity for 96445 tokens across 10 caches (+0.20GB)
+2026-12-28 13:50:34,808 - omlx.scheduler - INFO - Using boundary cache snapshot for 10326f98-e1bb-4932-a9e4-1925eb7e5f02: storing 98304/98658 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 13:50:34,811 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=158.3ms/72, prefix_cache_lookup=111.4ms/72, prefix_cache_reconstruct=1813.6ms/70, store_cache_main_boundary=173.3ms/72, store_cache_main_collect=0.9ms/72, store_cache_main_dispatch=30.5ms/72, store_cache_worker_sync=7.9ms/71
+2026-12-28 13:50:34,824 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 2213 tokens in 15.23s (149.4 tok/s), prompt: 96445, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.42s, stream_visible_ttft=0.42s
+2026-12-28 13:50:35,041 - omlx.scheduler - INFO - prefix cache: request d3aefaec-ce45-4e71-9c40-60977ff0727a leaves a stored prompt at token 4096 (reused 0); its prefill stops there to keep a shared tail
+2026-12-28 13:50:35,041 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 54469 tokens across 10 caches
+2026-12-28 13:50:35,523 - omlx.scheduler - INFO - Reserved prefill capacity for 54469 tokens across 10 caches (+1.09GB)
+2026-12-28 13:50:42,962 - omlx.scheduler - INFO - Using boundary cache snapshot for d3aefaec-ce45-4e71-9c40-60977ff0727a: storing 54465/54786 tokens (tail terminal, 6 intermediate snapshots)
+2026-12-28 13:50:42,967 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=160.8ms/73, prefix_cache_lookup=113.5ms/73, prefix_cache_reconstruct=1813.6ms/70, store_cache_main_boundary=178.3ms/73, store_cache_main_collect=1.0ms/73, store_cache_main_dispatch=31.8ms/73, store_cache_worker_sync=8.1ms/72
+2026-12-28 13:50:42,969 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 317 tokens in 7.93s (159.4 tok/s), prompt: 54469, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=5.95s, stream_visible_ttft=5.95s
+2026-12-28 13:50:43,189 - omlx.scheduler - INFO - SSD prefetch for 39f4ada9-b58d-40d4-ab1d-a34e1d280f76 started: 7 blocks, 1.17 GB
+2026-12-28 13:50:43,240 - omlx.scheduler - INFO - SSD prefetch for 39f4ada9-b58d-40d4-ab1d-a34e1d280f76 done: 7/7 blocks, 1.17 GB in 0.1s (23593 MB/s)
+2026-12-28 13:50:43,246 - omlx.scheduler - INFO - Prefix cache restore for 39f4ada9-b58d-40d4-ab1d-a34e1d280f76: source=paged cached=54465 suffix=661 blocks=7 lookup=1.497ms reconstruct=4.472ms promote=True
+2026-12-28 13:50:43,249 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 55126 tokens across 10 caches
+2026-12-28 13:50:43,352 - omlx.scheduler - INFO - Reserved prefill capacity for 55126 tokens across 10 caches (+0.22GB)
+2026-12-28 13:50:44,303 - omlx.scheduler - INFO - Using boundary cache snapshot for 39f4ada9-b58d-40d4-ab1d-a34e1d280f76: storing 55122/55252 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:44,304 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=163.0ms/74, prefix_cache_lookup=115.0ms/74, prefix_cache_reconstruct=1818.1ms/71, store_cache_main_boundary=180.5ms/74, store_cache_main_collect=1.0ms/74, store_cache_main_dispatch=32.2ms/74, store_cache_worker_sync=8.2ms/73
+2026-12-28 13:50:44,306 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 126 tokens in 1.19s (158.5 tok/s), prompt: 55126, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.39s, stream_visible_ttft=0.39s
+2026-12-28 13:50:44,401 - omlx.scheduler - INFO - SSD prefetch for 32b6889b-07bd-4f4f-81ca-35c33f3ff97b started: 7 blocks, 1.19 GB
+2026-12-28 13:50:44,454 - omlx.scheduler - INFO - SSD prefetch for 32b6889b-07bd-4f4f-81ca-35c33f3ff97b done: 7/7 blocks, 1.19 GB in 0.1s (23203 MB/s)
+2026-12-28 13:50:44,460 - omlx.scheduler - INFO - Prefix cache restore for 32b6889b-07bd-4f4f-81ca-35c33f3ff97b: source=paged cached=55122 suffix=779 blocks=7 lookup=1.547ms reconstruct=4.163ms promote=True
+2026-12-28 13:50:44,463 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 55901 tokens across 10 caches
+2026-12-28 13:50:44,570 - omlx.scheduler - INFO - Reserved prefill capacity for 55901 tokens across 10 caches (+0.20GB)
+2026-12-28 13:50:45,758 - omlx.scheduler - INFO - Using boundary cache snapshot for 32b6889b-07bd-4f4f-81ca-35c33f3ff97b: storing 55897/56061 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:45,759 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=165.5ms/75, prefix_cache_lookup=116.6ms/75, prefix_cache_reconstruct=1822.3ms/72, store_cache_main_boundary=182.9ms/75, store_cache_main_collect=1.0ms/75, store_cache_main_dispatch=32.7ms/75, store_cache_worker_sync=8.3ms/74
+2026-12-28 13:50:45,761 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 160 tokens in 1.36s (157.8 tok/s), prompt: 55901, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:50:45,910 - omlx.scheduler - INFO - SSD prefetch for cfc6f873-b6e4-4cf2-907d-2faa569a2ca0 started: 7 blocks, 1.21 GB
+2026-12-28 13:50:45,962 - omlx.scheduler - INFO - SSD prefetch for cfc6f873-b6e4-4cf2-907d-2faa569a2ca0 done: 7/7 blocks, 1.21 GB in 0.1s (23543 MB/s)
+2026-12-28 13:50:45,968 - omlx.scheduler - INFO - Prefix cache restore for cfc6f873-b6e4-4cf2-907d-2faa569a2ca0: source=paged cached=55897 suffix=399 blocks=7 lookup=1.609ms reconstruct=4.238ms promote=True
+2026-12-28 13:50:45,973 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 56296 tokens across 10 caches
+2026-12-28 13:50:46,080 - omlx.scheduler - INFO - Reserved prefill capacity for 56296 tokens across 10 caches (+0.19GB)
+2026-12-28 13:50:48,445 - omlx.scheduler - INFO - Using boundary cache snapshot for cfc6f873-b6e4-4cf2-907d-2faa569a2ca0: storing 56292/56651 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:48,446 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=167.5ms/76, prefix_cache_lookup=118.2ms/76, prefix_cache_reconstruct=1826.5ms/73, store_cache_main_boundary=185.4ms/76, store_cache_main_collect=1.0ms/76, store_cache_main_dispatch=32.8ms/76, store_cache_worker_sync=8.5ms/75
+2026-12-28 13:50:48,449 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 355 tokens in 2.54s (159.0 tok/s), prompt: 56296, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.31s, stream_visible_ttft=0.31s
+2026-12-28 13:50:48,992 - omlx.scheduler - INFO - SSD prefetch for 809cfcff-28a8-4657-b4b9-0f39ef61c1f8 started: 7 blocks, 1.21 GB
+2026-12-28 13:50:49,044 - omlx.scheduler - INFO - SSD prefetch for 809cfcff-28a8-4657-b4b9-0f39ef61c1f8 done: 7/7 blocks, 1.21 GB in 0.1s (23666 MB/s)
+2026-12-28 13:50:49,051 - omlx.scheduler - INFO - Prefix cache restore for 809cfcff-28a8-4657-b4b9-0f39ef61c1f8: source=paged cached=56292 suffix=677 blocks=7 lookup=1.523ms reconstruct=5.146ms promote=True
+2026-12-28 13:50:49,057 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 56969 tokens across 10 caches
+2026-12-28 13:50:49,170 - omlx.scheduler - INFO - Reserved prefill capacity for 56969 tokens across 10 caches (+0.34GB)
+2026-12-28 13:50:51,046 - omlx.scheduler - INFO - Using boundary cache snapshot for 809cfcff-28a8-4657-b4b9-0f39ef61c1f8: storing 56965/57241 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:51,047 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=168.3ms/77, prefix_cache_lookup=119.7ms/77, prefix_cache_reconstruct=1831.6ms/74, store_cache_main_boundary=187.7ms/77, store_cache_main_collect=1.0ms/77, store_cache_main_dispatch=33.3ms/77, store_cache_worker_sync=8.6ms/76
+2026-12-28 13:50:51,049 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 272 tokens in 2.06s (158.9 tok/s), prompt: 56969, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+2026-12-28 13:50:54,299 - omlx.scheduler - INFO - SSD prefetch for 218b2dfb-57ec-4600-ae55-e303576937ba started: 7 blocks, 1.23 GB
+2026-12-28 13:50:54,351 - omlx.scheduler - INFO - SSD prefetch for 218b2dfb-57ec-4600-ae55-e303576937ba done: 7/7 blocks, 1.23 GB in 0.1s (24014 MB/s)
+2026-12-28 13:50:54,358 - omlx.scheduler - INFO - Prefix cache restore for 218b2dfb-57ec-4600-ae55-e303576937ba: source=paged cached=56965 suffix=449 blocks=7 lookup=1.719ms reconstruct=5.397ms promote=True
+2026-12-28 13:50:54,364 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 57414 tokens across 10 caches
+2026-12-28 13:50:54,478 - omlx.scheduler - INFO - Reserved prefill capacity for 57414 tokens across 10 caches (+0.34GB)
+2026-12-28 13:50:55,546 - omlx.scheduler - INFO - Using boundary cache snapshot for 218b2dfb-57ec-4600-ae55-e303576937ba: storing 57410/57552 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 13:50:55,547 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=170.6ms/78, prefix_cache_lookup=121.4ms/78, prefix_cache_reconstruct=1837.0ms/75, store_cache_main_boundary=190.0ms/78, store_cache_main_collect=1.0ms/78, store_cache_main_dispatch=33.7ms/78, store_cache_worker_sync=8.8ms/77
+2026-12-28 13:50:55,548 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 138 tokens in 1.25s (158.1 tok/s), prompt: 57414, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.38s, stream_visible_ttft=0.38s
+2026-12-28 13:50:57,421 - omlx.scheduler - INFO - SSD prefetch for 1baf9c0a-a6d1-4788-954b-fb6426fb11df started: 8 blocks, 1.24 GB
+2026-12-28 13:50:57,474 - omlx.scheduler - INFO - SSD prefetch for 1baf9c0a-a6d1-4788-954b-fb6426fb11df done: 8/8 blocks, 1.24 GB in 0.1s (24171 MB/s)
+2026-12-28 13:50:57,481 - omlx.scheduler - INFO - Prefix cache restore for 1baf9c0a-a6d1-4788-954b-fb6426fb11df: source=paged cached=57410 suffix=237 blocks=8 lookup=1.518ms reconstruct=5.635ms promote=True
+2026-12-28 13:50:57,487 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 57647 tokens across 10 caches
+2026-12-28 13:50:57,605 - omlx.scheduler - INFO - Reserved prefill capacity for 57647 tokens across 10 caches (+0.33GB)
+2026-12-28 13:50:58,475 - omlx.scheduler - INFO - Using boundary cache snapshot for 1baf9c0a-a6d1-4788-954b-fb6426fb11df: storing 57643/57768 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:58,476 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=173.0ms/79, prefix_cache_lookup=122.9ms/79, prefix_cache_reconstruct=1842.7ms/76, store_cache_main_boundary=192.2ms/79, store_cache_main_collect=1.0ms/79, store_cache_main_dispatch=34.1ms/79, store_cache_worker_sync=8.9ms/78
+2026-12-28 13:50:58,477 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 121 tokens in 1.06s (159.2 tok/s), prompt: 57647, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.30s, stream_visible_ttft=0.30s
+2026-12-28 13:50:58,684 - omlx.scheduler - INFO - SSD prefetch for db637246-f110-4067-8b1c-2ba5adde34c4 started: 8 blocks, 1.24 GB
+2026-12-28 13:50:58,736 - omlx.scheduler - INFO - SSD prefetch for db637246-f110-4067-8b1c-2ba5adde34c4 done: 8/8 blocks, 1.24 GB in 0.1s (24276 MB/s)
+2026-12-28 13:50:58,742 - omlx.scheduler - INFO - Prefix cache restore for db637246-f110-4067-8b1c-2ba5adde34c4: source=paged cached=57643 suffix=167 blocks=8 lookup=1.519ms reconstruct=4.268ms promote=True
+2026-12-28 13:50:58,748 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 57810 tokens across 10 caches
+2026-12-28 13:50:58,862 - omlx.scheduler - INFO - Reserved prefill capacity for 57810 tokens across 10 caches (+0.33GB)
+2026-12-28 13:50:59,842 - omlx.scheduler - INFO - Using boundary cache snapshot for db637246-f110-4067-8b1c-2ba5adde34c4: storing 57806/57949 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:50:59,843 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=175.5ms/80, prefix_cache_lookup=124.4ms/80, prefix_cache_reconstruct=1846.9ms/77, store_cache_main_boundary=194.6ms/80, store_cache_main_collect=1.0ms/80, store_cache_main_dispatch=34.6ms/80, store_cache_worker_sync=9.0ms/79
+2026-12-28 13:50:59,844 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 139 tokens in 1.16s (158.0 tok/s), prompt: 57810, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.28s, stream_visible_ttft=0.28s
+2026-12-28 13:51:02,294 - omlx.scheduler - INFO - SSD prefetch for f627c3b7-87a2-4637-b669-4e8458050dad started: 8 blocks, 1.25 GB
+2026-12-28 13:51:02,347 - omlx.scheduler - INFO - SSD prefetch for f627c3b7-87a2-4637-b669-4e8458050dad done: 8/8 blocks, 1.25 GB in 0.1s (24317 MB/s)
+2026-12-28 13:51:02,354 - omlx.scheduler - INFO - Prefix cache restore for f627c3b7-87a2-4637-b669-4e8458050dad: source=paged cached=57806 suffix=446 blocks=8 lookup=1.545ms reconstruct=5.508ms promote=True
+2026-12-28 13:51:02,360 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 58252 tokens across 10 caches
+2026-12-28 13:51:02,487 - omlx.scheduler - INFO - Reserved prefill capacity for 58252 tokens across 10 caches (+0.32GB)
+2026-12-28 13:51:03,901 - omlx.scheduler - INFO - Using boundary cache snapshot for f627c3b7-87a2-4637-b669-4e8458050dad: storing 58248/58456 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:03,902 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=177.6ms/81, prefix_cache_lookup=126.0ms/81, prefix_cache_reconstruct=1852.4ms/78, store_cache_main_boundary=196.9ms/81, store_cache_main_collect=1.1ms/81, store_cache_main_dispatch=35.1ms/81, store_cache_worker_sync=9.1ms/80
+2026-12-28 13:51:03,903 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 204 tokens in 1.61s (160.0 tok/s), prompt: 58252, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.34s, stream_visible_ttft=0.34s
+2026-12-28 13:51:04,088 - omlx.scheduler - INFO - SSD prefetch for ad8e13ef-34aa-4ea1-be3f-2474c5e5ed81 started: 8 blocks, 1.26 GB
+2026-12-28 13:51:04,141 - omlx.scheduler - INFO - SSD prefetch for ad8e13ef-34aa-4ea1-be3f-2474c5e5ed81 done: 8/8 blocks, 1.26 GB in 0.1s (24568 MB/s)
+2026-12-28 13:51:04,147 - omlx.scheduler - INFO - Prefix cache restore for ad8e13ef-34aa-4ea1-be3f-2474c5e5ed81: source=paged cached=58248 suffix=455 blocks=8 lookup=1.552ms reconstruct=4.293ms promote=True
+2026-12-28 13:51:04,152 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 58703 tokens across 10 caches
+2026-12-28 13:51:04,261 - omlx.scheduler - INFO - Reserved prefill capacity for 58703 tokens across 10 caches (+0.31GB)
+2026-12-28 13:51:06,619 - omlx.scheduler - INFO - Using boundary cache snapshot for ad8e13ef-34aa-4ea1-be3f-2474c5e5ed81: storing 58699/59057 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:06,620 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=180.0ms/82, prefix_cache_lookup=127.5ms/82, prefix_cache_reconstruct=1856.7ms/79, store_cache_main_boundary=199.2ms/82, store_cache_main_collect=1.1ms/82, store_cache_main_dispatch=35.5ms/82, store_cache_worker_sync=9.3ms/81
+2026-12-28 13:51:06,621 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 354 tokens in 2.54s (159.6 tok/s), prompt: 58703, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:51:15,005 - omlx.scheduler - INFO - SSD prefetch for ce33cefe-6a0d-4773-beab-8aeec70f80b7 started: 8 blocks, 1.27 GB
+2026-12-28 13:51:15,057 - omlx.scheduler - INFO - SSD prefetch for ce33cefe-6a0d-4773-beab-8aeec70f80b7 done: 8/8 blocks, 1.27 GB in 0.1s (24692 MB/s)
+2026-12-28 13:51:15,064 - omlx.scheduler - INFO - Prefix cache restore for ce33cefe-6a0d-4773-beab-8aeec70f80b7: source=paged cached=58699 suffix=439 blocks=8 lookup=1.553ms reconstruct=5.241ms promote=True
+2026-12-28 13:51:15,070 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 59138 tokens across 10 caches
+2026-12-28 13:51:15,184 - omlx.scheduler - INFO - Reserved prefill capacity for 59138 tokens across 10 caches (+0.30GB)
+2026-12-28 13:51:17,608 - omlx.scheduler - INFO - Using boundary cache snapshot for ce33cefe-6a0d-4773-beab-8aeec70f80b7: storing 59134/59496 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:17,609 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=180.6ms/83, prefix_cache_lookup=129.1ms/83, prefix_cache_reconstruct=1862.0ms/80, store_cache_main_boundary=201.5ms/83, store_cache_main_collect=1.1ms/83, store_cache_main_dispatch=36.0ms/83, store_cache_worker_sync=9.4ms/82
+2026-12-28 13:51:17,611 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 358 tokens in 2.61s (156.4 tok/s), prompt: 59138, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.32s, stream_visible_ttft=0.32s
+2026-12-28 13:51:26,423 - omlx.scheduler - INFO - SSD prefetch for 4b11bbe7-c55b-4ad9-8932-dc85bd0a921b started: 8 blocks, 1.28 GB
+2026-12-28 13:51:26,476 - omlx.scheduler - INFO - SSD prefetch for 4b11bbe7-c55b-4ad9-8932-dc85bd0a921b done: 8/8 blocks, 1.28 GB in 0.1s (24914 MB/s)
+2026-12-28 13:51:26,484 - omlx.scheduler - INFO - Prefix cache restore for 4b11bbe7-c55b-4ad9-8932-dc85bd0a921b: source=paged cached=59134 suffix=472 blocks=8 lookup=1.538ms reconstruct=5.925ms promote=True
+2026-12-28 13:51:26,490 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 59606 tokens across 10 caches
+2026-12-28 13:51:26,614 - omlx.scheduler - INFO - Reserved prefill capacity for 59606 tokens across 10 caches (+0.29GB)
+2026-12-28 13:51:27,815 - omlx.scheduler - INFO - Using boundary cache snapshot for 4b11bbe7-c55b-4ad9-8932-dc85bd0a921b: storing 59602/59775 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:27,816 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=182.7ms/84, prefix_cache_lookup=130.6ms/84, prefix_cache_reconstruct=1867.9ms/81, store_cache_main_boundary=203.7ms/84, store_cache_main_collect=1.1ms/84, store_cache_main_dispatch=36.1ms/84, store_cache_worker_sync=9.5ms/83
+2026-12-28 13:51:27,818 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 169 tokens in 1.40s (159.0 tok/s), prompt: 59606, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.33s
+2026-12-28 13:51:30,790 - omlx.scheduler - INFO - SSD prefetch for 23c51a82-7570-4ecd-8766-7709ab2c858c started: 8 blocks, 1.29 GB
+2026-12-28 13:51:30,842 - omlx.scheduler - INFO - SSD prefetch for 23c51a82-7570-4ecd-8766-7709ab2c858c done: 8/8 blocks, 1.29 GB in 0.1s (25079 MB/s)
+2026-12-28 13:51:30,850 - omlx.scheduler - INFO - Prefix cache restore for 23c51a82-7570-4ecd-8766-7709ab2c858c: source=paged cached=59602 suffix=313 blocks=8 lookup=1.626ms reconstruct=5.577ms promote=True
+2026-12-28 13:51:30,856 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 59915 tokens across 10 caches
+2026-12-28 13:51:30,970 - omlx.scheduler - INFO - Reserved prefill capacity for 59915 tokens across 10 caches (+0.28GB)
+2026-12-28 13:51:32,784 - omlx.scheduler - INFO - Using boundary cache snapshot for 23c51a82-7570-4ecd-8766-7709ab2c858c: storing 59911/60184 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:32,785 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=184.9ms/85, prefix_cache_lookup=132.2ms/85, prefix_cache_reconstruct=1873.5ms/82, store_cache_main_boundary=205.9ms/85, store_cache_main_collect=1.1ms/85, store_cache_main_dispatch=36.6ms/85, store_cache_worker_sync=9.6ms/84
+2026-12-28 13:51:32,787 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 269 tokens in 2.00s (159.2 tok/s), prompt: 59915, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.31s, stream_visible_ttft=0.31s
+2026-12-28 13:51:35,587 - omlx.scheduler - INFO - SSD prefetch for 31cdbdee-5e26-4fc1-bd86-bf6645f75bce started: 8 blocks, 1.29 GB
+2026-12-28 13:51:35,640 - omlx.scheduler - INFO - SSD prefetch for 31cdbdee-5e26-4fc1-bd86-bf6645f75bce done: 8/8 blocks, 1.29 GB in 0.1s (25075 MB/s)
+2026-12-28 13:51:35,648 - omlx.scheduler - INFO - Prefix cache restore for 31cdbdee-5e26-4fc1-bd86-bf6645f75bce: source=paged cached=59911 suffix=597 blocks=8 lookup=1.586ms reconstruct=5.834ms promote=True
+2026-12-28 13:51:35,654 - omlx.scheduler - INFO - Reserved QSA indexer capacity for 60508 tokens across 10 caches
+2026-12-28 13:51:35,769 - omlx.scheduler - INFO - Reserved prefill capacity for 60508 tokens across 10 caches (+0.28GB)
+2026-12-28 13:51:40,911 - omlx.scheduler - INFO - Using boundary cache snapshot for 31cdbdee-5e26-4fc1-bd86-bf6645f75bce: storing 60504/61304 tokens (tail terminal, 0 intermediate snapshots)
+2026-12-28 13:51:40,912 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/9, boundary_capture_sync=21.3ms/9, boundary_snapshot_save=51.9ms/9, cleanup_finished_sync=187.2ms/86, prefix_cache_lookup=133.8ms/86, prefix_cache_reconstruct=1879.3ms/83, store_cache_main_boundary=208.2ms/86, store_cache_main_collect=1.1ms/86, store_cache_main_dispatch=37.0ms/86, store_cache_worker_sync=9.8ms/85
+2026-12-28 13:51:40,913 - omlx.server - INFO - Chat completion: model=mlx-community--Qwen4-35B-A3B-6bit-text, 796 tokens in 5.33s (159.8 tok/s), prompt: 60508, finish_reason=stop, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.35s, stream_visible_ttft=0.35s
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-12-28 13:51:41,377 - omlx.process_memory_enforcer - INFO - Process memory enforcer stopped
+2026-12-28 13:51:41,378 - omlx.server - INFO - Process memory enforcer stopped
+2026-12-28 13:51:41,378 - omlx.admin.hf_downloader - INFO - HF Downloader shut down
+2026-12-28 13:51:41,378 - omlx.server - INFO - HF Downloader stopped
+2026-12-28 13:51:41,378 - omlx.admin.ms_downloader - INFO - MS Downloader shut down
+2026-12-28 13:51:41,378 - omlx.server - INFO - MS Downloader stopped
+2026-12-28 13:51:41,378 - omlx.engine_pool - INFO - Unloading model: mlx-community--Qwen4-35B-A3B-6bit-text (immediate abort)
+2026-12-28 13:51:41,379 - omlx.engine_core - INFO - Engine stopped
+2026-12-28 13:51:41,398 - omlx.scheduler - INFO - Scheduler shutdown initiated...
+2026-12-28 13:51:41,407 - omlx.cache.paged_ssd_cache - INFO - Shutting down PagedSSDCacheManager...
+2026-12-28 13:51:41,408 - omlx.scheduler - INFO - Scheduler shutdown completed
+2026-12-28 13:51:41,408 - omlx.cache.paged_cache - INFO - PagedCacheManager cleared (reset to 256 initial blocks)
+2026-12-28 13:51:41,479 - omlx.scheduler - INFO - Deep reset completed - all caches cleared
+2026-12-28 13:51:41,556 - omlx.engine.vlm - INFO - VLMBatchedEngine stopped
+2026-12-28 13:51:42,264 - omlx.engine_pool - INFO - Unloaded model: mlx-community--Qwen4-35B-A3B-6bit-text, freed=42.04GB (expected>=41.93GB), active_memory: 1.07KB (settled)
+2026-12-28 13:51:42,331 - omlx.engine_pool - INFO - Engine pool shutdown complete
+2026-12-28 13:51:42,331 - omlx.server - INFO - Engine pool shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [25975]

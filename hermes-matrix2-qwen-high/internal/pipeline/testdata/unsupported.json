@@ -1,0 +1,23 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROA1234567890:terminate-session",
+    "arn": "arn:aws:sts::111111111111:assumed-role/PlatformDeployer/terminate-session",
+    "accountId": "111111111111"
+  },
+  "eventTime": "2026-01-05T12:00:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "TerminateInstances",
+  "awsRegion": "us-east-1",
+  "requestParameters": {
+    "instancesSet": {
+      "items": [{ "instanceId": "i-0ddd4444444444444" }]
+    }
+  },
+  "responseElements": {
+    "instancesSet": {
+      "items": [{ "instanceId": "i-0ddd4444444444444", "currentState": { "code": "32", "name": "shutting-down" } }]
+    }
+  }
+}

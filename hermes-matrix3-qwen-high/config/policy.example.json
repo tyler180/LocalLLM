@@ -1,0 +1,16 @@
+{
+  "pipeline_account_id": "111111111111",
+  "dry_run": true,
+  "required_tags": ["managedby", "createdby"],
+  "default_managed_by": "tag-compliance-pipeline",
+  "account_mappings": {
+    "111111111111": { "environment": "dev" },
+    "222222222222": { "environment": "qa" },
+    "333333333333": { "environment": "prod", "role_arn": "arn:aws:iam::333333333333:role/TagComplianceRole" }
+  },
+  "cross_account_role_arns": [
+    "arn:aws:iam::222222222222:role/TagComplianceRole",
+    "arn:aws:iam::333333333333:role/TagComplianceRole"
+  ],
+  "allow_unmapped_accounts": false
+}

@@ -1,0 +1,5 @@
+  adding: bootstrap (deflated 77%)
+built build/tag-compliance.zip (GOARCH=arm64)
+Archive:  build/tag-compliance.zip
+    testing: bootstrap                OK
+No errors detected in compressed data of build/tag-compliance.zip.

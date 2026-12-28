@@ -1,0 +1,15 @@
+./go.mod
+./go.sum
+./main.go
+./tagcompliance
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-high gofmt -l .
+main.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-high go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance	[no test files]
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-high terraform fmt -check -recursive
+exit=0
+verify script exit=0

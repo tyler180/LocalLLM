@@ -1,0 +1,44 @@
+{
+  "version": "0",
+  "id": "cbf9f0a1-asgs-aaaa-bbbb-cccccccccccc",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "arn": "arn:aws:sts::111122223333:assumed-role/aws-internal-autoscaling/session",
+      "accountId": "111122223333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "arn": "arn:aws:iam::111122223333:role/aws-internal-autoscaling",
+          "sessionName": "session"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T10:15:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "eventID": "ev-asg-runinstances-1",
+    "requestParameters": {
+      "instancesSet": {
+        "items": [
+          {
+            "tagSpecifications": [
+              {"tags": [{"Key": "aws:autoscaling:groupName", "Value": "web-asg"}, {"Key": "Name", "Value": "asg-web"}]}
+            ]
+          }
+        ]
+      }
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {"instanceId": "i-0asg00001111aaaaa", "tagSet": [{"Key": "aws:autoscaling:groupName", "Value": "web-asg"}]}
+        ]
+      }
+    }
+  }
+}

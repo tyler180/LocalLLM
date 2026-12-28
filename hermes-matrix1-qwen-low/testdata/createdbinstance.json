@@ -1,0 +1,40 @@
+{
+  "version": "0",
+  "id": "eb-3001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "222222222222",
+  "time": "2026-12-28T08:10:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "eventID": "evt-createdbinstance-0001",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA9876543210:db-deployer",
+      "arn": "arn:aws:sts::222222222222:assumed-role/DbAdminRole/db-migrate-session",
+      "accountId": "222222222222",
+      "accessKeyId": "ASIAEXAMPLE2"
+    },
+    "eventTime": "2026-12-28T08:09:55Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "192.0.2.44",
+    "userAgent": "rds-cli",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceClass": "db.r6g.large",
+      "allocatedStorage": 200,
+      "tags": [
+        {"Key": "managedby", "Value": "data-team"},
+        {"Key": "Name", "Value": "orders-db"}
+      ]
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceStatus": "available"
+    },
+    "recipientAccountId": "222222222222"
+  }
+}

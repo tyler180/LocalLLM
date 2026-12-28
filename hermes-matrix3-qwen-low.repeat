@@ -1,0 +1,6 @@
+ok  	tagpipeline/cmd/tagger	1.795s
+?   	tagpipeline/internal/awsapi	[no test files]
+ok  	tagpipeline/internal/events	1.102s
+ok  	tagpipeline/internal/policy	1.089s
+ok  	tagpipeline/internal/tagger	1.810s
+exit=0

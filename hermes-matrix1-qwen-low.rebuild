@@ -1,0 +1,7 @@
+build/tag-compliance/bootstrap: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=MPmFEiujtYobLiA0LeWR/D_QOYxfc872BNKADEdFx/c_f9TXM5waXpmHsQIsgA/DFDYfssmnY-uZl-BsBwN, BuildID[sha1]=c6f0cafd7074c110ca9a067459f92eb7e7bfd369, stripped
+data "archive_file" "lambda" {
+  count       = var.lambda_package_path == null ? 1 : 0
+  type        = "zip"
+  source_dir  = "${path.module}/../../../build/tag-compliance"
+  output_path = "${path.module}/../../../build/${local.name}-lambda.zip"
+}

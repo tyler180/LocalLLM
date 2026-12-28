@@ -1,0 +1,21 @@
+{
+  "version": "0",
+  "id": "evt-rds",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "111122223333",
+  "time": "2026-12-28T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA123:alice@example.com",
+      "arn": "arn:aws:sts::111122223333:assumed-role/DeployRole/alice@example.com",
+      "accountId": "111122223333"
+    },
+    "responseElements": {"dBInstanceIdentifier": "mydb"}
+  }
+}

@@ -1,0 +1,27 @@
+# Copy to terraform.tfvars and replace every placeholder account ID
+# with a real one. Dry-run stays ON until you have inspected logs and
+# confirmed the tag plan, then set dry_run = false and re-apply.
+#
+# The central account runs the Lambda; the other accounts are the
+# source accounts whose resources get tagged. Each source account must
+# have a role (e.g. TagCompliance) that trusts the central account to
+# assume it, and the role must grant ec2:CreateTags/Describe* and
+# rds:AddTagsToResource/DescribeDBInstances in that source account.
+
+aws_region            = "us-east-1"
+execution_account_id  = "999900001111"
+
+environment_account_mappings = {
+  "999900001111" = "prod"
+  "111122223333" = "dev"
+  "444455556666" = "qa"
+  "777788889999" = "prod"
+}
+
+role_account_mappings = {
+  "111122223333" = "arn:aws:iam::111122223333:role/TagCompliance"
+  "444455556666" = "arn:aws:iam::444455556666:role/TagCompliance"
+  "777788889999" = "arn:aws:iam::777788889999:role/TagCompliance"
+}
+
+dry_run = true

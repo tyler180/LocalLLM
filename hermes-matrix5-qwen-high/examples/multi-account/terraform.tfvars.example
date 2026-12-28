@@ -1,0 +1,10 @@
+# Placeholder tfvars so `terraform validate` works offline with realistic
+# values. Replace the account IDs with real ones before applying.
+project            = "tag-pipeline"
+aws_region         = "us-east-1"
+hub_account_id     = "111111111111"
+member_dev_account_id  = "222222222222"
+member_prod_account_id = "333333333333"
+external_id        = "tag-pipeline-example-external-id"
+managedby          = "platform-team"
+dry_run            = true

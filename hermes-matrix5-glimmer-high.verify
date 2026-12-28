@@ -1,0 +1,76 @@
+./.gitignore
+./Makefile
+./README.md
+./build/bootstrap
+./build/tag-compliance.zip
+./cmd/lambda/main.go
+./fixtures/ebs_create_volume.json
+./fixtures/ec2_run_instances.json
+./fixtures/ec2_run_instances_assumed_role.json
+./fixtures/malformed.json
+./fixtures/rds_create_db_instance.json
+./fixtures/unsupported_start_instances.json
+./go.mod
+./go.sum
+./internal/awsclient/client.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/parse.go
+./internal/events/parse_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/tagging/policy.go
+./internal/tagging/policy_test.go
+./scripts/build.sh
+./terraform/examples/complete/.terraform.lock.hcl
+./terraform/examples/complete/main.tf
+./terraform/examples/complete/outputs.tf
+./terraform/modules/tag-compliance/main.tf
+./terraform/modules/tag-compliance/outputs.tf
+./terraform/modules/tag-compliance/variables.tf
+./terraform/modules/tag-compliance/versions.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance/cmd/lambda	[no test files]
+?   	github.com/example/tag-compliance/internal/awsclient	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.094s
+ok  	github.com/example/tag-compliance/internal/events	1.100s
+ok  	github.com/example/tag-compliance/internal/handler	1.280s
+ok  	github.com/example/tag-compliance/internal/tagging	1.090s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high/terraform/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 5.100.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v5.100.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high/terraform/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high/terraform/modules/tag-compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching "~> 5.0"...
+- Installing hashicorp/aws v5.100.0...
+- Installed hashicorp/aws v5.100.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-glimmer-high/terraform/modules/tag-compliance terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

@@ -1,0 +1,8 @@
+?   	tagenforcer/cmd/tag-enforcer	[no test files]
+ok  	tagenforcer/internal/awsapi	1.101s
+?   	tagenforcer/internal/config	[no test files]
+ok  	tagenforcer/internal/events	1.096s
+ok  	tagenforcer/internal/handler	1.101s
+ok  	tagenforcer/internal/pipeline	3.836s
+ok  	tagenforcer/internal/policy	1.083s
+exit=0

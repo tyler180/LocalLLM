@@ -1,0 +1,18 @@
+{
+  "total_prompt_tokens": 2922549,
+  "total_completion_tokens": 148231,
+  "total_cached_tokens": 2742765,
+  "total_requests": 50,
+  "total_prefill_duration": 100.78935837483732,
+  "total_generation_duration": 910.258873372979,
+  "per_model": {
+    "mlx-community--Qwen4-35B-A3B-6bit-text": {
+      "prompt_tokens": 2922549,
+      "completion_tokens": 148231,
+      "cached_tokens": 2742765,
+      "requests": 50,
+      "prefill_duration": 100.78935837483732,
+      "generation_duration": 910.258873372979
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "0",
+  "id": "evt-rds-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "detail": {
+    "eventID": "evt-rds-1",
+    "eventVersion": "1.08",
+    "eventTime": "2026-12-28T12:03:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAEXAMPLE:session-9",
+      "arn": "arn:aws:sts::333333333333:assumed-role/DBAdmin/session-9",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAEXAMPLE",
+          "arn": "arn:aws:iam::333333333333:role/DBAdmin",
+          "accountId": "333333333333",
+          "userName": "DBAdmin"
+        }
+      }
+    },
+    "requestParameters": {
+      "DBInstanceIdentifier": "orders-db",
+      "DBInstanceClass": "db.t3.micro",
+      "Engine": "postgres",
+      "Tags": [ { "Key": "Name", "Value": "orders" } ]
+    },
+    "responseElements": {
+      "DBInstance": {
+        "DBInstanceIdentifier": "orders-db",
+        "DBInstanceStatus": "available",
+        "Engine": "postgres"
+      }
+    }
+  }
+}

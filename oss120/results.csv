@@ -1,0 +1,4 @@
+effort,seconds,output_tokens,decode_tok_s,peak_sampled_rss_GiB,outcome
+low,70,4889,115.5,61.83,incomplete
+medium,239,18348,105.9,61.88,incomplete
+high,162,14856,111.0,61.85,incomplete

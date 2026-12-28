@@ -1,0 +1,85 @@
+./.gitignore
+./Makefile
+./README.md
+./build/bootstrap/bootstrap
+./build/tag-compliance-lambda.zip
+./cmd/tag-compliance-lambda/main.go
+./examples/multi-account/.terraform.lock.hcl
+./examples/multi-account/main.tf
+./examples/multi-account/outputs.tf
+./examples/multi-account/terraform.tfvars.example
+./examples/multi-account/variables.tf
+./go.mod
+./go.sum
+./internal/awsapi/client.go
+./internal/awsapi/client_test.go
+./internal/cloudtrail/events.go
+./internal/cloudtrail/events_test.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/policy/policy.go
+./internal/policy/policy_test.go
+./modules/member-tag-role/.terraform.lock.hcl
+./modules/member-tag-role/main.tf
+./modules/member-tag-role/outputs.tf
+./modules/member-tag-role/variables.tf
+./modules/tag-pipeline/.terraform.lock.hcl
+./modules/tag-pipeline/main.tf
+./modules/tag-pipeline/outputs.tf
+./modules/tag-pipeline/variables.tf
+./testdata/createdbinstance.json
+./testdata/createvolume.json
+./testdata/runinstances_asg.json
+./testdata/runinstances_multi.json
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/awsapi	1.124s
+ok  	github.com/example/tag-compliance-pipeline/internal/cloudtrail	1.097s
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.091s
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.197s
+ok  	github.com/example/tag-compliance-pipeline/internal/policy	1.087s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/examples/multi-account terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/examples/multi-account terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/modules/member-tag-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/modules/member-tag-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/modules/tag-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-high/modules/tag-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

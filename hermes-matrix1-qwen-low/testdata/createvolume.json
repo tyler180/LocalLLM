@@ -1,0 +1,46 @@
+{
+  "version": "0",
+  "id": "eb-2001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T08:05:00Z",
+  "region": "us-west-2",
+  "detail": {
+    "eventVersion": "1.09",
+    "eventID": "evt-createvolume-0001",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA1234567890",
+      "arn": "arn:aws:iam::111111111111:user/tyler",
+      "accountId": "111111111111",
+      "accessKeyId": "AKIAEXAMPLE"
+    },
+    "eventTime": "2026-12-28T08:04:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "198.51.100.7",
+    "userAgent": "ec2-api-tools",
+    "requestParameters": {
+      "size": 100,
+      "volumeType": "gp3",
+      "tagSpecifications": [
+        {
+          "resourceType": "volume",
+          "tagSet": {
+            "items": [
+              {"Key": "managedby", "Value": "storage-team"}
+            ]
+          }
+        }
+      ]
+    },
+    "responseElements": {
+      "requestId": "req-def",
+      "volumeId": "vol-0dead1234567dead",
+      "size": 100
+    },
+    "recipientAccountId": "111111111111"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "0",
+  "id": "evt-ec2-conflict-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "detail": {
+    "eventID": "evt-ec2-conflict-1",
+    "eventVersion": "1.08",
+    "eventTime": "2026-12-28T12:04:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDEXAMPLE",
+      "arn": "arn:aws:iam::111111111111:user/alice",
+      "accountId": "111111111111"
+    },
+    "requestParameters": {
+      "imageId": "ami-0123456789abcdef0",
+      "instanceType": "t3.micro",
+      "minCount": 1,
+      "maxCount": 1,
+      "TagSpecifications": [
+        {
+          "ResourceType": "instance",
+          "Tags": [
+            { "Key": "environment", "Value": "prod" },
+            { "Key": "createdby", "Value": "arn:aws:iam::111111111111:user/someone-else" }
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": { "items": [ { "instanceId": "i-44444444444444444" } ] }
+    }
+  }
+}

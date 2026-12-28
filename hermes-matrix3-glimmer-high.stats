@@ -1,0 +1,18 @@
+{
+  "total_prompt_tokens": 2193671,
+  "total_completion_tokens": 40722,
+  "total_cached_tokens": 2145981,
+  "total_requests": 56,
+  "total_prefill_duration": 43.614281750051305,
+  "total_generation_duration": 759.0159672938171,
+  "per_model": {
+    "mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit": {
+      "prompt_tokens": 2193671,
+      "completion_tokens": 40722,
+      "cached_tokens": 2145981,
+      "requests": 56,
+      "prefill_duration": 43.614281750051305,
+      "generation_duration": 759.0159672938171
+    }
+  }
+}

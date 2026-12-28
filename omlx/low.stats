@@ -1,0 +1,18 @@
+{
+  "total_prompt_tokens": 30026,
+  "total_completion_tokens": 1339,
+  "total_cached_tokens": 23368,
+  "total_requests": 6,
+  "total_prefill_duration": 11.841678666940425,
+  "total_generation_duration": 11.915275166917127,
+  "per_model": {
+    "gpt-oss-120b-MXFP4-Q4": {
+      "prompt_tokens": 30026,
+      "completion_tokens": 1339,
+      "cached_tokens": 23368,
+      "requests": 6,
+      "prefill_duration": 11.841678666940425,
+      "generation_duration": 11.915275166917127
+    }
+  }
+}

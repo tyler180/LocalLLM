@@ -1,0 +1,5 @@
+?   	github.com/example/tagcompliance/cmd/lambda	[no test files]
+?   	github.com/example/tagcompliance/internal/awsapi	[no test files]
+ok  	github.com/example/tagcompliance/internal/handler	1.120s
+?   	github.com/example/tagcompliance/internal/tagging	[no test files]
+exit=0

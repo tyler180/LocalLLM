@@ -1,0 +1,26 @@
+{
+  "version": "0",
+  "id": "eb-5001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T08:20:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "eventID": "evt-missing-resource-0001",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE",
+      "arn": "arn:aws:iam::111111111111:user/ghost",
+      "accountId": "111111111111"
+    },
+    "eventTime": "2026-12-28T08:19:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": {"minCount": 1, "maxCount": 1},
+    "responseElements": {"requestId": "req-ghi"},
+    "recipientAccountId": "111111111111"
+  }
+}

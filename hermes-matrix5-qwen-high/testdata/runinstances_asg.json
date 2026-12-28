@@ -1,0 +1,55 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROAEXAMPLE5555555555:asg-session",
+    "arn": "arn:aws:sts::111111111111:assumed-role/aws-internal-autoscaling-ROLE/asg-session",
+    "accountId": "111111111111",
+    "sessionContext": {
+      "sessionIssuer": {
+        "type": "Role",
+        "principalId": "AROAEXAMPLE5555555555",
+        "arn": "arn:aws:iam::111111111111:role/aws-internal-autoscaling-ROLE",
+        "accountId": "111111111111"
+      }
+    }
+  },
+  "eventTime": "2026-12-28T14:11:55Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "RunInstances",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "auto-scaling.amazonaws.com",
+  "userAgent": "auto-scaling/mediator",
+  "requestParameters": {
+    "minCount": 1,
+    "maxCount": 1,
+    "instanceType": "t3.medium",
+    "tagSpecifications": [
+      {
+        "resourceType": "instance",
+        "tags": [
+          { "Key": "aws:autoscaling:groupName", "Value": "web-asg" },
+          { "Key": "Name", "Value": "web-asg-instance" }
+        ]
+      }
+    ]
+  },
+  "responseElements": {
+    "instancesSet": {
+      "items": [
+        {
+          "instanceId": "i-0asgmanaged12345678",
+          "imageId": "ami-0abcdef1234567890",
+          "stateCode": "pending"
+        }
+      ]
+    }
+  },
+  "requestID": "8e4f2a09-4444-4e9f-0e1d-4c5d6e7f8091",
+  "eventID": "f7e0a2d5-6b8c-7d9e-1f0a-4b5c6d7e8f90",
+  "eventType": "AwsApiCall",
+  "managementEvent": true,
+  "recipientAccountId": "111111111111",
+  "readOnly": false,
+  "eventCategory": "Management"
+}

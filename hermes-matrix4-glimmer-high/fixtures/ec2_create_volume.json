@@ -1,0 +1,39 @@
+{
+  "version": "0",
+  "id": "22222222-2222-4222-8222-222222222222",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "444455556666",
+  "time": "2026-12-28T12:05:00Z",
+  "region": "us-west-2",
+  "resources": [
+    { "type": "AWS::EC2::Volume", "ID": "vol-0bbb1111111111111" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDEXAMPLE",
+      "accountId": "444455556666",
+      "userName": "alice"
+    },
+    "eventTime": "2026-12-28T12:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "203.0.113.20",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "size": 20,
+      "volumeType": "gp3",
+      "availabilityZone": "us-west-2a"
+    },
+    "responseElements": {
+      "volumeId": "vol-0bbb1111111111111",
+      "size": 20,
+      "volumeType": "gp3",
+      "availabilityZone": "us-west-2a",
+      "status": "creating"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+?   	tagpipeline/cmd/lambda	[no test files]
+?   	tagpipeline/internal/awsclient	[no test files]
+?   	tagpipeline/internal/config	[no test files]
+ok  	tagpipeline/internal/event	1.097s
+ok  	tagpipeline/internal/handler	1.100s
+?   	tagpipeline/internal/tagging	[no test files]
+exit=0

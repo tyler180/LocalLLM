@@ -1,0 +1,57 @@
+{
+  "version": "0",
+  "id": "evt-ec2-multi-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "time": "2026-12-28T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventID": "evt-ec2-multi-1",
+    "eventVersion": "1.08",
+    "eventTime": "2026-12-28T12:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAEXAMPLE:session-1",
+      "arn": "arn:aws:sts::111111111111:assumed-role/DeployRole/session-1",
+      "accountId": "111111111111",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAEXAMPLE",
+          "arn": "arn:aws:iam::111111111111:role/DeployRole",
+          "accountId": "111111111111",
+          "userName": "DeployRole"
+        }
+      }
+    },
+    "requestParameters": {
+      "imageId": "ami-0123456789abcdef0",
+      "instanceType": "t3.micro",
+      "minCount": 1,
+      "maxCount": 2,
+      "TagSpecifications": [
+        {
+          "ResourceType": "instance",
+          "Tags": [
+            { "Key": "Name", "Value": "web" },
+            { "Key": "environment", "Value": "dev" }
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          { "instanceId": "i-11111111111111111", "imageId": "ami-0123456789abcdef0" },
+          { "instanceId": "i-22222222222222222", "imageId": "ami-0123456789abcdef0" }
+        ]
+      },
+      "reservationId": "r-abc123"
+    }
+  }
+}

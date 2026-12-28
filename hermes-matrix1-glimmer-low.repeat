@@ -1,0 +1,6 @@
+?   	tagpipeline/cmd/lambda	[no test files]
+?   	tagpipeline/internal/aws	[no test files]
+?   	tagpipeline/internal/config	[no test files]
+?   	tagpipeline/internal/event	[no test files]
+ok  	tagpipeline/internal/processor	1.624s
+exit=0

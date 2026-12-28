@@ -1,0 +1,16 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA111122223333",
+    "arn": "arn:aws:iam::444444444444:user/denied",
+    "accountId": "444444444444",
+    "accessKeyId": "AKIA111122223333"
+  },
+  "eventTime": "2026-01-06T09:00:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "RunInstances",
+  "awsRegion": "us-east-1",
+  "errorCode": "AccessDenied",
+  "errorMessage": "An error occurred (AccessDenied) when calling the RunInstances operation: User is not authorized"
+}

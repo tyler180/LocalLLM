@@ -1,0 +1,76 @@
+./Makefile
+./README.md
+./bin/tag-enforcer-bootstrap
+./bin/tag-enforcer.zip
+./cmd/tag-enforcer/main.go
+./examples/single-account/.terraform.lock.hcl
+./examples/single-account/main.tf
+./fixtures/createdbinstance.json
+./fixtures/createvolume.json
+./fixtures/malformed-instanceset.json
+./fixtures/runinstances-asg.json
+./fixtures/runinstances.json
+./fixtures/unsupported-event.json
+./go.mod
+./go.sum
+./internal/awsapi/awsapi.go
+./internal/awsapi/awsapi_test.go
+./internal/awsapi/sdkfactory.go
+./internal/config/config.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/pipeline/dedupe.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/policy/policy.go
+./internal/policy/policy_test.go
+./modules/tag-enforcement/.terraform.lock.hcl
+./modules/tag-enforcement/alarms.tf
+./modules/tag-enforcement/iam.tf
+./modules/tag-enforcement/main.tf
+./modules/tag-enforcement/outputs.tf
+./modules/tag-enforcement/variables.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low go test -timeout 30s -count=1 -race ./...
+?   	tagenforcer/cmd/tag-enforcer	[no test files]
+ok  	tagenforcer/internal/awsapi	1.101s
+?   	tagenforcer/internal/config	[no test files]
+ok  	tagenforcer/internal/events	1.091s
+ok  	tagenforcer/internal/handler	1.105s
+ok  	tagenforcer/internal/pipeline	1.649s
+ok  	tagenforcer/internal/policy	1.085s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low/examples/single-account terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Reusing version 2.8.1 of hashicorp/archive from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+- Using previously-installed hashicorp/archive v2.8.1
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low/examples/single-account terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low/modules/tag-enforcement terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix5-qwen-low/modules/tag-enforcement terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

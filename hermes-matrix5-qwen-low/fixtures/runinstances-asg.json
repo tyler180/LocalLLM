@@ -1,0 +1,45 @@
+{
+  "id": "a1b2c3d4-0004-4abc-9def-000000000004",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T12:03:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA1111222233:asg-session",
+      "arn": "arn:aws:sts::111111111111:assumed-role/AutoScaling-Service-Role/asg-session",
+      "accountId": "111111111111",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROA1111222233",
+          "arn": "arn:aws:iam::111111111111:role/aws-elasticloadbalancing"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T12:02:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": {
+      "instanceType": "t3.medium",
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            {"key": "aws:autoscaling:groupName", "value": "web-asg-1"}
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": [
+        {"instanceId": "i-0asg555566667777", "reservationId": "r-0asg"}
+      ]
+    },
+    "recipientAccountId": "111111111111"
+  }
+}

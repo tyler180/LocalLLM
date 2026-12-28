@@ -1,0 +1,5 @@
+  adding: bootstrap (deflated 76%)
+built build/lambda.zip
+Archive:  build/lambda.zip
+    testing: bootstrap                OK
+No errors detected in compressed data of build/lambda.zip.

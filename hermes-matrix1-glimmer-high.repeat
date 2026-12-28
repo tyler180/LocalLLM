@@ -1,0 +1,7 @@
+?   	example.com/tagcompliance/cmd/lambda	[no test files]
+?   	example.com/tagcompliance/internal/clients	[no test files]
+ok  	example.com/tagcompliance/internal/config	1.087s
+ok  	example.com/tagcompliance/internal/events	1.096s
+ok  	example.com/tagcompliance/internal/handler	1.092s
+ok  	example.com/tagcompliance/internal/processor	2.647s
+exit=0

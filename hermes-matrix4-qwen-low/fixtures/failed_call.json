@@ -1,0 +1,27 @@
+{
+  "version": "0",
+  "id": "d9f2a1b2-0007-4aqa-9c1e-tagfac000007",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T18:30:00Z",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDADENIED",
+      "arn": "arn:aws:iam::111111111111:user/denied-user",
+      "accountId": "111111111111"
+    },
+    "eventTime": "2026-12-28T18:29:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "errorCode": "Client.UnauthorizedOperation",
+    "errorMessage": " UnauthorizedOperation",
+    "requestParameters": {},
+    "responseElements": {},
+    "readOnly": false
+  }
+}

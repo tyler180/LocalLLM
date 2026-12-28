@@ -1,0 +1,50 @@
+{
+  "id": "a1b2c3d4-0001-4abc-9def-000000000001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA1234567890:deploy-session",
+      "arn": "arn:aws:sts::111111111111:assumed-role/TagEnforcerRole/deploy-session",
+      "accountId": "111111111111",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROA1234567890",
+          "arn": "arn:aws:iam::111111111111:role/TagEnforcerRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T11:59:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "requestParameters": {
+      "instanceType": "m5.large",
+      "minCount": "2",
+      "maxCount": "2",
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            {"key": "Name", "value": "web-server"}
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": [
+        {"instanceId": "i-0aaa1111bbbb2222", "reservationId": "r-0abc"},
+        {"instanceId": "i-0ccc3333dddd4444", "reservationId": "r-0abc"}
+      ]
+    },
+    "recipientAccountId": "111111111111"
+  }
+}

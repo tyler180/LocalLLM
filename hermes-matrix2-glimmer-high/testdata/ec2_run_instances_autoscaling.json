@@ -1,0 +1,33 @@
+{
+  "version": "0",
+  "id": "evt-ec2-asg-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "detail": {
+    "eventID": "evt-ec2-asg-1",
+    "eventVersion": "1.08",
+    "eventTime": "2026-12-28T12:01:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "AWSService",
+      "principalId": "autoscaling",
+      "arn": "arn:aws:autoscaling:us-east-1:111111111111:autoscalingGroup/abc",
+      "accountId": "111111111111",
+      "invokedBy": "autoscaling.amazonaws.com"
+    },
+    "requestParameters": {
+      "imageId": "ami-0123456789abcdef0",
+      "instanceType": "t3.micro",
+      "minCount": 1,
+      "maxCount": 1,
+      "TagSpecifications": [
+        { "ResourceType": "instance", "Tags": [ { "Key": "Name", "Value": "asg-instance" } ] }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": { "items": [ { "instanceId": "i-33333333333333333" } ] }
+    }
+  }
+}

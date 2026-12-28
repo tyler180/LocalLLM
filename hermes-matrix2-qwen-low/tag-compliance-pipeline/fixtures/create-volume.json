@@ -1,0 +1,24 @@
+{
+  "id": "evt-createvolume-0001",
+  "source": "aws.cloudtrail",
+  "detail-type": "AWS API Call via CloudTrail",
+  "detail": {
+    "eventID": "bb220000-0000-4000-8000-000000000002",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "eventTime": "2026-12-28T10:05:00Z",
+    "userIdentity": {
+      "type": "IAMUser",
+      "arn": "arn:aws:iam::222222222222:user/ci-bot",
+      "accountId": "222222222222",
+      "principalId": "AIDAUSEREXAMPLE"
+    },
+    "responseElements": {
+      "volumeSet": {
+        "items": [
+          { "volumeId": "vol-0ccc3333333333333" }
+        ]
+      }
+    }
+  }
+}

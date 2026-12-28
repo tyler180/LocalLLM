@@ -1,0 +1,38 @@
+{
+  "id": "a1b2c3d4-0003-4abc-9def-000000000003",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-28T12:02:00Z",
+  "region": "us-west-2",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROB9876543210:pipeline:session",
+      "arn": "arn:aws:sts::333333333333:assumed-role/OrgAutomation/pipeline:session",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROB9876543210",
+          "arn": "arn:aws:iam::333333333333:role/OrgAutomation"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T12:01:55Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "requestParameters": {
+      "dBInstanceClass": "db.t4g.medium",
+      "dBInstanceIdentifier": "orders-db-prod-01",
+      "engine": "postgres"
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db-prod-01",
+      "dBInstanceStatus": "available"
+    },
+    "recipientAccountId": "333333333333"
+  }
+}

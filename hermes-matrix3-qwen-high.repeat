@@ -1,0 +1,10 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/awsapi	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.085s
+--- FAIL: TestProcessBatchConcurrentDuplicateDelivery (0.00s)
+    pipeline_test.go:369: iteration 4: successes=2 duplicates=18, want 1/19
+FAIL
+FAIL	github.com/example/tag-compliance-pipeline/internal/pipeline	0.164s
+ok  	github.com/example/tag-compliance-pipeline/internal/policy	1.099s
+FAIL
+exit=1

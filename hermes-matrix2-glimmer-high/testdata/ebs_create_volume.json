@@ -1,0 +1,33 @@
+{
+  "version": "0",
+  "id": "evt-ebs-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "detail": {
+    "eventID": "evt-ebs-1",
+    "eventVersion": "1.08",
+    "eventTime": "2026-12-28T12:02:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDEXAMPLE",
+      "arn": "arn:aws:iam::222222222222:user/ops",
+      "accountId": "222222222222"
+    },
+    "requestParameters": {
+      "size": 20,
+      "volumeType": "gp3",
+      "availabilityZone": "eu-west-1a",
+      "TagSpecifications": [
+        { "ResourceType": "volume", "Tags": [ { "Key": "Name", "Value": "data" } ] }
+      ]
+    },
+    "responseElements": {
+      "volumeId": "vol-0123456789abcdef0",
+      "size": 20,
+      "state": "creating"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "0",
+  "id": "evt-createvolume-001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-28T12:05:00Z",
+  "region": "us-west-2",
+  "resources": [
+    { "ARN": "arn:aws:ec2:us-west-2:222222222222:volume/vol-0ccc3333", "TYPE": "AWS::EC2::Volume" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AWSAccount",
+      "principalId": "222222222222",
+      "accountId": "222222222222"
+    },
+    "eventTime": "2026-12-28T12:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "203.0.113.20",
+    "userAgent": "aws-cli/2.15.0",
+    "requestParameters": {
+      "volumeId": "vol-0ccc3333",
+      "size": 20,
+      "availabilityZone": "us-west-2a"
+    },
+    "responseElements": {
+      "volumeId": "vol-0ccc3333",
+      "status": "creating"
+    },
+    "recipientAccountId": "222222222222",
+    "eventID": "ct-createvolume-001",
+    "readOnly": false,
+    "resources": [
+      { "type": "AWS::EC2::Volume", "ARN": "arn:aws:ec2:us-west-2:222222222222:volume/vol-0ccc3333" }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true
+  }
+}

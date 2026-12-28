@@ -1,0 +1,97 @@
+./.gitignore
+./README.md
+./cmd/lambda/main.go
+./dist/tag-compliance.zip
+./examples/complete/.terraform.lock.hcl
+./examples/complete/main.tf
+./examples/source-account/.terraform.lock.hcl
+./examples/source-account/main.tf
+./go.mod
+./go.sum
+./internal/compliance/compliance.go
+./internal/compliance/compliance_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/tagging/real.go
+./internal/tagging/tagging.go
+./scripts/build.sh
+./terraform/modules/tag-compliance-role/.terraform.lock.hcl
+./terraform/modules/tag-compliance-role/main.tf
+./terraform/modules/tag-compliance-role/outputs.tf
+./terraform/modules/tag-compliance-role/variables.tf
+./terraform/modules/tag-compliance/.terraform.lock.hcl
+./terraform/modules/tag-compliance/main.tf
+./terraform/modules/tag-compliance/outputs.tf
+./terraform/modules/tag-compliance/variables.tf
+./testdata/ebs_create_volume.json
+./testdata/ec2_conflict.json
+./testdata/ec2_run_instances_autoscaling.json
+./testdata/ec2_run_instances_multi.json
+./testdata/rds_create_db_instance.json
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high go test -timeout 30s -count=1 -race ./...
+?   	tag-compliance/cmd/lambda	[no test files]
+ok  	tag-compliance/internal/compliance	1.082s
+ok  	tag-compliance/internal/handler	1.307s
+?   	tag-compliance/internal/tagging	[no test files]
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+- tag_compliance in ../../terraform/modules/tag-compliance
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/examples/source-account terraform init -input=false -backend=false -no-color
+Initializing modules...
+- tag_compliance_role in ../../terraform/modules/tag-compliance-role
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/examples/source-account terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/terraform/modules/tag-compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/terraform/modules/tag-compliance terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/terraform/modules/tag-compliance-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix2-glimmer-high/terraform/modules/tag-compliance-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

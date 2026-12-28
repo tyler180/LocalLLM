@@ -1,0 +1,30 @@
+{
+  "id": "a1b2c3d4-0002-4abc-9def-000000000002",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-28T12:01:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA1234567890",
+      "arn": "arn:aws:iam::222222222222:user/ci-bot",
+      "accountId": "222222222222",
+      "userName": "ci-bot"
+    },
+    "eventTime": "2026-12-28T12:00:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "requestParameters": {
+      "availabilityZone": "eu-west-1a",
+      "size": "100"
+    },
+    "responseElements": {
+      "volumeId": "vol-0abc1234def567890"
+    },
+    "recipientAccountId": "222222222222"
+  }
+}

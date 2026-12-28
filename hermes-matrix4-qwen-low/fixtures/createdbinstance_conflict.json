@@ -1,0 +1,47 @@
+{
+  "version": "0",
+  "id": "d9f2a1b2-0004-4aqa-9c1e-tagfac000004",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-28T18:15:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROACROSSACCT:cross-session",
+      "arn": "arn:aws:sts::333333333333:assumed-role/OrgAccountAccess/admin",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAROLEMFA",
+          "arn": "arn:aws:iam::333333333333:role/OrgAccountAccess"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T18:14:58Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-east-1",
+    "userAgent": "console.rds.amazonaws.com",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-prod-db",
+      "dBInstanceClass": "db.r6g.large",
+      "engine": "postgres",
+      "tags": [
+        {"Key": "environment", "Value": "staging"},
+        {"Key": "managedby", "Value": "dba-team"}
+      ]
+    },
+    "responseElements": {
+      "dBInstance": {
+        "dBInstanceIdentifier": "orders-prod-db",
+        "dBInstanceStatus": "available"
+      }
+    },
+    "readOnly": false
+  }
+}

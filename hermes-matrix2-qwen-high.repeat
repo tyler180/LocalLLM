@@ -1,0 +1,4 @@
+?   	tag-compliance/cmd/tag-compliance	[no test files]
+ok  	tag-compliance/internal/awsclients	1.110s
+ok  	tag-compliance/internal/pipeline	1.943s
+exit=0

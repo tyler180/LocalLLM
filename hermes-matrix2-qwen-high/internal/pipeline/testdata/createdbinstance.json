@@ -1,0 +1,35 @@
+{
+  "version": "0",
+  "id": "eb-22222222-2222-2222-2222-222222222222",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-01-04T08:30:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA0987654321",
+      "arn": "arn:aws:iam::333333333333:user/bob",
+      "accountId": "333333333333",
+      "accessKeyId": "AKIA0987654321",
+      "userName": "bob"
+    },
+    "eventTime": "2026-01-04T08:29:59Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "192.0.2.44",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-prod-1",
+      "dBInstanceClass": "db.r6g.large",
+      "allocatedStorage": "200"
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-prod-1",
+      "dBInstancePort": "5432",
+      "dBInstanceStatus": "available"
+    }
+  }
+}

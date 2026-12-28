@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+terraform/.build/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Editor
+.DS_Store

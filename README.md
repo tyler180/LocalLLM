@@ -4,7 +4,14 @@ How well can a local coding agent build a multi-account AWS tagging pipeline? Ea
 
 **Muse Glimmer 1.5 30B 4-bit with low reasoning was fastest in the repeated trials.** It passed all five runs with a median time of 2m 18s. Even its slowest run (2m 31s) finished before the fastest successful run from any other configuration (3m 36s).
 
-## Repeated trials at 128K
+## Backend comparisons at 128K
+
+- [Splash vs. oMLX across 40 trials](matrix-comparison.md) pairs 20 new oMLX runs with the 20 Splash runs below. Pass counts matched at each setting. Splash had a shorter median time for every configuration. Glimmer low passed 5/5 on each backend, with medians of 2m 18s on Splash and 7m 45s on oMLX. Two oMLX passes missed required role handling or tagging logic.
+- GPT-OSS-120B completed none of six attempts. On [llama.cpp](oss-comparison.md), all three projects omitted tag writes. On [oMLX](omlx-comparison.md), high reasoning produced write calls but reached the time limit without tests or Terraform.
+
+The backends used different loading schedules and engine settings. The oMLX timer included any overlapping model preload, while Splash loaded before timing began.
+
+## Repeated Splash trials at 128K
 
 | Model | Reasoning | Passed | Median time | Time range | Mean peak memory |
 |---|---|---:|---:|---:|---:|
@@ -47,6 +54,6 @@ Qwen4 6-bit low finished in 5m 38s at 64K, 4m 43s at 128K and 10m 14s at 256K. T
 
 ## How to read the results
 
-The runs used Hermes 1.1.1, Splash 1.9.2 and DFlash2 in text-only mode. [Elapsed time](metrics.py) excludes model loading and independent verification. Peak memory measures engine allocation only.
+The Splash runs used Hermes 1.1.1, Splash 1.9.2 and DFlash2 in text-only mode. [Elapsed time](metrics.py) excludes model loading and independent verification. Peak memory measures engine allocation only.
 
-The repeated trials used two batches with fixed ordering and shared caches. All runs used one task, so the ranking may change on other workloads. Verification used local checks and fake AWS clients. No infrastructure was deployed or tested against live AWS services.
+The repeated Splash trials used two batches with fixed ordering and shared caches. All runs used one task, so the ranking may change on other workloads. Verification used local checks and fake AWS clients. No infrastructure was deployed or tested against live AWS services.

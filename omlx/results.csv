@@ -1,0 +1,7 @@
+backend,effort,seconds,output_tokens,generation_tok_s,result
+omlx,low,39,1339,112.4,incomplete
+llama.cpp,low,70,4889,115.5,incomplete
+omlx,medium,195,14989,108.0,incomplete
+llama.cpp,medium,239,18348,105.9,incomplete
+omlx,high,1201,102361,91.3,incomplete
+llama.cpp,high,162,14856,111.0,incomplete

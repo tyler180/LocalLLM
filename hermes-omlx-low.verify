@@ -1,0 +1,24 @@
+./go.mod
+./go.sum
+./main.go
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-low gofmt -l .
+main.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-low go vet ./...
+# tagcompliance
+# [tagcompliance]
+vet: ./main.go:16:5: types redeclared in this block
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-low go test -timeout 30s -count=1 -race ./...
+# tagcompliance
+./main.go:9:5: "time" imported and not used
+./main.go:13:5: "github.com/aws/aws-sdk-go-v2/service/cloudtrail" imported and not used
+./main.go:16:5: types redeclared in this block
+	./main.go:14:5: other declaration of types
+./main.go:16:5: "github.com/aws/aws-sdk-go-v2/service/sqs/types" imported and not used
+FAIL	tagcompliance [build failed]
+FAIL
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-low terraform fmt -check -recursive
+exit=0
+verify script exit=0

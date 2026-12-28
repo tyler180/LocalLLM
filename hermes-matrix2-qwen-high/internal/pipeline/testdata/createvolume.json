@@ -1,0 +1,23 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA1234567890",
+    "arn": "arn:aws:iam::222222222222:user/alice",
+    "accountId": "222222222222",
+    "accessKeyId": "AKIA1234567890",
+    "userName": "alice"
+  },
+  "eventTime": "2026-01-03T10:15:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "CreateVolume",
+  "awsRegion": "us-west-2",
+  "sourceIPAddress": "198.51.100.7",
+  "requestParameters": {
+    "availabilityZone": "us-west-2a",
+    "size": "100"
+  },
+  "responseElements": {
+    "volumeId": "vol-0abc123def456789"
+  }
+}

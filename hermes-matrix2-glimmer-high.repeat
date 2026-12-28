@@ -1,0 +1,5 @@
+?   	tag-compliance/cmd/lambda	[no test files]
+ok  	tag-compliance/internal/compliance	1.085s
+ok  	tag-compliance/internal/handler	2.078s
+?   	tag-compliance/internal/tagging	[no test files]
+exit=0

@@ -1,0 +1,43 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::444444444444:assumed-role/AutoScalingRole/asg-session",
+    "accountId": "444444444444",
+    "sessionContext": {
+      "sessionIssuer": {
+        "type": "Role",
+        "arn": "arn:aws:iam::444444444444:role/AutoScalingRole",
+        "userName": "AutoScalingRole"
+      }
+    }
+  },
+  "eventTime": "2026-12-23T03:00:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "RunInstances",
+  "awsRegion": "us-east-1",
+  "requestParameters": {
+    "minCount": "1",
+    "maxCount": "1",
+    "tagSpecifications": [
+      {
+        "resourceType": "instance",
+        "tagSet": {
+          "items": [
+            { "key": "aws:autoscaling:groupName", "value": "web-asg-1" },
+            { "key": "Name", "value": "web-asg-1" }
+          ]
+        }
+      }
+    ]
+  },
+  "responseElements": {
+    "instancesSet": {
+      "items": [
+        { "instanceId": "i-0asgmanaged0000001", "reservationId": "r-asg" }
+      ]
+    }
+  },
+  "eventID": "880e8400-e29b-41d4-a716-446655440003",
+  "readOnly": false
+}

@@ -1,0 +1,1 @@
+{"eventID":"evt-vol-1","eventName":"CreateVolume","eventSource":"aws.ec2","awsRegion":"us-east-1","recipientAccountId":"111111111111","eventTime":"2026-12-28T12:01:00Z","userIdentity":{"type":"IAMUser","principalId":"111111111111:bob","arn":"arn:aws:iam::111111111111:user/bob","userName":"bob"},"responseElements":{"volumeId":"vol-0123abcd"}}

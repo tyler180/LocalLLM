@@ -1,0 +1,60 @@
+{
+  "version": "0",
+  "id": "7e8d9c0b-1a2f-4e3d-8c7b-6a5f4e3d2c1b",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-28T12:00:00Z",
+  "region": "us-west-2",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAROLEME:ci-session",
+      "arn": "arn:aws:sts::333333333333:assumed-role/CIRole/ci-session",
+      "accountId": "333333333333",
+      "accessKeyId": "ASIAROLEKEY",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAROLEME",
+          "arn": "arn:aws:iam::333333333333:role/CIRole",
+          "accountId": "333333333333"
+        },
+        "attributes": {
+          "creationDate": "2026-12-28T11:55:00Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": null
+    },
+    "eventTime": "2026-12-28T11:59:58Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "192.0.2.55",
+    "userAgent": "ci-pipeline",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceClass": "db.r6g.large",
+      "engine": "postgres",
+      "allocatedStorage": "100",
+      "tags": [
+        {"key": "managedby", "value": "ci-pipeline"}
+      ]
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceArn": "arn:aws:rds:us-west-2:333333333333:db:orders-db-prod",
+      "dbInstanceClass": "db.r6g.large",
+      "engine": "postgres"
+    },
+    "requestID": "req-example-3",
+    "eventID": "evt-example-3",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "333333333333"
+  }
+}

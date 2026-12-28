@@ -1,0 +1,31 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA1234567890",
+    "arn": "arn:aws:iam::222222222222:user/ci-bot",
+    "accountId": "222222222222",
+    "accessKeyId": "AKIAEXAMPLE"
+  },
+  "eventTime": "2026-12-21T08:30:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "CreateVolume",
+  "awsRegion": "eu-west-1",
+  "sourceIPAddress": "198.51.100.7",
+  "requestParameters": {
+    "availabilityZone": "eu-west-1a",
+    "size": "100",
+    "volumeType": "gp3",
+    "tagSet": {
+      "items": [
+        { "key": "managedby", "value": "terraform" },
+        { "key": "environment", "value": "qa" }
+      ]
+    }
+  },
+  "responseElements": {
+    "volumeId": "vol-0deadbeef01234567"
+  },
+  "eventID": "660e8400-e29b-41d4-a716-446655440001",
+  "readOnly": false
+}

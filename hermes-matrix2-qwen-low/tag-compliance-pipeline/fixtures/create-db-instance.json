@@ -1,0 +1,22 @@
+{
+  "id": "evt-createdbinstance-0001",
+  "source": "aws.cloudtrail",
+  "detail-type": "AWS API Call via CloudTrail",
+  "detail": {
+    "eventID": "cc330000-0000-4000-8000-000000000003",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "eventTime": "2026-12-28T10:10:00Z",
+    "userIdentity": {
+      "type": "AssumeRole",
+      "arn": "arn:aws:sts::333333333333:assumed-role/OrgRole/db-migration",
+      "accountId": "333333333333",
+      "principalId": "AIDAROLEEXAMPLE:session"
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": {
+        "dBInstanceIdentifier": "orders-db-prod-01"
+      }
+    }
+  }
+}

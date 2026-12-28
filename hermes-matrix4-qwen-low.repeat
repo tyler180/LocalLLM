@@ -1,0 +1,7 @@
+?   	tagcompliance/cmd/tag-enforcer	[no test files]
+ok  	tagcompliance/internal/awsapi	1.107s
+ok  	tagcompliance/internal/config	1.096s
+ok  	tagcompliance/internal/events	1.109s
+ok  	tagcompliance/internal/handler	1.127s
+ok  	tagcompliance/internal/policy	1.109s
+exit=0

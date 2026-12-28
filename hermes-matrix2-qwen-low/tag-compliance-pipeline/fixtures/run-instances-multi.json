@@ -1,0 +1,25 @@
+{
+  "id": "evt-runinstances-multi-0001",
+  "source": "aws.cloudtrail",
+  "detail-type": "AWS API Call via CloudTrail",
+  "detail": {
+    "eventID": "aa110000-0000-4000-8000-000000000001",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "eventTime": "2026-12-28T10:00:00Z",
+    "userIdentity": {
+      "type": "AssumeRole",
+      "arn": "arn:aws:sts::111111111111:assumed-role/OrgRole/deploy-session",
+      "accountId": "111111111111",
+      "principalId": "AIDAEXAMPLE:AIDAEXAMPLE"
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          { "instanceId": "i-0aaa1111111111111" },
+          { "instanceId": "i-0bbb2222222222222" }
+        ]
+      }
+    }
+  }
+}

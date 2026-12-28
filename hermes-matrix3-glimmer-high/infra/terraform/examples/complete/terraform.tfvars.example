@@ -1,0 +1,7 @@
+# Example only. Replace these placeholder IDs with real account IDs
+# before any deployment. Never commit a real tfvars file.
+central_account_id = "444444444444"
+dev_account_id     = "111111111111"
+qa_account_id      = "222222222222"
+prod_account_id    = "333333333333"
+dry_run            = true

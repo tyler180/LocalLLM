@@ -1,0 +1,26 @@
+{
+  "version": "0",
+  "id": "eb-6001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "999999999999",
+  "time": "2026-12-28T08:25:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "eventID": "evt-unmapped-account-0001",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAOUTSIDER",
+      "arn": "arn:aws:iam::999999999999:user/outsider",
+      "accountId": "999999999999"
+    },
+    "eventTime": "2026-12-28T08:24:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "us-east-1",
+    "requestParameters": {"size": 10},
+    "responseElements": {"volumeId": "vol-0unmapped0000000"},
+    "recipientAccountId": "999999999999"
+  }
+}

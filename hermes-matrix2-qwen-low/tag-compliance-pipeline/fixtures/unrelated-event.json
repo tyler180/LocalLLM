@@ -1,0 +1,9 @@
+{
+  "id": "evt-unrelated-0001",
+  "source": "aws.ec2",
+  "detail-type": "EC2 Instance State-change Notification",
+  "detail": {
+    "instance-id": "i-0ddd4444444444444",
+    "state": "running"
+  }
+}

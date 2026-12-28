@@ -1,0 +1,880 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-12-28 11:12:43,631 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-trial-high/settings.json
+2026-12-28 11:12:43,631 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: server.port: 8000 -> 18217
+2026-12-28 11:12:43,631 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: model.model_dirs: [] -> ['/Users/tylermclean/.omlx/models']
+2026-12-28 11:12:43,631 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: model.model_dir: None -> '/Users/tylermclean/.omlx/models'
+2026-12-28 11:12:43,631 - omlx.cli - INFO - CLI flag changed a saved setting, it also applies to future runs: scheduler.max_concurrent_requests: 8 -> 1
+INFO:     Uvicorn running on http://127.0.0.1:18217 (Press CTRL+C to quit)
+2026-12-28 11:12:44,093 - omlx.scheduler - INFO - ChunkedKVCache patch: methods already present upstream, skipped: size
+2026-12-28 11:12:44,688 - omlx.server - INFO - Headless mode: serving the API without the web UI
+2026-12-28 11:12:44,695 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-trial-high/settings.json
+2026-12-28 11:12:44,695 - omlx.server - INFO - Generated and saved new auth secret key
+2026-12-28 11:12:44,695 - omlx.server - INFO - CORS origins: ['*']
+2026-12-28 11:12:44,695 - omlx.model_settings - INFO - Loaded settings for 1 models
+2026-12-28 11:12:44,709 - omlx.model_discovery - INFO - Discovered model: gpt-oss-120b-MXFP4-Q4 (type: llm, engine: batched, size: 60.95GB)
+2026-12-28 11:12:44,716 - omlx.model_discovery - INFO - Treating HF cache model as MLX-compatible speculative-decoding helper: incoai/Qwen4-35B-A3B-DFlash2
+2026-12-28 11:12:44,716 - omlx.model_discovery - INFO - Model type 'qwen3' has both embedding and LLM variants, but architecture ['DFlash2DraftModel'] is not an embedding architecture — treating as LLM
+2026-12-28 11:12:44,716 - omlx.model_discovery - INFO - Discovered model: incoai--Qwen4-35B-A3B-DFlash2 (type: llm, engine: batched, size: 0.77GB)
+2026-12-28 11:12:44,717 - omlx.model_discovery - INFO - Treating HF cache model as MLX-compatible speculative-decoding helper: meta-models/Muse-Glimmer-1.5-30B-assistant
+2026-12-28 11:12:44,717 - omlx.model_discovery - INFO - Model type 'qwen3' has both embedding and LLM variants, but architecture ['DFlash2DraftModel'] is not an embedding architecture — treating as LLM
+2026-12-28 11:12:44,717 - omlx.model_discovery - INFO - Discovered model: meta-models--Muse-Glimmer-1.5-30B-assistant (type: llm, engine: batched, size: 5.42GB)
+2026-12-28 11:12:44,721 - omlx.model_discovery - INFO - Discovered model: mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit (type: vlm, engine: vlm, size: 19.08GB, text-only: 15.32GB)
+2026-12-28 11:12:44,724 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen3-Coder-Next-4bit (type: llm, engine: batched, size: 43.85GB)
+2026-12-28 11:12:44,737 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen3.8-27B-8bit (type: vlm, engine: vlm, size: 28.85GB, text-only: 27.95GB)
+2026-12-28 11:12:44,751 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-6bit-text (type: llm, engine: vlm, size: 44.14GB)
+2026-12-28 11:12:44,754 - omlx.model_discovery - INFO - qwen4_moe detected as mlx-vlm native text model
+2026-12-28 11:12:44,759 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-8bit (type: vlm, engine: vlm, size: 58.56GB, text-only: 57.69GB)
+2026-12-28 11:12:44,761 - omlx.model_discovery - INFO - qwen4_moe detected as mlx-vlm native text model
+2026-12-28 11:12:44,767 - omlx.model_discovery - INFO - Discovered model: mlx-community--Qwen4-35B-A3B-Uncensored-v2-MLX-8bit (type: vlm, engine: vlm, size: 60.24GB, text-only: 59.36GB)
+2026-12-28 11:12:45,157 - omlx.model_discovery - INFO - Discovered GGUF model: Qwen4-35B-A3B-UD-Q4_K_M (qwen4_exp, /Users/tylermclean/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf)
+2026-12-28 11:12:45,158 - omlx.engine_pool - INFO - Discovered 10 models
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 64}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen3-Coder-Next-4bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 40}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen3.8-27B-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen4-35B-A3B-6bit-text: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen4-35B-A3B-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for mlx-community--Qwen4-35B-A3B-Uncensored-v2-MLX-8bit: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20, 'mtp_enabled': True}
+2026-12-28 11:12:45,164 - omlx.engine_pool - INFO - Applied initial settings for Qwen4-35B-A3B-UD-Q4_K_M: {'temperature': 1.0, 'top_p': 0.95, 'top_k': 20}
+2026-12-28 11:12:45,167 - omlx.server - INFO - Server initialized with 10 models
+2026-12-28 11:12:45,167 - omlx.server - INFO - Default model: gpt-oss-120b-MXFP4-Q4
+2026-12-28 11:12:45,167 - omlx.server - INFO - Memory guard tier: balanced (guard on)
+2026-12-28 11:12:45,167 - omlx.server - INFO - Default max tokens: 32768
+2026-12-28 11:12:45,167 - omlx.server - INFO - HF Downloader initialized
+2026-12-28 11:12:45,196 - omlx.server - INFO - ModelScope Downloader initialized
+2026-12-28 11:12:45,203 - omlx.server - INFO - oQ Quantizer initialized
+2026-12-28 11:12:45,203 - omlx.server - INFO - HF Uploader initialized
+INFO:     Started server process [5671]
+INFO:     Waiting for application startup.
+2026-12-28 11:12:45,221 - omlx.settings - INFO - Saved settings to /Users/tylermclean/local-llm/omlx-trial-high/settings.json
+2026-12-28 11:12:45,221 - omlx.server - INFO - Auto-detected server aliases: ['localhost', '127.0.0.1', 'TylersMacStudio.home.arpa', 'TylersMacStudio.home.arpa.local', 'tylersmacstudio.home.arpa', '192.168.1.226', '192.168.1.234']
+2026-12-28 11:12:45,235 - omlx.process_memory_enforcer - WARNING - Metal cap (77.8GB, Apple max_recommended_working_set_size) is below the oMLX memory ceiling (88.3GB); leaving Apple's default Metal cap active because iogpu.wired_limit_mb is unset. Raise it with: sudo sysctl iogpu.wired_limit_mb=90439
+2026-12-28 11:12:45,236 - omlx.process_memory_enforcer - INFO - Process memory enforcer started (tier=balanced, ceiling=75.0GB, interval=1.0s)
+INFO:     Application startup complete.
+2026-12-28 11:12:46,625 - omlx.engine_pool - INFO - Loading model: gpt-oss-120b-MXFP4-Q4
+2026-12-28 11:12:46,628 - omlx.utils.model_loading - INFO - M5 sorted gather_qmm reroute installed (issue #2267)
+2026-12-28 11:12:56,605 - omlx.patches.qwen35_moe_router - INFO - Qwen MoE fused router top-k patch applied
+2026-12-28 11:12:56,606 - omlx.patches.sdpa256_attention - INFO - sdpa256 attention patch applied (head_dim=256 prefill, kv_len>=8192, always force bounded for qualifying calls (#2025))
+2026-12-28 11:12:56,606 - omlx.patches.qwen35_fa256_attention - INFO - Qwen FA-256 steel patch skipped: NAX GPU, MLX native fused SDPA is faster
+2026-12-28 11:12:56,607 - omlx.patches.qwen35_q4_mlp - INFO - Qwen quantized MLP prefill patch applied (variant=8, min_tokens=2048, q8_min_tokens=16384)
+2026-12-28 11:12:56,607 - omlx.patches.qwen35_q4_mlp - INFO - Qwen mlx-lm quantized prefill linear patch applied (variant=8, min_tokens=2048, q8_min_tokens=16384)
+2026-12-28 11:12:56,608 - omlx.patches.qwen35_moe_weighted_sum - INFO - Qwen3.5/3.6 MoE weighted-sum patch applied (min_tokens=1024)
+2026-12-28 11:12:56,608 - omlx.patches.qwen35_ragged_decode - INFO - qwen3_5 ragged decode threadgroup fallback patch applied
+2026-12-28 11:12:56,884 - omlx.scheduler - INFO - Loaded 2 additional EOS token(s) from generation_config.json: {200012, 199999}
+2026-12-28 11:12:56,885 - omlx.scheduler - INFO - Paged cache block_size=256 set to 512 for the model's cache layers
+2026-12-28 11:12:56,886 - omlx.memory_monitor - INFO - MemoryMonitor initialized (estimator-only, eviction disabled)
+2026-12-28 11:12:56,892 - omlx.memory_monitor - INFO - Model info set: 36 layers (18 KVCache, rotating 18x@128), 8 KV heads, 64 Q heads, 64 head_dim. Estimated memory per 64-token block: 2.25 MB
+2026-12-28 11:12:56,892 - omlx.scheduler - INFO - paged SSD-only mode: max_blocks=100000, block_size=512 tokens
+2026-12-28 11:12:56,892 - omlx.cache.paged_cache - INFO - PagedCacheManager initialized: block_size=512, initial_blocks=256, max_blocks=100000, max_tokens=51200000
+2026-12-28 11:12:56,893 - omlx.cache.paged_ssd_cache - INFO - Scanning SSD cache directory: /Users/tylermclean/local-llm/omlx-trial-high/cache
+2026-12-28 11:12:56,893 - omlx.cache.paged_ssd_cache - INFO - SSD cache scan complete: scanned=0, indexed=0, errors=0, total_size=0 B, gdn_sidecars=0
+2026-12-28 11:12:56,893 - omlx.cache.paged_ssd_cache - INFO - PagedSSDCacheManager initialized: dir=/Users/tylermclean/local-llm/omlx-trial-high/cache, max_size=121.24 GB, auto_size=True, existing_files=0, disk_free=242.48 GB, cache_used=0 B, incompatible_files=0
+2026-12-28 11:12:56,893 - omlx.cache.paged_cache - INFO - paged SSD cache manager connected to PagedCacheManager
+2026-12-28 11:12:56,894 - omlx.scheduler - INFO - paged SSD cache enabled: cache_dir=/Users/tylermclean/local-llm/omlx-trial-high/cache, max_size=121.24 GB, block_size=512 tokens
+2026-12-28 11:12:56,894 - omlx.scheduler - INFO - paged SSD cache enabled: /Users/tylermclean/local-llm/omlx-trial-high/cache, block_size=512, max_blocks=100000
+2026-12-28 11:12:56,949 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:12:56,949 - omlx.scheduler - INFO - Output parser detected: harmony for gpt-oss-120b-MXFP4-Q4, stop_tokens=[200002, 200012]
+2026-12-28 11:12:56,949 - omlx.engine_core - INFO - Engine started
+2026-12-28 11:12:56,951 - omlx.cache.paged_ssd_cache - INFO - PagedSSDCacheManager updated layer cache signature (36 layers, 2 unique types, turboquant_kv_bits=None, cachelist_subtypes=no, numerics=mlx-lm-0d4d3d04)
+2026-12-28 11:12:56,951 - omlx.engine.batched - INFO - BatchedEngine loaded: /Users/tylermclean/.omlx/models/gpt-oss-120b-MXFP4-Q4
+2026-12-28 11:12:56,953 - omlx.engine_pool - INFO - Loaded model: gpt-oss-120b-MXFP4-Q4 (actual: 58.47GB, local estimate: 60.95GB, full model: 60.95GB, total: 60.95GB)
+2026-12-28 11:12:56,975 - omlx.scheduler - INFO - Enabled boundary cache snapshots for stateful non-sliceable cache layers
+2026-12-28 11:13:03,499 - omlx.scheduler - INFO - Reserved prefill capacity for 4082 tokens across 18 caches (+0.12GB)
+2026-12-28 11:13:04,494 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:13:35,125 - omlx.adapter.harmony - INFO - parse_tool_calls input (3454 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asks to build a working infrastructure engineering benchmark project in the current directory. This involves:\n\n- Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go L'...
+2026-12-28 11:13:35,127 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:13:35,127 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:13:35,127 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.write_file, content_count=1
+2026-12-28 11:13:35,128 - omlx.scheduler - INFO - Using boundary cache snapshot for fb4327c4-34c3-4767-aec9-533de09ea8df: storing 7168/7534 tokens (block aligned, 13 intermediate snapshots)
+2026-12-28 11:13:35,129 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.2ms/7, boundary_capture_sync=7.9ms/7, boundary_snapshot_save=16.9ms/7, cleanup_finished_sync=0.0ms/1, prefix_cache_lookup=0.2ms/1, store_cache_main_boundary=0.6ms/1, store_cache_main_collect=0.0ms/1, store_cache_main_dispatch=0.1ms/1
+2026-12-28 11:13:35,130 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 3452 tokens in 38.16s (112.7 tok/s), prompt: 4082, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=7.52s, stream_visible_ttft=7.54s
+2026-12-28 11:13:35,401 - omlx.scheduler - INFO - Prefix cache restore for 94ce43d0-def0-4be6-89a4-9b1249b32054: source=paged cached=3584 suffix=680 blocks=7 lookup=0.169ms reconstruct=2.163ms promote=True
+2026-12-28 11:13:35,426 - omlx.scheduler - INFO - Reserved prefill capacity for 4264 tokens across 18 caches (+0.03GB)
+2026-12-28 11:13:35,753 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:14:23,134 - omlx.adapter.harmony - INFO - parse_tool_calls input (5290 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a very large task: build a working infrastructure engineering benchmark project in the current directory, implementing an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda'...
+2026-12-28 11:14:23,137 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:14:23,137 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:14:23,137 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.write_file, content_count=1
+2026-12-28 11:14:23,139 - omlx.scheduler - INFO - Using boundary cache snapshot for 94ce43d0-def0-4be6-89a4-9b1249b32054: storing 9216/9552 tokens (block aligned, 10 intermediate snapshots)
+2026-12-28 11:14:23,140 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.5ms/17, boundary_capture_sync=19.3ms/17, boundary_snapshot_save=41.5ms/17, cleanup_finished_sync=0.1ms/2, prefix_cache_lookup=0.4ms/2, prefix_cache_reconstruct=2.2ms/1, store_cache_main_boundary=2.4ms/2, store_cache_main_collect=0.0ms/2, store_cache_main_dispatch=0.1ms/2, store_cache_worker_sync=0.2ms/1
+2026-12-28 11:14:23,141 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 5288 tokens in 47.75s (111.6 tok/s), prompt: 4264, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.36s, stream_visible_ttft=0.38s
+2026-12-28 11:14:23,449 - omlx.scheduler - INFO - Prefix cache restore for 556cb051-6762-41d1-b149-519e621648ac: source=paged cached=4096 suffix=2936 blocks=8 lookup=0.152ms reconstruct=2.725ms promote=True
+2026-12-28 11:14:23,483 - omlx.scheduler - INFO - Reserved prefill capacity for 7032 tokens across 18 caches (+0.11GB)
+2026-12-28 11:14:24,370 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:14:53,452 - omlx.adapter.harmony - INFO - parse_tool_calls input (3201 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user request is huge: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS'...
+2026-12-28 11:14:53,454 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:14:53,454 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:14:53,454 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:14:53,454 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:14:53,455 - omlx.scheduler - INFO - Using boundary cache snapshot for 556cb051-6762-41d1-b149-519e621648ac: storing 9728/10231 tokens (block aligned, 10 intermediate snapshots)
+2026-12-28 11:14:53,455 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.6ms/23, boundary_capture_sync=26.2ms/23, boundary_snapshot_save=56.3ms/23, cleanup_finished_sync=0.1ms/3, prefix_cache_lookup=0.5ms/3, prefix_cache_reconstruct=4.9ms/2, store_cache_main_boundary=3.4ms/3, store_cache_main_collect=0.1ms/3, store_cache_main_dispatch=0.2ms/3, store_cache_worker_sync=0.3ms/2
+2026-12-28 11:14:53,457 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 3199 tokens in 30.01s (110.0 tok/s), prompt: 7032, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.93s, stream_visible_ttft=0.94s
+2026-12-28 11:14:53,633 - omlx.scheduler - INFO - SSD prefetch for 7b7f916a-e41e-4d02-873f-b5405c060d92 started: 13 blocks, 0.29 GB
+2026-12-28 11:14:53,686 - omlx.scheduler - INFO - SSD prefetch for 7b7f916a-e41e-4d02-873f-b5405c060d92 done: 13/13 blocks, 0.26 GB in 0.1s (4979 MB/s)
+2026-12-28 11:14:53,689 - omlx.scheduler - INFO - Prefix cache restore for 7b7f916a-e41e-4d02-873f-b5405c060d92: source=paged cached=6656 suffix=599 blocks=13 lookup=0.261ms reconstruct=3.068ms promote=True
+2026-12-28 11:14:53,718 - omlx.scheduler - INFO - Reserved prefill capacity for 7255 tokens across 18 caches (+0.03GB)
+2026-12-28 11:14:54,058 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:15:10,077 - omlx.adapter.harmony - INFO - parse_tool_calls input (1774 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to produce a working infrastructure engineering benchmark project in the directory (current working directory). Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lam'...
+2026-12-28 11:15:10,078 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:15:10,078 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:15:10,078 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:15:10,079 - omlx.scheduler - INFO - Using boundary cache snapshot for 7b7f916a-e41e-4d02-873f-b5405c060d92: storing 8704/9027 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:15:10,079 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/26, boundary_capture_sync=29.6ms/26, boundary_snapshot_save=63.4ms/26, cleanup_finished_sync=0.1ms/4, prefix_cache_lookup=0.8ms/4, prefix_cache_reconstruct=8.0ms/3, store_cache_main_boundary=4.0ms/4, store_cache_main_collect=0.1ms/4, store_cache_main_dispatch=0.3ms/4, store_cache_worker_sync=0.4ms/3
+2026-12-28 11:15:10,080 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1772 tokens in 16.50s (110.6 tok/s), prompt: 7255, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.48s, stream_visible_ttft=0.50s
+2026-12-28 11:15:10,218 - omlx.scheduler - INFO - SSD prefetch for 453ea082-51df-4ada-baa2-35a286823eab started: 14 blocks, 0.31 GB
+2026-12-28 11:15:10,270 - omlx.scheduler - INFO - SSD prefetch for 453ea082-51df-4ada-baa2-35a286823eab done: 14/14 blocks, 0.28 GB in 0.1s (5408 MB/s)
+2026-12-28 11:15:10,274 - omlx.scheduler - INFO - Prefix cache restore for 453ea082-51df-4ada-baa2-35a286823eab: source=paged cached=7168 suffix=2995 blocks=14 lookup=0.319ms reconstruct=3.519ms promote=True
+2026-12-28 11:15:10,315 - omlx.scheduler - INFO - Reserved prefill capacity for 10163 tokens across 18 caches (+0.11GB)
+2026-12-28 11:15:11,219 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:15:22,570 - omlx.adapter.harmony - INFO - parse_tool_calls input (1232 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project. The project includes:\n\n- AWS multi-account tag compliance pipeline: CloudTrail events via EventBridge to SQS, a Go Lambda using AWS SDK v2 to tag resources: EC2 RunInstances, multip'...
+2026-12-28 11:15:22,571 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:15:22,571 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:15:22,571 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:15:22,572 - omlx.scheduler - INFO - Using boundary cache snapshot for 453ea082-51df-4ada-baa2-35a286823eab: storing 11264/11393 tokens (block aligned, 7 intermediate snapshots)
+2026-12-28 11:15:22,572 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=0.7ms/29, boundary_capture_sync=33.1ms/29, boundary_snapshot_save=70.6ms/29, cleanup_finished_sync=0.1ms/5, prefix_cache_lookup=1.1ms/5, prefix_cache_reconstruct=11.5ms/4, store_cache_main_boundary=4.9ms/5, store_cache_main_collect=0.1ms/5, store_cache_main_dispatch=0.3ms/5, store_cache_worker_sync=0.4ms/4
+2026-12-28 11:15:22,573 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1230 tokens in 12.36s (108.3 tok/s), prompt: 10163, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.00s, stream_visible_ttft=1.02s
+2026-12-28 11:15:22,700 - omlx.scheduler - INFO - SSD prefetch for 9921546b-8cf6-4374-ab3f-e68f2ddd34d0 started: 19 blocks, 0.42 GB
+2026-12-28 11:15:22,752 - omlx.scheduler - INFO - SSD prefetch for 9921546b-8cf6-4374-ab3f-e68f2ddd34d0 done: 19/19 blocks, 0.39 GB in 0.1s (7551 MB/s)
+2026-12-28 11:15:22,757 - omlx.scheduler - INFO - Prefix cache restore for 9921546b-8cf6-4374-ab3f-e68f2ddd34d0: source=paged cached=9728 suffix=580 blocks=19 lookup=0.351ms reconstruct=4.282ms promote=True
+2026-12-28 11:15:22,798 - omlx.scheduler - INFO - Reserved prefill capacity for 10308 tokens across 18 caches (+0.03GB)
+2026-12-28 11:15:23,111 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:16:11,340 - omlx.adapter.harmony - INFO - parse_tool_calls input (5142 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build a working infrastructure engineering benchmark project in this directory with AWS multi-account tag compliance pipeline using CloudTrail API events delivered via EventBridge to SQS and a Go Lambda. Provide reusable Terraform, a concret'...
+2026-12-28 11:16:11,343 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:16:11,343 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:16:11,343 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:16:11,343 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:16:11,344 - omlx.scheduler - INFO - Using boundary cache snapshot for 9921546b-8cf6-4374-ab3f-e68f2ddd34d0: storing 15360/15448 tokens (block aligned, 10 intermediate snapshots)
+2026-12-28 11:16:11,344 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/39, boundary_capture_sync=44.8ms/39, boundary_snapshot_save=95.7ms/39, cleanup_finished_sync=0.2ms/6, prefix_cache_lookup=1.4ms/6, prefix_cache_reconstruct=15.7ms/5, store_cache_main_boundary=5.5ms/6, store_cache_main_collect=0.1ms/6, store_cache_main_dispatch=0.4ms/6, store_cache_worker_sync=0.5ms/5
+2026-12-28 11:16:11,346 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 5140 tokens in 48.70s (106.6 tok/s), prompt: 10308, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.47s, stream_visible_ttft=0.48s
+2026-12-28 11:16:11,545 - omlx.scheduler - INFO - SSD prefetch for b1bf0379-1de5-4926-a5d2-b6f49ccda4b4 started: 20 blocks, 0.44 GB
+2026-12-28 11:16:11,598 - omlx.scheduler - INFO - SSD prefetch for b1bf0379-1de5-4926-a5d2-b6f49ccda4b4 done: 20/20 blocks, 0.41 GB in 0.1s (7900 MB/s)
+2026-12-28 11:16:11,603 - omlx.scheduler - INFO - Prefix cache restore for b1bf0379-1de5-4926-a5d2-b6f49ccda4b4: source=paged cached=10240 suffix=998 blocks=20 lookup=0.385ms reconstruct=4.384ms promote=True
+2026-12-28 11:16:11,652 - omlx.scheduler - INFO - Reserved prefill capacity for 11238 tokens across 18 caches (+0.04GB)
+2026-12-28 11:16:11,977 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:16:19,656 - omlx.adapter.harmony - INFO - parse_tool_calls input (828 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to produce an infrastructure engineering benchmark project. The user asked to build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events del'...
+2026-12-28 11:16:19,657 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:16:19,657 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:16:19,657 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:16:19,657 - omlx.scheduler - INFO - Using boundary cache snapshot for b1bf0379-1de5-4926-a5d2-b6f49ccda4b4: storing 11776/12064 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:16:19,658 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.0ms/41, boundary_capture_sync=47.1ms/41, boundary_snapshot_save=100.3ms/41, cleanup_finished_sync=0.2ms/7, prefix_cache_lookup=1.8ms/7, prefix_cache_reconstruct=20.1ms/6, store_cache_main_boundary=6.0ms/7, store_cache_main_collect=0.1ms/7, store_cache_main_dispatch=0.4ms/7, store_cache_worker_sync=0.5ms/6
+2026-12-28 11:16:19,659 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 826 tokens in 8.11s (107.5 tok/s), prompt: 11238, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.43s, stream_visible_ttft=0.45s
+2026-12-28 11:16:19,729 - omlx.scheduler - INFO - SSD prefetch for 7dd12529-1aca-41b0-a900-e259b2e4b264 started: 21 blocks, 0.46 GB
+2026-12-28 11:16:19,782 - omlx.scheduler - INFO - SSD prefetch for 7dd12529-1aca-41b0-a900-e259b2e4b264 done: 21/21 blocks, 0.43 GB in 0.1s (8405 MB/s)
+2026-12-28 11:16:19,787 - omlx.scheduler - INFO - Prefix cache restore for 7dd12529-1aca-41b0-a900-e259b2e4b264: source=paged cached=10752 suffix=3409 blocks=21 lookup=0.398ms reconstruct=4.423ms promote=True
+2026-12-28 11:16:19,839 - omlx.scheduler - INFO - Reserved prefill capacity for 14161 tokens across 18 caches (+0.12GB)
+2026-12-28 11:16:20,907 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:16:33,681 - omlx.adapter.harmony - INFO - parse_tool_calls input (1347 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a comprehensive project implementing an AWS multi-account tag compliance pipeline using CloudTrail events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. They want reusable Terraform, concrete example, example fixt'...
+2026-12-28 11:16:33,682 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:16:33,682 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:16:33,682 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.terminal, content_count=1
+2026-12-28 11:16:33,683 - omlx.scheduler - INFO - Using boundary cache snapshot for 7dd12529-1aca-41b0-a900-e259b2e4b264: storing 15360/15506 tokens (block aligned, 8 intermediate snapshots)
+2026-12-28 11:16:33,683 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.1ms/44, boundary_capture_sync=50.7ms/44, boundary_snapshot_save=107.5ms/44, cleanup_finished_sync=0.2ms/8, prefix_cache_lookup=2.2ms/8, prefix_cache_reconstruct=24.5ms/7, store_cache_main_boundary=6.6ms/8, store_cache_main_collect=0.1ms/8, store_cache_main_dispatch=0.5ms/8, store_cache_worker_sync=0.6ms/7
+2026-12-28 11:16:33,684 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1345 tokens in 13.96s (105.3 tok/s), prompt: 14161, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.18s, stream_visible_ttft=1.20s
+2026-12-28 11:16:33,910 - omlx.scheduler - INFO - SSD prefetch for d745f305-05e4-4aeb-b7b3-6e74b26e3f71 started: 27 blocks, 0.59 GB
+2026-12-28 11:16:33,963 - omlx.scheduler - INFO - SSD prefetch for d745f305-05e4-4aeb-b7b3-6e74b26e3f71 done: 27/27 blocks, 0.56 GB in 0.1s (10962 MB/s)
+2026-12-28 11:16:33,970 - omlx.scheduler - INFO - Prefix cache restore for d745f305-05e4-4aeb-b7b3-6e74b26e3f71: source=paged cached=13824 suffix=390 blocks=27 lookup=0.512ms reconstruct=6.168ms promote=True
+2026-12-28 11:16:34,030 - omlx.scheduler - INFO - Reserved prefill capacity for 14214 tokens across 18 caches (+0.02GB)
+2026-12-28 11:16:34,206 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:17:33,558 - omlx.adapter.harmony - INFO - parse_tool_calls input (6056 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have now a Go project with go.mod, a main.go file with imports and some code that implements core functionality.\n\nThe user request is a large set of specifications: build a working infrastructure engineering benchmark project in this directory, impl'...
+2026-12-28 11:17:33,562 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:17:33,562 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:17:33,562 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:17:33,563 - omlx.scheduler - INFO - Using boundary cache snapshot for d745f305-05e4-4aeb-b7b3-6e74b26e3f71: storing 19968/20268 tokens (block aligned, 11 intermediate snapshots)
+2026-12-28 11:17:33,563 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.4ms/56, boundary_capture_sync=65.1ms/56, boundary_snapshot_save=136.8ms/56, cleanup_finished_sync=0.2ms/9, prefix_cache_lookup=2.7ms/9, prefix_cache_reconstruct=30.7ms/8, store_cache_main_boundary=7.4ms/9, store_cache_main_collect=0.1ms/9, store_cache_main_dispatch=0.6ms/9, store_cache_worker_sync=0.6ms/8
+2026-12-28 11:17:33,565 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 6054 tokens in 59.66s (102.0 tok/s), prompt: 14214, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.30s, stream_visible_ttft=0.32s
+2026-12-28 11:17:33,766 - omlx.scheduler - INFO - SSD prefetch for 0760e0b8-fb9d-4590-863c-01bb7c47ddaf started: 27 blocks, 0.59 GB
+2026-12-28 11:17:33,819 - omlx.scheduler - INFO - SSD prefetch for 0760e0b8-fb9d-4590-863c-01bb7c47ddaf done: 27/27 blocks, 0.56 GB in 0.1s (10906 MB/s)
+2026-12-28 11:17:33,825 - omlx.scheduler - INFO - Prefix cache restore for 0760e0b8-fb9d-4590-863c-01bb7c47ddaf: source=paged cached=13824 suffix=6176 blocks=27 lookup=0.491ms reconstruct=5.538ms promote=True
+2026-12-28 11:17:33,826 - omlx.scheduler - INFO - prefix cache: request 0760e0b8-fb9d-4590-863c-01bb7c47ddaf re-prefills 6176 of 20000 tokens (reused 13824); closest stored sequence d745f305-05e4-4aeb-b7b3-6e74b26e3f71 shares the first 14214 of 19968 comparable tokens before diverging
+2026-12-28 11:17:33,882 - omlx.scheduler - INFO - Reserved prefill capacity for 20000 tokens across 18 caches (+0.23GB)
+2026-12-28 11:17:35,965 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:17:50,755 - omlx.adapter.harmony - INFO - parse_tool_calls input (1467 tokens): "<|start|>assistant<|channel|>analysis<|message|>We need to handle the user's request: Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambd"...
+2026-12-28 11:17:50,756 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:17:50,756 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:17:50,756 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.terminal, content_count=1
+2026-12-28 11:17:50,758 - omlx.scheduler - INFO - Using boundary cache snapshot for 0760e0b8-fb9d-4590-863c-01bb7c47ddaf: storing 20992/21465 tokens (block aligned, 13 intermediate snapshots)
+2026-12-28 11:17:50,758 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.4ms/58, boundary_capture_sync=67.6ms/58, boundary_snapshot_save=141.6ms/58, cleanup_finished_sync=0.3ms/10, prefix_cache_lookup=3.2ms/10, prefix_cache_reconstruct=36.3ms/9, store_cache_main_boundary=8.3ms/10, store_cache_main_collect=0.1ms/10, store_cache_main_dispatch=0.6ms/10, store_cache_worker_sync=0.7ms/9
+2026-12-28 11:17:50,760 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1465 tokens in 17.00s (99.0 tok/s), prompt: 20000, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=2.20s, stream_visible_ttft=2.22s
+2026-12-28 11:17:50,996 - omlx.scheduler - INFO - SSD prefetch for 95845ca3-6802-4c8f-9111-b52b55a84778 started: 39 blocks, 0.86 GB
+2026-12-28 11:17:51,047 - omlx.scheduler - INFO - SSD prefetch for 95845ca3-6802-4c8f-9111-b52b55a84778 done: 39/39 blocks, 0.83 GB in 0.1s (16619 MB/s)
+2026-12-28 11:17:51,056 - omlx.scheduler - INFO - Prefix cache restore for 95845ca3-6802-4c8f-9111-b52b55a84778: source=paged cached=19968 suffix=261 blocks=39 lookup=0.639ms reconstruct=8.383ms promote=True
+2026-12-28 11:17:51,128 - omlx.scheduler - INFO - Reserved prefill capacity for 20229 tokens across 18 caches (+0.03GB)
+2026-12-28 11:17:51,292 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:18:03,916 - omlx.adapter.harmony - INFO - parse_tool_calls input (1251 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build an AWS multi-account tag compliance pipeline with CloudTrail events to EventBridge to SQS, then a Go Lambda. The user wants a working infrastructure engineering benchmark project, including Terraform code for the resources, a Go Lambda'...
+2026-12-28 11:18:03,917 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:18:03,917 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:18:03,917 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:18:03,918 - omlx.scheduler - INFO - Using boundary cache snapshot for 95845ca3-6802-4c8f-9111-b52b55a84778: storing 20992/21478 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:18:03,918 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.4ms/60, boundary_capture_sync=70.0ms/60, boundary_snapshot_save=146.8ms/60, cleanup_finished_sync=0.3ms/11, prefix_cache_lookup=3.8ms/11, prefix_cache_reconstruct=44.6ms/10, store_cache_main_boundary=9.2ms/11, store_cache_main_collect=0.1ms/11, store_cache_main_dispatch=0.7ms/11, store_cache_worker_sync=0.8ms/10
+2026-12-28 11:18:03,920 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1249 tokens in 13.08s (98.9 tok/s), prompt: 20229, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.46s, stream_visible_ttft=0.48s
+2026-12-28 11:18:04,114 - omlx.scheduler - INFO - SSD prefetch for e0e4d65d-c5d0-4f9a-8424-770d1edfdf88 started: 39 blocks, 0.86 GB
+2026-12-28 11:18:04,166 - omlx.scheduler - INFO - SSD prefetch for e0e4d65d-c5d0-4f9a-8424-770d1edfdf88 done: 39/39 blocks, 0.83 GB in 0.1s (16053 MB/s)
+2026-12-28 11:18:04,176 - omlx.scheduler - INFO - Prefix cache restore for e0e4d65d-c5d0-4f9a-8424-770d1edfdf88: source=paged cached=19968 suffix=938 blocks=39 lookup=0.701ms reconstruct=8.643ms promote=True
+2026-12-28 11:18:04,252 - omlx.scheduler - INFO - Reserved prefill capacity for 20906 tokens across 18 caches (+0.04GB)
+2026-12-28 11:18:04,611 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:18:26,291 - omlx.adapter.harmony - INFO - parse_tool_calls input (2130 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user requested: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v'...
+2026-12-28 11:18:26,293 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:18:26,293 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:18:26,293 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:18:26,293 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:18:26,294 - omlx.scheduler - INFO - Using boundary cache snapshot for e0e4d65d-c5d0-4f9a-8424-770d1edfdf88: storing 22528/23034 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:18:26,294 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.5ms/64, boundary_capture_sync=75.0ms/64, boundary_snapshot_save=156.6ms/64, cleanup_finished_sync=0.3ms/12, prefix_cache_lookup=4.5ms/12, prefix_cache_reconstruct=53.3ms/11, store_cache_main_boundary=10.0ms/12, store_cache_main_collect=0.1ms/12, store_cache_main_dispatch=0.7ms/12, store_cache_worker_sync=0.9ms/11
+2026-12-28 11:18:26,295 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2128 tokens in 22.18s (98.1 tok/s), prompt: 20906, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.50s, stream_visible_ttft=0.52s
+2026-12-28 11:18:26,951 - omlx.scheduler - INFO - SSD prefetch for 6326fb69-f130-400f-814b-64075b4a401b started: 40 blocks, 0.88 GB
+2026-12-28 11:18:27,056 - omlx.scheduler - INFO - SSD prefetch for 6326fb69-f130-400f-814b-64075b4a401b done: 40/40 blocks, 0.85 GB in 0.1s (8251 MB/s)
+2026-12-28 11:18:27,066 - omlx.scheduler - INFO - Prefix cache restore for 6326fb69-f130-400f-814b-64075b4a401b: source=paged cached=20480 suffix=745 blocks=40 lookup=0.859ms reconstruct=9.625ms promote=True
+2026-12-28 11:18:27,146 - omlx.scheduler - INFO - Reserved prefill capacity for 21225 tokens across 18 caches (+0.04GB)
+2026-12-28 11:18:27,507 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:18:34,052 - omlx.adapter.harmony - INFO - parse_tool_calls input (647 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user has requested a fairly comprehensive piece: a working infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline using CloudTrail API events, delivered through EventBridge to SQS, Go Lambda using AWS SDK v2. Pr'...
+2026-12-28 11:18:34,052 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:18:34,052 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:18:34,052 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.terminal, content_count=1
+2026-12-28 11:18:34,053 - omlx.scheduler - INFO - Using boundary cache snapshot for 6326fb69-f130-400f-814b-64075b4a401b: storing 21504/21870 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:18:34,054 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.5ms/65, boundary_capture_sync=76.2ms/65, boundary_snapshot_save=159.1ms/65, cleanup_finished_sync=0.3ms/13, prefix_cache_lookup=5.4ms/13, prefix_cache_reconstruct=62.9ms/12, store_cache_main_boundary=10.8ms/13, store_cache_main_collect=0.2ms/13, store_cache_main_dispatch=0.8ms/13, store_cache_worker_sync=1.0ms/12
+2026-12-28 11:18:34,055 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 645 tokens in 7.11s (98.5 tok/s), prompt: 21225, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.56s, stream_visible_ttft=0.58s
+2026-12-28 11:18:34,137 - omlx.scheduler - INFO - SSD prefetch for 8e514c13-5021-4124-88c3-1dc1d4b1f08b started: 41 blocks, 0.90 GB
+2026-12-28 11:18:34,188 - omlx.scheduler - INFO - SSD prefetch for 8e514c13-5021-4124-88c3-1dc1d4b1f08b done: 41/41 blocks, 0.87 GB in 0.1s (17525 MB/s)
+2026-12-28 11:18:34,198 - omlx.scheduler - INFO - Prefix cache restore for 8e514c13-5021-4124-88c3-1dc1d4b1f08b: source=paged cached=20992 suffix=461 blocks=41 lookup=0.677ms reconstruct=9.239ms promote=True
+2026-12-28 11:18:34,272 - omlx.scheduler - INFO - Reserved prefill capacity for 21453 tokens across 18 caches (+0.03GB)
+2026-12-28 11:18:34,470 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:18:40,313 - omlx.adapter.harmony - INFO - parse_tool_calls input (575 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have an ongoing request: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using A'...
+2026-12-28 11:18:40,314 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:18:40,314 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:18:40,314 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:18:40,315 - omlx.scheduler - INFO - Using boundary cache snapshot for 8e514c13-5021-4124-88c3-1dc1d4b1f08b: storing 22016/22026 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:18:40,315 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.6ms/67, boundary_capture_sync=78.6ms/67, boundary_snapshot_save=164.1ms/67, cleanup_finished_sync=0.4ms/14, prefix_cache_lookup=6.1ms/14, prefix_cache_reconstruct=72.1ms/13, store_cache_main_boundary=11.3ms/14, store_cache_main_collect=0.2ms/14, store_cache_main_dispatch=0.9ms/14, store_cache_worker_sync=1.0ms/13
+2026-12-28 11:18:40,316 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 573 tokens in 6.18s (98.0 tok/s), prompt: 21453, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.33s, stream_visible_ttft=0.36s
+2026-12-28 11:18:40,389 - omlx.scheduler - INFO - SSD prefetch for 33dcbc47-b01f-471e-a330-916fe11510a3 started: 41 blocks, 0.90 GB
+2026-12-28 11:18:40,442 - omlx.scheduler - INFO - SSD prefetch for 33dcbc47-b01f-471e-a330-916fe11510a3 done: 41/41 blocks, 0.87 GB in 0.1s (17018 MB/s)
+2026-12-28 11:18:40,450 - omlx.scheduler - INFO - Prefix cache restore for 33dcbc47-b01f-471e-a330-916fe11510a3: source=paged cached=20992 suffix=5537 blocks=41 lookup=0.665ms reconstruct=7.831ms promote=True
+2026-12-28 11:18:40,452 - omlx.scheduler - INFO - prefix cache: request 33dcbc47-b01f-471e-a330-916fe11510a3 re-prefills 5537 of 26529 tokens (reused 20992); closest stored sequence 8e514c13-5021-4124-88c3-1dc1d4b1f08b shares the first 21453 of 22016 comparable tokens before diverging
+2026-12-28 11:18:40,530 - omlx.scheduler - INFO - Reserved prefill capacity for 26529 tokens across 18 caches (+0.20GB)
+2026-12-28 11:18:42,419 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:01,550 - omlx.adapter.harmony - INFO - parse_tool_calls input (1815 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline using CloudTrail events delivered through EventBridge to SQS, processed by a Go Lambda using AWS SDK v2, handling EC2 RunInstances, mul'...
+2026-12-28 11:19:01,551 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:19:01,551 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:01,551 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:01,551 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.process_manage, content_count=1
+2026-12-28 11:19:01,552 - omlx.scheduler - INFO - Using boundary cache snapshot for 33dcbc47-b01f-471e-a330-916fe11510a3: storing 28160/28342 tokens (block aligned, 13 intermediate snapshots)
+2026-12-28 11:19:01,552 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.7ms/71, boundary_capture_sync=83.6ms/71, boundary_snapshot_save=174.7ms/71, cleanup_finished_sync=0.4ms/15, prefix_cache_lookup=6.7ms/15, prefix_cache_reconstruct=80.0ms/14, store_cache_main_boundary=12.0ms/15, store_cache_main_collect=0.2ms/15, store_cache_main_dispatch=0.9ms/15, store_cache_worker_sync=1.1ms/14
+2026-12-28 11:19:01,553 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1813 tokens in 21.17s (94.7 tok/s), prompt: 26529, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=2.03s, stream_visible_ttft=2.05s
+2026-12-28 11:19:01,766 - omlx.scheduler - INFO - SSD prefetch for 9b1867aa-c13c-44db-8f41-c8fc0f7ca99a started: 51 blocks, 1.12 GB
+2026-12-28 11:19:01,819 - omlx.scheduler - INFO - SSD prefetch for 9b1867aa-c13c-44db-8f41-c8fc0f7ca99a done: 51/51 blocks, 1.09 GB in 0.1s (21120 MB/s)
+2026-12-28 11:19:01,831 - omlx.scheduler - INFO - Prefix cache restore for 9b1867aa-c13c-44db-8f41-c8fc0f7ca99a: source=paged cached=26112 suffix=876 blocks=51 lookup=0.793ms reconstruct=10.714ms promote=True
+2026-12-28 11:19:01,918 - omlx.scheduler - INFO - Reserved prefill capacity for 26988 tokens across 18 caches (+0.04GB)
+2026-12-28 11:19:02,280 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:04,206 - omlx.adapter.harmony - INFO - parse_tool_calls input (186 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build a working infrastructure engineering benchmark project implementing an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Must include Terraform '...
+2026-12-28 11:19:04,206 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:19:04,206 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:04,206 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:19:04,208 - omlx.scheduler - INFO - Using boundary cache snapshot for 9b1867aa-c13c-44db-8f41-c8fc0f7ca99a: storing 27136/27172 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:19:04,208 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.7ms/72, boundary_capture_sync=84.8ms/72, boundary_snapshot_save=177.1ms/72, cleanup_finished_sync=0.7ms/16, prefix_cache_lookup=7.5ms/16, prefix_cache_reconstruct=90.7ms/15, store_cache_main_boundary=12.8ms/16, store_cache_main_collect=0.2ms/16, store_cache_main_dispatch=1.0ms/16, store_cache_worker_sync=1.2ms/15
+2026-12-28 11:19:04,209 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 184 tokens in 2.60s (95.4 tok/s), prompt: 26988, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.67s, stream_visible_ttft=0.70s
+2026-12-28 11:19:04,266 - omlx.scheduler - INFO - SSD prefetch for 6129d830-e259-4372-af31-55e6a8c3dbea started: 52 blocks, 1.14 GB
+2026-12-28 11:19:04,318 - omlx.scheduler - INFO - SSD prefetch for 6129d830-e259-4372-af31-55e6a8c3dbea done: 52/52 blocks, 1.11 GB in 0.1s (21712 MB/s)
+2026-12-28 11:19:04,329 - omlx.scheduler - INFO - Prefix cache restore for 6129d830-e259-4372-af31-55e6a8c3dbea: source=paged cached=26624 suffix=868 blocks=52 lookup=0.796ms reconstruct=9.915ms promote=True
+2026-12-28 11:19:04,415 - omlx.scheduler - INFO - Reserved prefill capacity for 27492 tokens across 18 caches (+0.04GB)
+2026-12-28 11:19:04,773 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:09,540 - omlx.adapter.harmony - INFO - parse_tool_calls input (455 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a lengthy request from the user. The user wants a comprehensive infrastructure engineering benchmark project with an AWS multi-account tag compliance pipeline using CloudTrail events, EventBridge, SQS, Go Lambda using AWS SDK v2. The user wants'...
+2026-12-28 11:19:09,540 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:19:09,541 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:09,541 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:09,541 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.tool_call, content_count=1
+2026-12-28 11:19:09,541 - omlx.scheduler - INFO - Using boundary cache snapshot for 6129d830-e259-4372-af31-55e6a8c3dbea: storing 27648/27945 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:19:09,542 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.7ms/73, boundary_capture_sync=86.1ms/73, boundary_snapshot_save=179.5ms/73, cleanup_finished_sync=0.7ms/17, prefix_cache_lookup=8.3ms/17, prefix_cache_reconstruct=100.6ms/16, store_cache_main_boundary=13.4ms/17, store_cache_main_collect=0.2ms/17, store_cache_main_dispatch=1.0ms/17, store_cache_worker_sync=1.3ms/16
+2026-12-28 11:19:09,543 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 453 tokens in 5.28s (95.0 tok/s), prompt: 27492, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.51s, stream_visible_ttft=0.53s
+2026-12-28 11:19:09,583 - omlx.scheduler - INFO - SSD prefetch for 3a910f0d-8017-40d2-b3d8-538c67dcb951 started: 53 blocks, 1.17 GB
+2026-12-28 11:19:09,636 - omlx.scheduler - INFO - SSD prefetch for 3a910f0d-8017-40d2-b3d8-538c67dcb951 done: 53/53 blocks, 1.13 GB in 0.1s (22140 MB/s)
+2026-12-28 11:19:09,647 - omlx.scheduler - INFO - Prefix cache restore for 3a910f0d-8017-40d2-b3d8-538c67dcb951: source=paged cached=27136 suffix=559 blocks=53 lookup=0.786ms reconstruct=10.563ms promote=True
+2026-12-28 11:19:09,734 - omlx.scheduler - INFO - Reserved prefill capacity for 27695 tokens across 18 caches (+0.04GB)
+2026-12-28 11:19:10,058 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:19,049 - omlx.adapter.harmony - INFO - parse_tool_calls input (852 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants: Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Pr'...
+2026-12-28 11:19:19,050 - omlx.adapter.harmony - INFO - Parsed 4 messages
+2026-12-28 11:19:19,050 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:19,050 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:19,050 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:19:19,050 - omlx.adapter.harmony - INFO - Message 3: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:19:19,052 - omlx.scheduler - INFO - Using boundary cache snapshot for 3a910f0d-8017-40d2-b3d8-538c67dcb951: storing 28160/28545 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:19:19,052 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.7ms/74, boundary_capture_sync=87.3ms/74, boundary_snapshot_save=181.9ms/74, cleanup_finished_sync=0.7ms/18, prefix_cache_lookup=9.1ms/18, prefix_cache_reconstruct=111.1ms/17, store_cache_main_boundary=14.2ms/18, store_cache_main_collect=0.2ms/18, store_cache_main_dispatch=1.1ms/18, store_cache_worker_sync=1.3ms/17
+2026-12-28 11:19:19,053 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 850 tokens in 9.47s (94.5 tok/s), prompt: 27695, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.48s, stream_visible_ttft=0.50s
+2026-12-28 11:19:19,441 - omlx.scheduler - INFO - SSD prefetch for 5f709c02-3fc6-4998-aece-0b850b5fa8c6 started: 54 blocks, 1.19 GB
+2026-12-28 11:19:19,546 - omlx.scheduler - INFO - SSD prefetch for 5f709c02-3fc6-4998-aece-0b850b5fa8c6 done: 54/54 blocks, 1.16 GB in 0.1s (11284 MB/s)
+2026-12-28 11:19:19,559 - omlx.scheduler - INFO - Prefix cache restore for 5f709c02-3fc6-4998-aece-0b850b5fa8c6: source=paged cached=27648 suffix=186 blocks=54 lookup=0.992ms reconstruct=11.829ms promote=True
+2026-12-28 11:19:19,662 - omlx.scheduler - INFO - Reserved prefill capacity for 27834 tokens across 18 caches (+0.02GB)
+2026-12-28 11:19:19,816 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:27,465 - omlx.adapter.harmony - INFO - parse_tool_calls input (724 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a user request:\n\n"Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS '...
+2026-12-28 11:19:27,466 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:19:27,466 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:27,466 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:27,466 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:19:27,467 - omlx.scheduler - INFO - Using boundary cache snapshot for 5f709c02-3fc6-4998-aece-0b850b5fa8c6: storing 28160/28556 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 11:19:27,467 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.8ms/75, boundary_capture_sync=88.6ms/75, boundary_snapshot_save=184.3ms/75, cleanup_finished_sync=0.8ms/19, prefix_cache_lookup=10.1ms/19, prefix_cache_reconstruct=123.0ms/18, store_cache_main_boundary=15.0ms/19, store_cache_main_collect=0.2ms/19, store_cache_main_dispatch=1.2ms/19, store_cache_worker_sync=1.4ms/18
+2026-12-28 11:19:27,469 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 722 tokens in 8.05s (94.3 tok/s), prompt: 27834, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.39s, stream_visible_ttft=0.42s
+2026-12-28 11:19:27,561 - omlx.scheduler - INFO - SSD prefetch for 5957cb7f-fa8e-4547-9fe7-09f8cc331df0 started: 54 blocks, 1.19 GB
+2026-12-28 11:19:27,665 - omlx.scheduler - INFO - SSD prefetch for 5957cb7f-fa8e-4547-9fe7-09f8cc331df0 done: 54/54 blocks, 1.16 GB in 0.1s (11414 MB/s)
+2026-12-28 11:19:27,677 - omlx.scheduler - INFO - Prefix cache restore for 5957cb7f-fa8e-4547-9fe7-09f8cc331df0: source=paged cached=27648 suffix=2705 blocks=54 lookup=1.037ms reconstruct=11.704ms promote=True
+2026-12-28 11:19:27,772 - omlx.scheduler - INFO - Reserved prefill capacity for 30353 tokens across 18 caches (+0.11GB)
+2026-12-28 11:19:28,814 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:37,768 - omlx.adapter.harmony - INFO - parse_tool_calls input (836 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. P'...
+2026-12-28 11:19:37,769 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:19:37,769 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:37,769 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:19:37,770 - omlx.scheduler - INFO - Using boundary cache snapshot for 5957cb7f-fa8e-4547-9fe7-09f8cc331df0: storing 30720/31187 tokens (block aligned, 5 intermediate snapshots)
+2026-12-28 11:19:37,770 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.8ms/76, boundary_capture_sync=89.8ms/76, boundary_snapshot_save=186.7ms/76, cleanup_finished_sync=0.8ms/20, prefix_cache_lookup=11.1ms/20, prefix_cache_reconstruct=134.7ms/19, store_cache_main_boundary=15.8ms/20, store_cache_main_collect=0.2ms/20, store_cache_main_dispatch=1.2ms/20, store_cache_worker_sync=1.5ms/19
+2026-12-28 11:19:37,772 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 834 tokens in 10.21s (93.1 tok/s), prompt: 30353, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.25s, stream_visible_ttft=1.28s
+2026-12-28 11:19:38,665 - omlx.scheduler - INFO - SSD prefetch for d06c8563-f3c0-400b-bd4c-0a455475f3c9 started: 59 blocks, 1.30 GB
+2026-12-28 11:19:38,770 - omlx.scheduler - INFO - SSD prefetch for d06c8563-f3c0-400b-bd4c-0a455475f3c9 done: 59/59 blocks, 1.27 GB in 0.1s (12342 MB/s)
+2026-12-28 11:19:38,784 - omlx.scheduler - INFO - Prefix cache restore for d06c8563-f3c0-400b-bd4c-0a455475f3c9: source=paged cached=30208 suffix=888 blocks=59 lookup=1.029ms reconstruct=12.142ms promote=True
+2026-12-28 11:19:38,897 - omlx.scheduler - INFO - Reserved prefill capacity for 31096 tokens across 18 caches (+0.04GB)
+2026-12-28 11:19:39,337 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:42,213 - omlx.adapter.harmony - INFO - parse_tool_calls input (270 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to finish the building of infrastructure engineering benchmark project with Terraform, README, fixtures, unit tests, and verification steps.\n\nWe currently have main.go source that implements core functionality but had compile errors regarding `'...
+2026-12-28 11:19:42,213 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:19:42,213 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:42,213 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:19:42,215 - omlx.scheduler - INFO - Using boundary cache snapshot for d06c8563-f3c0-400b-bd4c-0a455475f3c9: storing 31232/31364 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:19:42,215 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.8ms/77, boundary_capture_sync=91.1ms/77, boundary_snapshot_save=189.2ms/77, cleanup_finished_sync=1.0ms/21, prefix_cache_lookup=12.1ms/21, prefix_cache_reconstruct=146.8ms/20, store_cache_main_boundary=16.6ms/21, store_cache_main_collect=0.2ms/21, store_cache_main_dispatch=1.3ms/21, store_cache_worker_sync=1.6ms/20
+2026-12-28 11:19:42,216 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 268 tokens in 3.55s (93.1 tok/s), prompt: 31096, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.67s, stream_visible_ttft=0.70s
+2026-12-28 11:19:42,290 - omlx.scheduler - INFO - SSD prefetch for c7a38aba-5284-4eea-9441-73cf7490bdbf started: 60 blocks, 1.32 GB
+2026-12-28 11:19:42,394 - omlx.scheduler - INFO - SSD prefetch for c7a38aba-5284-4eea-9441-73cf7490bdbf done: 60/60 blocks, 1.29 GB in 0.1s (12784 MB/s)
+2026-12-28 11:19:42,407 - omlx.scheduler - INFO - Prefix cache restore for c7a38aba-5284-4eea-9441-73cf7490bdbf: source=paged cached=30720 suffix=3500 blocks=60 lookup=1.065ms reconstruct=12.421ms promote=True
+2026-12-28 11:19:42,515 - omlx.scheduler - INFO - Reserved prefill capacity for 34220 tokens across 18 caches (+0.14GB)
+2026-12-28 11:19:43,823 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:19:57,716 - omlx.adapter.harmony - INFO - parse_tool_calls input (1264 tokens): "<|start|>assistant<|channel|>analysis<|message|>We have encountered a compilation error: the file uses `aws-sdk-go-v2` imports rather than `aws-sdk-go-v2`, but we also have wrong import for `aws` etc. Let's see the go.mod now: It has `github.com/aws/aws-sdk-go-v2` version `v1.51.2` and a lot of othe"...
+2026-12-28 11:19:57,717 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:19:57,717 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:57,717 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:19:57,717 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.search_files, content_count=1
+2026-12-28 11:19:57,718 - omlx.scheduler - INFO - Using boundary cache snapshot for c7a38aba-5284-4eea-9441-73cf7490bdbf: storing 35328/35482 tokens (block aligned, 8 intermediate snapshots)
+2026-12-28 11:19:57,718 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=1.9ms/80, boundary_capture_sync=94.9ms/80, boundary_snapshot_save=197.1ms/80, cleanup_finished_sync=1.1ms/22, prefix_cache_lookup=13.2ms/22, prefix_cache_reconstruct=159.2ms/21, store_cache_main_boundary=17.3ms/22, store_cache_main_collect=0.2ms/22, store_cache_main_dispatch=1.3ms/22, store_cache_worker_sync=1.7ms/21
+2026-12-28 11:19:57,719 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1262 tokens in 15.43s (90.8 tok/s), prompt: 34220, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.53s, stream_visible_ttft=1.56s
+2026-12-28 11:19:57,917 - omlx.scheduler - INFO - SSD prefetch for 98a0e3ff-af2d-48bd-aa1f-291680a6a6e9 started: 66 blocks, 1.45 GB
+2026-12-28 11:19:58,022 - omlx.scheduler - INFO - SSD prefetch for 98a0e3ff-af2d-48bd-aa1f-291680a6a6e9 done: 66/66 blocks, 1.42 GB in 0.1s (13838 MB/s)
+2026-12-28 11:19:58,038 - omlx.scheduler - INFO - Prefix cache restore for 98a0e3ff-af2d-48bd-aa1f-291680a6a6e9: source=paged cached=33792 suffix=727 blocks=66 lookup=1.128ms reconstruct=14.592ms promote=True
+2026-12-28 11:19:58,159 - omlx.scheduler - INFO - Reserved prefill capacity for 34519 tokens across 18 caches (+0.04GB)
+2026-12-28 11:19:58,519 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:20:31,470 - omlx.adapter.harmony - INFO - parse_tool_calls input (2976 tokens): '<|start|>assistant<|channel|>analysis<|message|>We are in a session where the user wants a fully working infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline using CloudTrail events delivered through EventBridge to SQS and a Go Lambda that processes these event'...
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Parsed 15 messages
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 3: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 4: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 5: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 6: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 7: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 8: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 9: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 10: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 11: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 12: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 13: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:20:31,472 - omlx.adapter.harmony - INFO - Message 14: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:20:31,473 - omlx.scheduler - INFO - Using boundary cache snapshot for 98a0e3ff-af2d-48bd-aa1f-291680a6a6e9: storing 37376/37493 tokens (block aligned, 6 intermediate snapshots)
+2026-12-28 11:20:31,474 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.0ms/86, boundary_capture_sync=102.6ms/86, boundary_snapshot_save=211.6ms/86, cleanup_finished_sync=1.1ms/23, prefix_cache_lookup=14.3ms/23, prefix_cache_reconstruct=173.8ms/22, store_cache_main_boundary=17.9ms/23, store_cache_main_collect=0.2ms/23, store_cache_main_dispatch=1.4ms/23, store_cache_worker_sync=1.8ms/22
+2026-12-28 11:20:31,475 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2974 tokens in 33.56s (90.2 tok/s), prompt: 34519, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.60s, stream_visible_ttft=0.63s
+2026-12-28 11:20:31,599 - omlx.scheduler - INFO - SSD prefetch for 979e1aff-5c91-4fe1-b6bb-a9c8dfbabb77 started: 67 blocks, 1.47 GB
+2026-12-28 11:20:31,703 - omlx.scheduler - INFO - SSD prefetch for 979e1aff-5c91-4fe1-b6bb-a9c8dfbabb77 done: 67/67 blocks, 1.44 GB in 0.1s (14100 MB/s)
+2026-12-28 11:20:31,719 - omlx.scheduler - INFO - Prefix cache restore for 979e1aff-5c91-4fe1-b6bb-a9c8dfbabb77: source=paged cached=34304 suffix=1445 blocks=67 lookup=1.203ms reconstruct=14.651ms promote=True
+2026-12-28 11:20:31,832 - omlx.scheduler - INFO - Reserved prefill capacity for 35749 tokens across 18 caches (+0.07GB)
+2026-12-28 11:20:32,425 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:21:26,596 - omlx.adapter.harmony - INFO - parse_tool_calls input (4835 tokens): '<|start|>assistant<|channel|>analysis<|message|>We are building an infrastructure engineering benchmark project, per user request. The user wants us to:\n\n- Build a working infrastructure engineering benchmark project in this directory.\n- Implement an AWS multi-account tag compliance pipeline using C'...
+2026-12-28 11:21:26,599 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:21:26,599 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:21:26,599 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:21:26,599 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:21:26,600 - omlx.scheduler - INFO - Using boundary cache snapshot for 979e1aff-5c91-4fe1-b6bb-a9c8dfbabb77: storing 40448/40582 tokens (block aligned, 11 intermediate snapshots)
+2026-12-28 11:21:26,601 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.2ms/96, boundary_capture_sync=115.4ms/96, boundary_snapshot_save=237.0ms/96, cleanup_finished_sync=1.1ms/24, prefix_cache_lookup=15.5ms/24, prefix_cache_reconstruct=188.5ms/23, store_cache_main_boundary=18.5ms/24, store_cache_main_collect=0.3ms/24, store_cache_main_dispatch=1.5ms/24, store_cache_worker_sync=1.9ms/23
+2026-12-28 11:21:26,602 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 4833 tokens in 55.06s (89.2 tok/s), prompt: 35749, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.88s, stream_visible_ttft=0.90s
+2026-12-28 11:21:27,108 - omlx.scheduler - INFO - SSD prefetch for 18c08315-8eaf-4179-9e09-3290333d6595 started: 69 blocks, 1.52 GB
+2026-12-28 11:21:27,214 - omlx.scheduler - INFO - SSD prefetch for 18c08315-8eaf-4179-9e09-3290333d6595 done: 69/69 blocks, 1.49 GB in 0.1s (14470 MB/s)
+2026-12-28 11:21:27,230 - omlx.scheduler - INFO - Prefix cache restore for 18c08315-8eaf-4179-9e09-3290333d6595: source=paged cached=35328 suffix=1687 blocks=69 lookup=1.161ms reconstruct=14.704ms promote=True
+2026-12-28 11:21:27,356 - omlx.scheduler - INFO - Reserved prefill capacity for 37015 tokens across 18 caches (+0.08GB)
+2026-12-28 11:21:28,136 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:21:41,321 - omlx.adapter.harmony - INFO - parse_tool_calls input (1186 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants:\n\n> Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2.'...
+2026-12-28 11:21:41,322 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:21:41,322 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:21:41,322 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:21:41,322 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:21:41,323 - omlx.scheduler - INFO - Using boundary cache snapshot for 18c08315-8eaf-4179-9e09-3290333d6595: storing 37888/38199 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:21:41,324 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.3ms/98, boundary_capture_sync=118.0ms/98, boundary_snapshot_save=241.9ms/98, cleanup_finished_sync=1.1ms/25, prefix_cache_lookup=16.6ms/25, prefix_cache_reconstruct=203.2ms/24, store_cache_main_boundary=19.3ms/25, store_cache_main_collect=0.3ms/25, store_cache_main_dispatch=1.5ms/25, store_cache_worker_sync=2.0ms/24
+2026-12-28 11:21:41,325 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1184 tokens in 14.22s (89.8 tok/s), prompt: 37015, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.03s, stream_visible_ttft=1.05s
+2026-12-28 11:21:41,504 - omlx.scheduler - INFO - SSD prefetch for 9cb042ec-7733-4673-aec2-657b922a9e6f started: 72 blocks, 1.58 GB
+2026-12-28 11:21:41,608 - omlx.scheduler - INFO - SSD prefetch for 9cb042ec-7733-4673-aec2-657b922a9e6f done: 72/72 blocks, 1.55 GB in 0.1s (15160 MB/s)
+2026-12-28 11:21:41,624 - omlx.scheduler - INFO - Prefix cache restore for 9cb042ec-7733-4673-aec2-657b922a9e6f: source=paged cached=36864 suffix=317 blocks=72 lookup=1.165ms reconstruct=14.401ms promote=True
+2026-12-28 11:21:41,750 - omlx.scheduler - INFO - Reserved prefill capacity for 37181 tokens across 18 caches (+0.04GB)
+2026-12-28 11:21:41,955 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:22:11,963 - omlx.adapter.harmony - INFO - parse_tool_calls input (2680 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project. They asked to build a multi-account tag compliance pipeline using CloudTrail events delivered via EventBridge to SQS, a Go Lambda using AWS SDK v2, Terraform for the infrastructure.'...
+2026-12-28 11:22:11,965 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:22:11,965 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:22:11,965 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:22:11,965 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:22:11,966 - omlx.scheduler - INFO - Using boundary cache snapshot for 9cb042ec-7733-4673-aec2-657b922a9e6f: storing 39424/39859 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:22:11,967 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.4ms/103, boundary_capture_sync=124.3ms/103, boundary_snapshot_save=254.7ms/103, cleanup_finished_sync=1.2ms/26, prefix_cache_lookup=17.8ms/26, prefix_cache_reconstruct=217.6ms/25, store_cache_main_boundary=20.3ms/26, store_cache_main_collect=0.3ms/26, store_cache_main_dispatch=1.6ms/26, store_cache_worker_sync=2.1ms/25
+2026-12-28 11:22:11,968 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2678 tokens in 30.47s (89.2 tok/s), prompt: 37181, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.45s, stream_visible_ttft=0.48s
+2026-12-28 11:22:12,082 - omlx.scheduler - INFO - SSD prefetch for c06211f3-6e24-4e55-96a1-32cded9d257f started: 72 blocks, 1.58 GB
+2026-12-28 11:22:12,188 - omlx.scheduler - INFO - SSD prefetch for c06211f3-6e24-4e55-96a1-32cded9d257f done: 72/72 blocks, 1.55 GB in 0.1s (15114 MB/s)
+2026-12-28 11:22:12,204 - omlx.scheduler - INFO - Prefix cache restore for c06211f3-6e24-4e55-96a1-32cded9d257f: source=paged cached=36864 suffix=1575 blocks=72 lookup=1.219ms reconstruct=15.221ms promote=True
+2026-12-28 11:22:12,324 - omlx.scheduler - INFO - Reserved prefill capacity for 38439 tokens across 18 caches (+0.08GB)
+2026-12-28 11:22:13,053 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:22:35,992 - omlx.adapter.harmony - INFO - parse_tool_calls input (2041 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build a working infrastructure engineering benchmark project with a multi-account tag compliance pipeline using CloudTrail events delivered via EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide reusable Terraform and a concrete ex'...
+2026-12-28 11:22:35,993 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:22:35,993 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:22:35,993 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:22:35,993 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:22:35,994 - omlx.scheduler - INFO - Using boundary cache snapshot for c06211f3-6e24-4e55-96a1-32cded9d257f: storing 40448/40478 tokens (block aligned, 6 intermediate snapshots)
+2026-12-28 11:22:35,994 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.5ms/107, boundary_capture_sync=129.5ms/107, boundary_snapshot_save=264.3ms/107, cleanup_finished_sync=1.2ms/27, prefix_cache_lookup=19.0ms/27, prefix_cache_reconstruct=232.8ms/26, store_cache_main_boundary=20.9ms/27, store_cache_main_collect=0.3ms/27, store_cache_main_dispatch=1.6ms/27, store_cache_worker_sync=2.2ms/26
+2026-12-28 11:22:35,995 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2039 tokens in 23.91s (88.9 tok/s), prompt: 38439, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.97s, stream_visible_ttft=1.00s
+2026-12-28 11:22:36,142 - omlx.scheduler - INFO - SSD prefetch for af3a8041-7cad-4c5e-bb1f-f2f66ffb527b started: 75 blocks, 1.65 GB
+2026-12-28 11:22:36,247 - omlx.scheduler - INFO - SSD prefetch for af3a8041-7cad-4c5e-bb1f-f2f66ffb527b done: 75/75 blocks, 1.62 GB in 0.1s (15821 MB/s)
+2026-12-28 11:22:36,264 - omlx.scheduler - INFO - Prefix cache restore for af3a8041-7cad-4c5e-bb1f-f2f66ffb527b: source=paged cached=38400 suffix=612 blocks=75 lookup=1.214ms reconstruct=15.967ms promote=True
+2026-12-28 11:22:36,389 - omlx.scheduler - INFO - Reserved prefill capacity for 39012 tokens across 18 caches (+0.04GB)
+2026-12-28 11:22:36,827 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:22:52,849 - omlx.adapter.harmony - INFO - parse_tool_calls input (1423 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asks:\n\n"Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. P'...
+2026-12-28 11:22:52,850 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:22:52,850 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:22:52,850 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:22:52,852 - omlx.scheduler - INFO - Using boundary cache snapshot for af3a8041-7cad-4c5e-bb1f-f2f66ffb527b: storing 39936/40433 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:22:52,852 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.5ms/109, boundary_capture_sync=132.1ms/109, boundary_snapshot_save=269.1ms/109, cleanup_finished_sync=1.2ms/28, prefix_cache_lookup=20.2ms/28, prefix_cache_reconstruct=248.8ms/27, store_cache_main_boundary=21.8ms/28, store_cache_main_collect=0.3ms/28, store_cache_main_dispatch=1.7ms/28, store_cache_worker_sync=2.3ms/27
+2026-12-28 11:22:52,854 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1421 tokens in 16.77s (88.7 tok/s), prompt: 39012, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.74s, stream_visible_ttft=0.76s
+2026-12-28 11:22:52,925 - omlx.scheduler - INFO - SSD prefetch for 3df731aa-a677-45ce-a5ee-02d92f8e0866 started: 76 blocks, 1.67 GB
+2026-12-28 11:22:53,030 - omlx.scheduler - INFO - SSD prefetch for 3df731aa-a677-45ce-a5ee-02d92f8e0866 done: 76/76 blocks, 1.64 GB in 0.1s (15998 MB/s)
+2026-12-28 11:22:53,097 - omlx.scheduler - INFO - Prefix cache restore for 3df731aa-a677-45ce-a5ee-02d92f8e0866: source=paged cached=38912 suffix=1772 blocks=76 lookup=1.240ms reconstruct=65.441ms promote=True
+2026-12-28 11:22:53,227 - omlx.scheduler - INFO - Reserved prefill capacity for 40684 tokens across 18 caches (+0.08GB)
+2026-12-28 11:22:53,985 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:23:19,253 - omlx.adapter.harmony - INFO - parse_tool_calls input (2219 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide reusable Terraform and a con'...
+2026-12-28 11:23:19,255 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:23:19,255 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:23:19,255 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:23:19,256 - omlx.scheduler - INFO - Using boundary cache snapshot for 3df731aa-a677-45ce-a5ee-02d92f8e0866: storing 42496/42901 tokens (block aligned, 6 intermediate snapshots)
+2026-12-28 11:23:19,256 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.6ms/113, boundary_capture_sync=137.3ms/113, boundary_snapshot_save=279.1ms/113, cleanup_finished_sync=1.3ms/29, prefix_cache_lookup=21.5ms/29, prefix_cache_reconstruct=314.2ms/28, store_cache_main_boundary=22.7ms/29, store_cache_main_collect=0.3ms/29, store_cache_main_dispatch=1.8ms/29, store_cache_worker_sync=2.4ms/28
+2026-12-28 11:23:19,257 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2217 tokens in 26.33s (87.7 tok/s), prompt: 40684, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.06s, stream_visible_ttft=1.08s
+2026-12-28 11:23:19,407 - omlx.scheduler - INFO - SSD prefetch for 16e1d538-1222-492d-8d4c-6db8a9fc68a7 started: 79 blocks, 1.74 GB
+2026-12-28 11:23:19,511 - omlx.scheduler - INFO - SSD prefetch for 16e1d538-1222-492d-8d4c-6db8a9fc68a7 done: 79/79 blocks, 1.71 GB in 0.1s (16673 MB/s)
+2026-12-28 11:23:19,530 - omlx.scheduler - INFO - Prefix cache restore for 16e1d538-1222-492d-8d4c-6db8a9fc68a7: source=paged cached=40448 suffix=918 blocks=79 lookup=1.263ms reconstruct=17.119ms promote=True
+2026-12-28 11:23:19,663 - omlx.scheduler - INFO - Reserved prefill capacity for 41366 tokens across 18 caches (+0.05GB)
+2026-12-28 11:23:20,091 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:23:41,232 - omlx.adapter.harmony - INFO - parse_tool_calls input (1851 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to address multiple issues:\n\n- The code currently defines ListTagsEC2Instance returning []ec2types.Tag. But ProcessRecord expects []ec2types.TagDescription (or Tag?). Actually in ProcessRecord we used tagger.ListTagsEC2Instance returns []ec2typ'...
+2026-12-28 11:23:41,233 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:23:41,233 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:23:41,233 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:23:41,234 - omlx.scheduler - INFO - Using boundary cache snapshot for 16e1d538-1222-492d-8d4c-6db8a9fc68a7: storing 43008/43215 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:23:41,235 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.7ms/117, boundary_capture_sync=142.5ms/117, boundary_snapshot_save=288.6ms/117, cleanup_finished_sync=1.3ms/30, prefix_cache_lookup=22.7ms/30, prefix_cache_reconstruct=331.3ms/29, store_cache_main_boundary=23.5ms/30, store_cache_main_collect=0.3ms/30, store_cache_main_dispatch=1.8ms/30, store_cache_worker_sync=2.5ms/29
+2026-12-28 11:23:41,236 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1849 tokens in 21.88s (87.4 tok/s), prompt: 41366, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.74s, stream_visible_ttft=0.76s
+2026-12-28 11:23:41,329 - omlx.scheduler - INFO - SSD prefetch for 7a17048b-7ab2-4fec-bf83-a7ad0bf2bf48 started: 80 blocks, 1.76 GB
+2026-12-28 11:23:41,433 - omlx.scheduler - INFO - SSD prefetch for 7a17048b-7ab2-4fec-bf83-a7ad0bf2bf48 done: 80/80 blocks, 1.73 GB in 0.1s (16906 MB/s)
+2026-12-28 11:23:41,451 - omlx.scheduler - INFO - Prefix cache restore for 7a17048b-7ab2-4fec-bf83-a7ad0bf2bf48: source=paged cached=40960 suffix=1028 blocks=80 lookup=1.299ms reconstruct=16.599ms promote=True
+2026-12-28 11:23:41,588 - omlx.scheduler - INFO - Reserved prefill capacity for 41988 tokens across 18 caches (+0.06GB)
+2026-12-28 11:23:42,165 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:23:55,559 - omlx.adapter.harmony - INFO - parse_tool_calls input (1173 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project in this directory. They asked to implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK'...
+2026-12-28 11:23:55,560 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:23:55,560 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:23:55,560 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:23:55,560 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.search_files, content_count=1
+2026-12-28 11:23:55,562 - omlx.scheduler - INFO - Using boundary cache snapshot for 7a17048b-7ab2-4fec-bf83-a7ad0bf2bf48: storing 43008/43159 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:23:55,562 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.7ms/119, boundary_capture_sync=145.1ms/119, boundary_snapshot_save=294.0ms/119, cleanup_finished_sync=1.3ms/31, prefix_cache_lookup=24.0ms/31, prefix_cache_reconstruct=347.9ms/30, store_cache_main_boundary=24.2ms/31, store_cache_main_collect=0.3ms/31, store_cache_main_dispatch=1.9ms/31, store_cache_worker_sync=2.6ms/30
+2026-12-28 11:23:55,563 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1171 tokens in 14.24s (87.4 tok/s), prompt: 41988, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.84s, stream_visible_ttft=0.86s
+2026-12-28 11:23:55,770 - omlx.scheduler - INFO - SSD prefetch for 7af3f12a-5332-46e5-8580-f6ef424ddba0 started: 82 blocks, 1.80 GB
+2026-12-28 11:23:55,876 - omlx.scheduler - INFO - SSD prefetch for 7af3f12a-5332-46e5-8580-f6ef424ddba0 done: 82/82 blocks, 1.77 GB in 0.1s (17146 MB/s)
+2026-12-28 11:23:55,895 - omlx.scheduler - INFO - Prefix cache restore for 7af3f12a-5332-46e5-8580-f6ef424ddba0: source=paged cached=41984 suffix=198 blocks=82 lookup=1.215ms reconstruct=17.343ms promote=True
+2026-12-28 11:23:56,040 - omlx.scheduler - INFO - Reserved prefill capacity for 42182 tokens across 18 caches (+0.03GB)
+2026-12-28 11:23:56,234 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:24:30,229 - omlx.adapter.harmony - INFO - parse_tool_calls input (2940 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user request: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2.'...
+2026-12-28 11:24:30,230 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:24:30,230 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:24:30,230 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:24:30,231 - omlx.scheduler - INFO - Using boundary cache snapshot for 7af3f12a-5332-46e5-8580-f6ef424ddba0: storing 45056/45120 tokens (block aligned, 5 intermediate snapshots)
+2026-12-28 11:24:30,232 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.9ms/125, boundary_capture_sync=152.7ms/125, boundary_snapshot_save=308.7ms/125, cleanup_finished_sync=1.3ms/32, prefix_cache_lookup=25.2ms/32, prefix_cache_reconstruct=365.3ms/31, store_cache_main_boundary=24.8ms/32, store_cache_main_collect=0.3ms/32, store_cache_main_dispatch=2.0ms/32, store_cache_worker_sync=2.7ms/31
+2026-12-28 11:24:30,233 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2938 tokens in 34.47s (86.4 tok/s), prompt: 42182, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.47s, stream_visible_ttft=0.49s
+2026-12-28 11:24:30,738 - omlx.scheduler - INFO - SSD prefetch for fe6a2e27-8101-419d-8e30-c467fcad5ec1 started: 82 blocks, 1.80 GB
+2026-12-28 11:24:30,843 - omlx.scheduler - INFO - SSD prefetch for fe6a2e27-8101-419d-8e30-c467fcad5ec1 done: 82/82 blocks, 1.77 GB in 0.1s (17295 MB/s)
+2026-12-28 11:24:30,861 - omlx.scheduler - INFO - Prefix cache restore for fe6a2e27-8101-419d-8e30-c467fcad5ec1: source=paged cached=41984 suffix=1090 blocks=82 lookup=1.215ms reconstruct=16.849ms promote=True
+2026-12-28 11:24:31,005 - omlx.scheduler - INFO - Reserved prefill capacity for 43074 tokens across 18 caches (+0.06GB)
+2026-12-28 11:24:31,666 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:24:47,212 - omlx.adapter.harmony - INFO - parse_tool_calls input (1352 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants us to build a working infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline using CloudTrail events delivered through EventBridge to SQS and a Go Lambda. The instructions: implement pipeline infrastr'...
+2026-12-28 11:24:47,213 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:24:47,213 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:24:47,213 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:24:47,213 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.read_file, content_count=1
+2026-12-28 11:24:47,214 - omlx.scheduler - INFO - Using boundary cache snapshot for fe6a2e27-8101-419d-8e30-c467fcad5ec1: storing 44032/44424 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:24:47,214 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=2.9ms/127, boundary_capture_sync=155.3ms/127, boundary_snapshot_save=313.5ms/127, cleanup_finished_sync=1.4ms/33, prefix_cache_lookup=26.4ms/33, prefix_cache_reconstruct=382.1ms/32, store_cache_main_boundary=25.4ms/33, store_cache_main_collect=0.3ms/33, store_cache_main_dispatch=2.0ms/33, store_cache_worker_sync=2.8ms/32
+2026-12-28 11:24:47,215 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1350 tokens in 16.48s (86.8 tok/s), prompt: 43074, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.93s, stream_visible_ttft=0.95s
+2026-12-28 11:24:47,284 - omlx.scheduler - INFO - SSD prefetch for 202c9b80-a1ba-470c-b20f-d005f06c6800 started: 84 blocks, 1.85 GB
+2026-12-28 11:24:47,389 - omlx.scheduler - INFO - SSD prefetch for 202c9b80-a1ba-470c-b20f-d005f06c6800 done: 84/84 blocks, 1.82 GB in 0.1s (17755 MB/s)
+2026-12-28 11:24:47,408 - omlx.scheduler - INFO - Prefix cache restore for 202c9b80-a1ba-470c-b20f-d005f06c6800: source=paged cached=43008 suffix=546 blocks=84 lookup=1.372ms reconstruct=17.424ms promote=True
+2026-12-28 11:24:47,564 - omlx.scheduler - INFO - Reserved prefill capacity for 43554 tokens across 18 caches (+0.04GB)
+2026-12-28 11:24:47,908 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:25:15,818 - omlx.adapter.harmony - INFO - parse_tool_calls input (2385 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a fairly large code base. The user asked: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS a'...
+2026-12-28 11:25:15,819 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:25:15,819 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:25:15,819 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:25:15,819 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:25:15,821 - omlx.scheduler - INFO - Using boundary cache snapshot for 202c9b80-a1ba-470c-b20f-d005f06c6800: storing 45568/45937 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:25:15,821 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.0ms/131, boundary_capture_sync=160.2ms/131, boundary_snapshot_save=324.2ms/131, cleanup_finished_sync=1.4ms/34, prefix_cache_lookup=27.8ms/34, prefix_cache_reconstruct=399.5ms/33, store_cache_main_boundary=26.3ms/34, store_cache_main_collect=0.4ms/34, store_cache_main_dispatch=2.1ms/34, store_cache_worker_sync=2.9ms/33
+2026-12-28 11:25:15,822 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2383 tokens in 28.54s (85.4 tok/s), prompt: 43554, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.63s, stream_visible_ttft=0.65s
+2026-12-28 11:25:16,348 - omlx.scheduler - INFO - SSD prefetch for e8bd71e2-f1ab-47fc-9296-80308aea8969 started: 85 blocks, 1.87 GB
+2026-12-28 11:25:16,453 - omlx.scheduler - INFO - SSD prefetch for e8bd71e2-f1ab-47fc-9296-80308aea8969 done: 85/85 blocks, 1.84 GB in 0.1s (17950 MB/s)
+2026-12-28 11:25:16,472 - omlx.scheduler - INFO - Prefix cache restore for e8bd71e2-f1ab-47fc-9296-80308aea8969: source=paged cached=43520 suffix=850 blocks=85 lookup=1.238ms reconstruct=17.454ms promote=True
+2026-12-28 11:25:16,621 - omlx.scheduler - INFO - Reserved prefill capacity for 44370 tokens across 18 caches (+0.05GB)
+2026-12-28 11:25:17,114 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:25:29,459 - omlx.adapter.harmony - INFO - parse_tool_calls input (1051 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked to:\n\n"Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v'...
+2026-12-28 11:25:29,460 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:25:29,460 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:25:29,460 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:25:29,460 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.read_file, content_count=1
+2026-12-28 11:25:29,462 - omlx.scheduler - INFO - Using boundary cache snapshot for e8bd71e2-f1ab-47fc-9296-80308aea8969: storing 45056/45419 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:25:29,462 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.0ms/133, boundary_capture_sync=162.6ms/133, boundary_snapshot_save=329.2ms/133, cleanup_finished_sync=1.4ms/35, prefix_cache_lookup=29.0ms/35, prefix_cache_reconstruct=417.0ms/34, store_cache_main_boundary=27.2ms/35, store_cache_main_collect=0.4ms/35, store_cache_main_dispatch=2.1ms/35, store_cache_worker_sync=3.1ms/34
+2026-12-28 11:25:29,463 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1049 tokens in 13.12s (84.9 tok/s), prompt: 44370, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.77s, stream_visible_ttft=0.79s
+2026-12-28 11:25:29,533 - omlx.scheduler - INFO - SSD prefetch for ec435ff1-38d4-44dd-b392-669f2120e8e5 started: 86 blocks, 1.89 GB
+2026-12-28 11:25:29,638 - omlx.scheduler - INFO - SSD prefetch for ec435ff1-38d4-44dd-b392-669f2120e8e5 done: 86/86 blocks, 1.86 GB in 0.1s (18191 MB/s)
+2026-12-28 11:25:29,657 - omlx.scheduler - INFO - Prefix cache restore for ec435ff1-38d4-44dd-b392-669f2120e8e5: source=paged cached=44032 suffix=1002 blocks=86 lookup=1.391ms reconstruct=17.486ms promote=True
+2026-12-28 11:25:29,799 - omlx.scheduler - INFO - Reserved prefill capacity for 45034 tokens across 18 caches (+0.05GB)
+2026-12-28 11:25:30,249 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:25:50,767 - omlx.adapter.harmony - INFO - parse_tool_calls input (1742 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asks: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Pr'...
+2026-12-28 11:25:50,768 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:25:50,768 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:25:50,768 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:25:50,769 - omlx.scheduler - INFO - Using boundary cache snapshot for ec435ff1-38d4-44dd-b392-669f2120e8e5: storing 46592/46774 tokens (block aligned, 4 intermediate snapshots)
+2026-12-28 11:25:50,770 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.1ms/137, boundary_capture_sync=167.6ms/137, boundary_snapshot_save=338.8ms/137, cleanup_finished_sync=1.5ms/36, prefix_cache_lookup=30.4ms/36, prefix_cache_reconstruct=434.5ms/35, store_cache_main_boundary=27.8ms/36, store_cache_main_collect=0.4ms/36, store_cache_main_dispatch=2.2ms/36, store_cache_worker_sync=3.2ms/35
+2026-12-28 11:25:50,771 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1740 tokens in 21.24s (84.8 tok/s), prompt: 45034, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.72s, stream_visible_ttft=0.74s
+2026-12-28 11:25:50,868 - omlx.scheduler - INFO - SSD prefetch for c37542ef-42bf-4dd4-b4ae-6dd45dcf94c5 started: 87 blocks, 1.91 GB
+2026-12-28 11:25:50,973 - omlx.scheduler - INFO - SSD prefetch for c37542ef-42bf-4dd4-b4ae-6dd45dcf94c5 done: 87/87 blocks, 1.88 GB in 0.1s (18391 MB/s)
+2026-12-28 11:25:50,995 - omlx.scheduler - INFO - Prefix cache restore for c37542ef-42bf-4dd4-b4ae-6dd45dcf94c5: source=paged cached=44544 suffix=720 blocks=87 lookup=1.313ms reconstruct=20.263ms promote=True
+2026-12-28 11:25:51,154 - omlx.scheduler - INFO - Reserved prefill capacity for 45264 tokens across 18 caches (+0.04GB)
+2026-12-28 11:25:51,537 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:26:33,869 - omlx.adapter.harmony - INFO - parse_tool_calls input (3555 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to meet the user request: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda u'...
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Parsed 6 messages
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 3: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 4: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:33,871 - omlx.adapter.harmony - INFO - Message 5: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:26:33,872 - omlx.scheduler - INFO - Using boundary cache snapshot for c37542ef-42bf-4dd4-b4ae-6dd45dcf94c5: storing 48640/48817 tokens (block aligned, 7 intermediate snapshots)
+2026-12-28 11:26:33,873 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.3ms/144, boundary_capture_sync=176.3ms/144, boundary_snapshot_save=356.6ms/144, cleanup_finished_sync=1.5ms/37, prefix_cache_lookup=31.7ms/37, prefix_cache_reconstruct=454.7ms/36, store_cache_main_boundary=28.6ms/37, store_cache_main_collect=0.4ms/37, store_cache_main_dispatch=2.3ms/37, store_cache_worker_sync=3.3ms/36
+2026-12-28 11:26:33,874 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 3553 tokens in 43.01s (83.9 tok/s), prompt: 45264, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.67s, stream_visible_ttft=0.70s
+2026-12-28 11:26:34,277 - omlx.scheduler - INFO - SSD prefetch for be5859e5-5f92-4ba5-84bf-8b5eebe4f07f started: 88 blocks, 1.93 GB
+2026-12-28 11:26:34,397 - omlx.scheduler - INFO - SSD prefetch for be5859e5-5f92-4ba5-84bf-8b5eebe4f07f done: 88/88 blocks, 1.90 GB in 0.1s (16314 MB/s)
+2026-12-28 11:26:34,417 - omlx.scheduler - INFO - Prefix cache restore for be5859e5-5f92-4ba5-84bf-8b5eebe4f07f: source=paged cached=45056 suffix=1157 blocks=88 lookup=1.293ms reconstruct=18.692ms promote=True
+2026-12-28 11:26:34,567 - omlx.scheduler - INFO - Reserved prefill capacity for 46213 tokens across 18 caches (+0.06GB)
+2026-12-28 11:26:35,194 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:26:43,661 - omlx.adapter.harmony - INFO - parse_tool_calls input (720 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. P'...
+2026-12-28 11:26:43,662 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:26:43,662 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:43,662 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:26:43,663 - omlx.scheduler - INFO - Using boundary cache snapshot for be5859e5-5f92-4ba5-84bf-8b5eebe4f07f: storing 46592/46931 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:26:43,664 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.3ms/145, boundary_capture_sync=177.6ms/145, boundary_snapshot_save=359.0ms/145, cleanup_finished_sync=1.5ms/38, prefix_cache_lookup=33.0ms/38, prefix_cache_reconstruct=473.4ms/37, store_cache_main_boundary=29.5ms/38, store_cache_main_collect=0.4ms/38, store_cache_main_dispatch=2.4ms/38, store_cache_worker_sync=3.4ms/37
+2026-12-28 11:26:43,665 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 718 tokens in 9.39s (84.8 tok/s), prompt: 46213, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.92s, stream_visible_ttft=0.94s
+2026-12-28 11:26:43,756 - omlx.scheduler - INFO - SSD prefetch for ff8b14c7-c5bc-4175-8dab-0d84baac01f8 started: 90 blocks, 1.98 GB
+2026-12-28 11:26:43,860 - omlx.scheduler - INFO - SSD prefetch for ff8b14c7-c5bc-4175-8dab-0d84baac01f8 done: 90/90 blocks, 1.95 GB in 0.1s (19208 MB/s)
+2026-12-28 11:26:43,880 - omlx.scheduler - INFO - Prefix cache restore for ff8b14c7-c5bc-4175-8dab-0d84baac01f8: source=paged cached=46080 suffix=693 blocks=90 lookup=1.374ms reconstruct=18.077ms promote=True
+2026-12-28 11:26:44,033 - omlx.scheduler - INFO - Reserved prefill capacity for 46773 tokens across 18 caches (+0.04GB)
+2026-12-28 11:26:44,405 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:26:55,739 - omlx.adapter.harmony - INFO - parse_tool_calls input (955 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants us to build a working infrastructure engineering benchmark project. The code so far is trying to implement a tag compliance pipeline in Go, using AWS SDK v2, with Terraform and other components. We have started building the Go code for L'...
+2026-12-28 11:26:55,740 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:26:55,740 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:55,740 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:26:55,740 - omlx.adapter.harmony - INFO - Message 2: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:26:55,741 - omlx.scheduler - INFO - Using boundary cache snapshot for ff8b14c7-c5bc-4175-8dab-0d84baac01f8: storing 47616/47726 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:26:55,742 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.4ms/147, boundary_capture_sync=180.1ms/147, boundary_snapshot_save=364.5ms/147, cleanup_finished_sync=1.5ms/39, prefix_cache_lookup=34.4ms/39, prefix_cache_reconstruct=491.5ms/38, store_cache_main_boundary=30.4ms/39, store_cache_main_collect=0.4ms/39, store_cache_main_dispatch=2.5ms/39, store_cache_worker_sync=3.5ms/38
+2026-12-28 11:26:55,743 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 953 tokens in 11.99s (84.0 tok/s), prompt: 46773, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.65s, stream_visible_ttft=0.68s
+2026-12-28 11:26:56,047 - omlx.scheduler - INFO - SSD prefetch for ab61f9d0-9422-4732-9869-669598f1abc8 started: 91 blocks, 2.00 GB
+2026-12-28 11:26:56,157 - omlx.scheduler - INFO - SSD prefetch for ab61f9d0-9422-4732-9869-669598f1abc8 done: 91/91 blocks, 1.97 GB in 0.1s (18317 MB/s)
+2026-12-28 11:26:56,215 - omlx.scheduler - INFO - Prefix cache restore for ab61f9d0-9422-4732-9869-669598f1abc8: source=paged cached=46592 suffix=558 blocks=91 lookup=1.316ms reconstruct=56.556ms promote=True
+2026-12-28 11:26:56,368 - omlx.scheduler - INFO - Reserved prefill capacity for 47150 tokens across 18 caches (+0.04GB)
+2026-12-28 11:26:56,796 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:27:07,107 - omlx.adapter.harmony - INFO - parse_tool_calls input (872 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build a working infrastructure engineering benchmark project in this directory. The user wants an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Pr'...
+2026-12-28 11:27:07,108 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:27:07,108 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:07,108 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:07,108 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:27:07,109 - omlx.scheduler - INFO - Using boundary cache snapshot for ab61f9d0-9422-4732-9869-669598f1abc8: storing 47616/48020 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:27:07,110 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.4ms/148, boundary_capture_sync=181.3ms/148, boundary_snapshot_save=366.9ms/148, cleanup_finished_sync=1.6ms/40, prefix_cache_lookup=35.7ms/40, prefix_cache_reconstruct=548.0ms/39, store_cache_main_boundary=31.0ms/40, store_cache_main_collect=0.4ms/40, store_cache_main_dispatch=2.5ms/40, store_cache_worker_sync=3.6ms/39
+2026-12-28 11:27:07,110 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 870 tokens in 11.07s (84.3 tok/s), prompt: 47150, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.75s, stream_visible_ttft=0.78s
+2026-12-28 11:27:07,210 - omlx.scheduler - INFO - SSD prefetch for f64da4ca-c89f-497f-9275-c07d6531c456 started: 92 blocks, 2.02 GB
+2026-12-28 11:27:07,311 - omlx.scheduler - INFO - SSD prefetch for f64da4ca-c89f-497f-9275-c07d6531c456 done: 92/92 blocks, 1.99 GB in 0.1s (20062 MB/s)
+2026-12-28 11:27:07,336 - omlx.scheduler - INFO - Prefix cache restore for f64da4ca-c89f-497f-9275-c07d6531c456: source=paged cached=47104 suffix=275 blocks=92 lookup=1.383ms reconstruct=23.118ms promote=True
+2026-12-28 11:27:07,499 - omlx.scheduler - INFO - Reserved prefill capacity for 47379 tokens across 18 caches (+0.04GB)
+2026-12-28 11:27:07,709 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:27:16,664 - omlx.adapter.harmony - INFO - parse_tool_calls input (755 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a fairly complex request from the user. Let\'s restate the ask:\n\nUser wants to "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events de'...
+2026-12-28 11:27:16,665 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:27:16,665 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:16,665 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:16,665 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.read_file, content_count=1
+2026-12-28 11:27:16,666 - omlx.scheduler - INFO - Using boundary cache snapshot for f64da4ca-c89f-497f-9275-c07d6531c456: storing 48128/48132 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:27:16,667 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.4ms/150, boundary_capture_sync=183.8ms/150, boundary_snapshot_save=371.8ms/150, cleanup_finished_sync=1.6ms/41, prefix_cache_lookup=37.1ms/41, prefix_cache_reconstruct=571.1ms/40, store_cache_main_boundary=31.6ms/41, store_cache_main_collect=0.4ms/41, store_cache_main_dispatch=2.6ms/41, store_cache_worker_sync=3.7ms/40
+2026-12-28 11:27:16,668 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 753 tokens in 9.46s (84.1 tok/s), prompt: 47379, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.50s, stream_visible_ttft=0.53s
+2026-12-28 11:27:16,754 - omlx.scheduler - INFO - SSD prefetch for a6e4309d-6567-486b-89b8-7cd2f9dc9a84 started: 92 blocks, 2.02 GB
+2026-12-28 11:27:16,858 - omlx.scheduler - INFO - SSD prefetch for a6e4309d-6567-486b-89b8-7cd2f9dc9a84 done: 92/92 blocks, 1.99 GB in 0.1s (19495 MB/s)
+2026-12-28 11:27:16,878 - omlx.scheduler - INFO - Prefix cache restore for a6e4309d-6567-486b-89b8-7cd2f9dc9a84: source=paged cached=47104 suffix=1942 blocks=92 lookup=1.360ms reconstruct=17.918ms promote=True
+2026-12-28 11:27:17,031 - omlx.scheduler - INFO - Reserved prefill capacity for 49046 tokens across 18 caches (+0.09GB)
+2026-12-28 11:27:17,900 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:27:35,989 - omlx.adapter.harmony - INFO - parse_tool_calls input (1486 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked:\n\n"Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. '...
+2026-12-28 11:27:35,990 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:27:35,990 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:35,990 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:27:35,991 - omlx.scheduler - INFO - Using boundary cache snapshot for a6e4309d-6567-486b-89b8-7cd2f9dc9a84: storing 50176/50530 tokens (block aligned, 5 intermediate snapshots)
+2026-12-28 11:27:35,992 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.5ms/153, boundary_capture_sync=187.5ms/153, boundary_snapshot_save=379.0ms/153, cleanup_finished_sync=1.6ms/42, prefix_cache_lookup=38.4ms/42, prefix_cache_reconstruct=589.1ms/41, store_cache_main_boundary=32.5ms/42, store_cache_main_collect=0.4ms/42, store_cache_main_dispatch=2.7ms/42, store_cache_worker_sync=3.8ms/41
+2026-12-28 11:27:35,993 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1484 tokens in 19.24s (82.0 tok/s), prompt: 49046, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=1.15s, stream_visible_ttft=1.17s
+2026-12-28 11:27:36,112 - omlx.scheduler - INFO - SSD prefetch for ae43fb88-8a74-4dab-b4a0-de75809fddde started: 95 blocks, 2.09 GB
+2026-12-28 11:27:36,216 - omlx.scheduler - INFO - SSD prefetch for ae43fb88-8a74-4dab-b4a0-de75809fddde done: 95/95 blocks, 2.06 GB in 0.1s (20290 MB/s)
+2026-12-28 11:27:36,236 - omlx.scheduler - INFO - Prefix cache restore for ae43fb88-8a74-4dab-b4a0-de75809fddde: source=paged cached=48640 suffix=550 blocks=95 lookup=1.392ms reconstruct=18.654ms promote=True
+2026-12-28 11:27:36,398 - omlx.scheduler - INFO - Reserved prefill capacity for 49190 tokens across 18 caches (+0.05GB)
+2026-12-28 11:27:36,764 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:27:49,409 - omlx.adapter.harmony - INFO - parse_tool_calls input (1049 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a situation where the user requested: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a'...
+2026-12-28 11:27:49,410 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:27:49,410 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:49,410 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:27:49,411 - omlx.scheduler - INFO - Using boundary cache snapshot for ae43fb88-8a74-4dab-b4a0-de75809fddde: storing 50176/50237 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:27:49,412 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.5ms/155, boundary_capture_sync=189.9ms/155, boundary_snapshot_save=383.8ms/155, cleanup_finished_sync=1.7ms/43, prefix_cache_lookup=39.8ms/43, prefix_cache_reconstruct=607.7ms/42, store_cache_main_boundary=33.2ms/43, store_cache_main_collect=0.4ms/43, store_cache_main_dispatch=2.7ms/43, store_cache_worker_sync=3.9ms/42
+2026-12-28 11:27:49,413 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1047 tokens in 13.36s (82.8 tok/s), prompt: 49190, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.71s, stream_visible_ttft=0.73s
+2026-12-28 11:27:49,609 - omlx.scheduler - INFO - SSD prefetch for 29e87a0d-1681-46b0-a1bb-77cbdec741c6 started: 96 blocks, 2.11 GB
+2026-12-28 11:27:49,714 - omlx.scheduler - INFO - SSD prefetch for 29e87a0d-1681-46b0-a1bb-77cbdec741c6 done: 96/96 blocks, 2.08 GB in 0.1s (20332 MB/s)
+2026-12-28 11:27:49,735 - omlx.scheduler - INFO - Prefix cache restore for 29e87a0d-1681-46b0-a1bb-77cbdec741c6: source=paged cached=49152 suffix=255 blocks=96 lookup=1.382ms reconstruct=19.295ms promote=True
+2026-12-28 11:27:49,894 - omlx.scheduler - INFO - Reserved prefill capacity for 49407 tokens across 18 caches (+0.04GB)
+2026-12-28 11:27:50,113 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:27:56,507 - omlx.adapter.harmony - INFO - parse_tool_calls input (531 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a fairly complex request. The user wants to:\n\n- Build a working infrastructure engineering benchmark project in this directory.\n- Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge t'...
+2026-12-28 11:27:56,508 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:27:56,508 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:27:56,508 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.search_files, content_count=1
+2026-12-28 11:27:56,510 - omlx.scheduler - INFO - Using boundary cache snapshot for 29e87a0d-1681-46b0-a1bb-77cbdec741c6: storing 49664/49936 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 11:27:56,510 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.5ms/156, boundary_capture_sync=191.1ms/156, boundary_snapshot_save=386.3ms/156, cleanup_finished_sync=1.7ms/44, prefix_cache_lookup=41.2ms/44, prefix_cache_reconstruct=627.0ms/43, store_cache_main_boundary=34.1ms/44, store_cache_main_collect=0.5ms/44, store_cache_main_dispatch=2.8ms/44, store_cache_worker_sync=4.0ms/43
+2026-12-28 11:27:56,512 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 529 tokens in 6.91s (82.7 tok/s), prompt: 49407, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.51s, stream_visible_ttft=0.53s
+2026-12-28 11:27:56,755 - omlx.scheduler - INFO - SSD prefetch for 458965a8-eb0f-4f9f-9a02-03754ce892f5 started: 96 blocks, 2.11 GB
+2026-12-28 11:27:56,915 - omlx.scheduler - INFO - SSD prefetch for 458965a8-eb0f-4f9f-9a02-03754ce892f5 done: 96/96 blocks, 2.08 GB in 0.2s (13304 MB/s)
+2026-12-28 11:27:56,938 - omlx.scheduler - INFO - Prefix cache restore for 458965a8-eb0f-4f9f-9a02-03754ce892f5: source=paged cached=49152 suffix=557 blocks=96 lookup=1.759ms reconstruct=21.231ms promote=True
+2026-12-28 11:27:57,102 - omlx.scheduler - INFO - Reserved prefill capacity for 49709 tokens across 18 caches (+0.05GB)
+2026-12-28 11:27:57,538 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:28:08,355 - omlx.adapter.harmony - INFO - parse_tool_calls input (896 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have a multi-step task. The user wants a full infrastructure engineering benchmark project with a working AWS multi-account tag compliance pipeline: CloudTrail API events delivered via EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide reu'...
+2026-12-28 11:28:08,356 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:28:08,356 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:08,356 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:28:08,357 - omlx.scheduler - INFO - Using boundary cache snapshot for 458965a8-eb0f-4f9f-9a02-03754ce892f5: storing 50176/50603 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:28:08,358 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.6ms/157, boundary_capture_sync=192.4ms/157, boundary_snapshot_save=389.0ms/157, cleanup_finished_sync=1.7ms/45, prefix_cache_lookup=43.0ms/45, prefix_cache_reconstruct=648.2ms/44, store_cache_main_boundary=35.0ms/45, store_cache_main_collect=0.5ms/45, store_cache_main_dispatch=2.9ms/45, store_cache_worker_sync=4.1ms/44
+2026-12-28 11:28:08,359 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 894 tokens in 11.61s (82.6 tok/s), prompt: 49709, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.79s, stream_visible_ttft=0.81s
+2026-12-28 11:28:08,440 - omlx.scheduler - INFO - SSD prefetch for 1669caf8-51a7-4c57-9716-1a30d04c9b5d started: 97 blocks, 2.13 GB
+2026-12-28 11:28:08,544 - omlx.scheduler - INFO - SSD prefetch for 1669caf8-51a7-4c57-9716-1a30d04c9b5d done: 97/97 blocks, 2.10 GB in 0.1s (20580 MB/s)
+2026-12-28 11:28:08,566 - omlx.scheduler - INFO - Prefix cache restore for 1669caf8-51a7-4c57-9716-1a30d04c9b5d: source=paged cached=49664 suffix=630 blocks=97 lookup=1.471ms reconstruct=19.699ms promote=True
+2026-12-28 11:28:08,730 - omlx.scheduler - INFO - Reserved prefill capacity for 50294 tokens across 18 caches (+0.05GB)
+2026-12-28 11:28:09,229 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:28:19,739 - omlx.adapter.harmony - INFO - parse_tool_calls input (868 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to build the infrastructure engineering benchmark project with AWS multi-account tag compliance pipeline. The user wants a working infrastructure engineering benchmark project in this directory. We must implement AWS multi-account tag complianc'...
+2026-12-28 11:28:19,740 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:28:19,740 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:19,741 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:19,741 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.read_file, content_count=1
+2026-12-28 11:28:19,742 - omlx.scheduler - INFO - Using boundary cache snapshot for 1669caf8-51a7-4c57-9716-1a30d04c9b5d: storing 50688/51160 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:28:19,742 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.6ms/158, boundary_capture_sync=193.6ms/158, boundary_snapshot_save=391.7ms/158, cleanup_finished_sync=1.7ms/46, prefix_cache_lookup=44.4ms/46, prefix_cache_reconstruct=667.9ms/45, store_cache_main_boundary=35.9ms/46, store_cache_main_collect=0.5ms/46, store_cache_main_dispatch=2.9ms/46, store_cache_worker_sync=4.2ms/45
+2026-12-28 11:28:19,743 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 866 tokens in 11.31s (82.4 tok/s), prompt: 50294, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.79s, stream_visible_ttft=0.82s
+2026-12-28 11:28:19,743 - omlx.cache.paged_cache - INFO - Block pool grown: +256, total=512/100000
+2026-12-28 11:28:19,854 - omlx.scheduler - INFO - SSD prefetch for f5648b80-1269-4611-bf1c-c94b269505d2 started: 98 blocks, 2.15 GB
+2026-12-28 11:28:19,959 - omlx.scheduler - INFO - SSD prefetch for f5648b80-1269-4611-bf1c-c94b269505d2 done: 98/98 blocks, 2.12 GB in 0.1s (20769 MB/s)
+2026-12-28 11:28:19,980 - omlx.scheduler - INFO - Prefix cache restore for f5648b80-1269-4611-bf1c-c94b269505d2: source=paged cached=50176 suffix=519 blocks=98 lookup=1.492ms reconstruct=19.027ms promote=True
+2026-12-28 11:28:20,143 - omlx.scheduler - INFO - Reserved prefill capacity for 50695 tokens across 18 caches (+0.05GB)
+2026-12-28 11:28:20,744 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:28:36,847 - omlx.adapter.harmony - INFO - parse_tool_calls input (1319 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a "working infrastructure engineering benchmark project" with AWS multi-account tag compliance pipeline using CloudTrail API events delivered via EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide reusable Terraform and a concr'...
+2026-12-28 11:28:36,848 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:28:36,848 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:36,848 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=functions.read_file, content_count=1
+2026-12-28 11:28:36,850 - omlx.scheduler - INFO - Using boundary cache snapshot for f5648b80-1269-4611-bf1c-c94b269505d2: storing 51712/52012 tokens (block aligned, 2 intermediate snapshots)
+2026-12-28 11:28:36,850 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.6ms/160, boundary_capture_sync=196.1ms/160, boundary_snapshot_save=396.8ms/160, cleanup_finished_sync=1.8ms/47, prefix_cache_lookup=45.9ms/47, prefix_cache_reconstruct=687.0ms/46, store_cache_main_boundary=36.8ms/47, store_cache_main_collect=0.5ms/47, store_cache_main_dispatch=3.0ms/47, store_cache_worker_sync=4.3ms/46
+2026-12-28 11:28:36,851 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1317 tokens in 17.00s (81.8 tok/s), prompt: 50695, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.89s, stream_visible_ttft=0.92s
+2026-12-28 11:28:36,931 - omlx.scheduler - INFO - SSD prefetch for 13667703-8a9e-49ad-b2a6-afdd607fda01 started: 99 blocks, 2.18 GB
+2026-12-28 11:28:37,035 - omlx.scheduler - INFO - SSD prefetch for 13667703-8a9e-49ad-b2a6-afdd607fda01 done: 99/99 blocks, 2.15 GB in 0.1s (20993 MB/s)
+2026-12-28 11:28:37,057 - omlx.scheduler - INFO - Prefix cache restore for 13667703-8a9e-49ad-b2a6-afdd607fda01: source=paged cached=50688 suffix=484 blocks=99 lookup=1.461ms reconstruct=19.574ms promote=True
+2026-12-28 11:28:37,214 - omlx.scheduler - INFO - Reserved prefill capacity for 51172 tokens across 18 caches (+0.04GB)
+2026-12-28 11:28:37,467 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:28:59,308 - omlx.adapter.harmony - INFO - parse_tool_calls input (1777 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. P'...
+2026-12-28 11:28:59,309 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:28:59,310 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:59,310 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:28:59,310 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:28:59,311 - omlx.scheduler - INFO - Using boundary cache snapshot for 13667703-8a9e-49ad-b2a6-afdd607fda01: storing 52736/52947 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:28:59,311 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.7ms/164, boundary_capture_sync=201.0ms/164, boundary_snapshot_save=407.1ms/164, cleanup_finished_sync=1.8ms/48, prefix_cache_lookup=47.4ms/48, prefix_cache_reconstruct=706.5ms/47, store_cache_main_boundary=37.5ms/48, store_cache_main_collect=0.5ms/48, store_cache_main_dispatch=3.0ms/48, store_cache_worker_sync=4.4ms/47
+2026-12-28 11:28:59,312 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1775 tokens in 22.38s (81.3 tok/s), prompt: 51172, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.54s, stream_visible_ttft=0.56s
+2026-12-28 11:28:59,860 - omlx.scheduler - INFO - SSD prefetch for 97e7bd16-cd63-4039-83b9-0bae0e3d7fb8 started: 99 blocks, 2.18 GB
+2026-12-28 11:29:00,018 - omlx.scheduler - INFO - SSD prefetch for 97e7bd16-cd63-4039-83b9-0bae0e3d7fb8 done: 99/99 blocks, 2.15 GB in 0.2s (13917 MB/s)
+2026-12-28 11:29:00,084 - omlx.scheduler - INFO - Prefix cache restore for 97e7bd16-cd63-4039-83b9-0bae0e3d7fb8: source=paged cached=50688 suffix=881 blocks=99 lookup=1.702ms reconstruct=64.225ms promote=True
+2026-12-28 11:29:00,251 - omlx.scheduler - INFO - Reserved prefill capacity for 51569 tokens across 18 caches (+0.06GB)
+2026-12-28 11:29:00,754 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:29:06,387 - omlx.adapter.harmony - INFO - parse_tool_calls input (463 tokens): '<|start|>assistant<|channel|>analysis<|message|>We have made many modifications. Let\'s see the current status.\n\nGoal: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through '...
+2026-12-28 11:29:06,387 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:29:06,387 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:29:06,388 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:29:06,389 - omlx.scheduler - INFO - Using boundary cache snapshot for 97e7bd16-cd63-4039-83b9-0bae0e3d7fb8: storing 51712/52030 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:29:06,389 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.7ms/165, boundary_capture_sync=202.2ms/165, boundary_snapshot_save=409.9ms/165, cleanup_finished_sync=1.9ms/49, prefix_cache_lookup=49.1ms/49, prefix_cache_reconstruct=770.8ms/48, store_cache_main_boundary=38.1ms/49, store_cache_main_collect=0.5ms/49, store_cache_main_dispatch=3.1ms/49, store_cache_worker_sync=4.6ms/48
+2026-12-28 11:29:06,390 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 461 tokens in 6.53s (81.8 tok/s), prompt: 51569, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.90s, stream_visible_ttft=0.92s
+2026-12-28 11:29:06,491 - omlx.scheduler - INFO - SSD prefetch for f03ec70c-0f0f-4213-aa6e-fe4833dc74b7 started: 100 blocks, 2.20 GB
+2026-12-28 11:29:06,594 - omlx.scheduler - INFO - SSD prefetch for f03ec70c-0f0f-4213-aa6e-fe4833dc74b7 done: 100/100 blocks, 2.17 GB in 0.1s (21595 MB/s)
+2026-12-28 11:29:06,621 - omlx.scheduler - INFO - Prefix cache restore for f03ec70c-0f0f-4213-aa6e-fe4833dc74b7: source=paged cached=51200 suffix=598 blocks=100 lookup=1.634ms reconstruct=25.922ms promote=True
+2026-12-28 11:29:06,800 - omlx.scheduler - INFO - Reserved prefill capacity for 51798 tokens across 18 caches (+0.05GB)
+2026-12-28 11:29:07,257 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:29:16,471 - omlx.adapter.harmony - INFO - parse_tool_calls input (756 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to complete the benchmark project.\n\nThe user wants an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide reusable Terraform and a concrete example'...
+2026-12-28 11:29:16,472 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:29:16,472 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:29:16,472 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:29:16,473 - omlx.scheduler - INFO - Using boundary cache snapshot for f03ec70c-0f0f-4213-aa6e-fe4833dc74b7: storing 52224/52552 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:29:16,474 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.8ms/166, boundary_capture_sync=203.5ms/166, boundary_snapshot_save=412.5ms/166, cleanup_finished_sync=1.9ms/50, prefix_cache_lookup=50.7ms/50, prefix_cache_reconstruct=796.7ms/49, store_cache_main_boundary=39.0ms/50, store_cache_main_collect=0.5ms/50, store_cache_main_dispatch=3.2ms/50, store_cache_worker_sync=4.7ms/49
+2026-12-28 11:29:16,474 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 754 tokens in 9.99s (81.8 tok/s), prompt: 51798, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.77s, stream_visible_ttft=0.79s
+2026-12-28 11:29:16,573 - omlx.scheduler - INFO - SSD prefetch for 059e6cc4-e769-4108-a0a1-d614ba8e6d0c started: 101 blocks, 2.22 GB
+2026-12-28 11:29:16,725 - omlx.scheduler - INFO - SSD prefetch for 059e6cc4-e769-4108-a0a1-d614ba8e6d0c done: 101/101 blocks, 2.19 GB in 0.2s (14764 MB/s)
+2026-12-28 11:29:16,750 - omlx.scheduler - INFO - Prefix cache restore for 059e6cc4-e769-4108-a0a1-d614ba8e6d0c: source=paged cached=51712 suffix=313 blocks=101 lookup=1.609ms reconstruct=23.111ms promote=True
+2026-12-28 11:29:16,913 - omlx.scheduler - INFO - Reserved prefill capacity for 52025 tokens across 18 caches (+0.04GB)
+2026-12-28 11:29:17,141 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:29:31,580 - omlx.adapter.harmony - INFO - parse_tool_calls input (1177 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to satisfy the user request:\n\n"Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lamb'...
+2026-12-28 11:29:31,581 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:29:31,581 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:29:31,581 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:29:31,581 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.tool_call, content_count=1
+2026-12-28 11:29:31,583 - omlx.scheduler - INFO - Using boundary cache snapshot for 059e6cc4-e769-4108-a0a1-d614ba8e6d0c: storing 52736/53200 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:29:31,583 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.8ms/168, boundary_capture_sync=205.9ms/168, boundary_snapshot_save=417.4ms/168, cleanup_finished_sync=1.9ms/51, prefix_cache_lookup=52.3ms/51, prefix_cache_reconstruct=819.8ms/50, store_cache_main_boundary=39.9ms/51, store_cache_main_collect=0.5ms/51, store_cache_main_dispatch=3.2ms/51, store_cache_worker_sync=4.8ms/50
+2026-12-28 11:29:31,584 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 1175 tokens in 15.01s (81.4 tok/s), prompt: 52025, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.57s, stream_visible_ttft=0.60s
+2026-12-28 11:29:31,670 - omlx.scheduler - INFO - SSD prefetch for 2c5fcda4-869e-4d4c-9d56-d706de2e6fd3 started: 101 blocks, 2.22 GB
+2026-12-28 11:29:31,775 - omlx.scheduler - INFO - SSD prefetch for 2c5fcda4-869e-4d4c-9d56-d706de2e6fd3 done: 101/101 blocks, 2.19 GB in 0.1s (21409 MB/s)
+2026-12-28 11:29:31,796 - omlx.scheduler - INFO - Prefix cache restore for 2c5fcda4-869e-4d4c-9d56-d706de2e6fd3: source=paged cached=51712 suffix=419 blocks=101 lookup=1.443ms reconstruct=19.776ms promote=True
+2026-12-28 11:29:31,963 - omlx.scheduler - INFO - Reserved prefill capacity for 52131 tokens across 18 caches (+0.04GB)
+2026-12-28 11:29:32,209 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:29:58,368 - omlx.adapter.harmony - INFO - parse_tool_calls input (2116 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to finish the infrastructure engineering benchmark project as described by the user.\n\nUser request summary: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline '...
+2026-12-28 11:29:58,370 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:29:58,370 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:29:58,370 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:29:58,372 - omlx.scheduler - INFO - Using boundary cache snapshot for 2c5fcda4-869e-4d4c-9d56-d706de2e6fd3: storing 53760/54245 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:29:58,372 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=3.9ms/172, boundary_capture_sync=210.9ms/172, boundary_snapshot_save=427.0ms/172, cleanup_finished_sync=2.0ms/52, prefix_cache_lookup=53.7ms/52, prefix_cache_reconstruct=839.5ms/51, store_cache_main_boundary=40.9ms/52, store_cache_main_collect=0.5ms/52, store_cache_main_dispatch=3.3ms/52, store_cache_worker_sync=4.9ms/51
+2026-12-28 11:29:58,374 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2114 tokens in 26.71s (80.8 tok/s), prompt: 52131, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.54s, stream_visible_ttft=0.57s
+2026-12-28 11:29:58,470 - omlx.scheduler - INFO - SSD prefetch for 94d4cbba-11d1-45d8-a7e7-435c2b9a0848 started: 101 blocks, 2.22 GB
+2026-12-28 11:29:58,624 - omlx.scheduler - INFO - SSD prefetch for 94d4cbba-11d1-45d8-a7e7-435c2b9a0848 done: 101/101 blocks, 2.19 GB in 0.2s (14593 MB/s)
+2026-12-28 11:29:58,649 - omlx.scheduler - INFO - Prefix cache restore for 94d4cbba-11d1-45d8-a7e7-435c2b9a0848: source=paged cached=51712 suffix=648 blocks=101 lookup=1.658ms reconstruct=23.554ms promote=True
+2026-12-28 11:29:58,818 - omlx.scheduler - INFO - Reserved prefill capacity for 52360 tokens across 18 caches (+0.05GB)
+2026-12-28 11:29:59,206 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:01,370 - omlx.adapter.harmony - INFO - parse_tool_calls input (4970 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants a working infrastructure engineering benchmark project, includes AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. We need to build Terraform infr'...
+2026-12-28 11:31:01,373 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:31:01,373 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:01,373 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:01,373 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.write_file, content_count=1
+2026-12-28 11:31:01,375 - omlx.scheduler - INFO - Using boundary cache snapshot for 94d4cbba-11d1-45d8-a7e7-435c2b9a0848: storing 56832/57328 tokens (block aligned, 9 intermediate snapshots)
+2026-12-28 11:31:01,376 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.1ms/181, boundary_capture_sync=222.0ms/181, boundary_snapshot_save=448.5ms/181, cleanup_finished_sync=2.0ms/53, prefix_cache_lookup=55.4ms/53, prefix_cache_reconstruct=863.1ms/52, store_cache_main_boundary=41.9ms/53, store_cache_main_collect=0.6ms/53, store_cache_main_dispatch=3.4ms/53, store_cache_worker_sync=5.0ms/52
+2026-12-28 11:31:01,376 - omlx.api.parser_tool_calls - WARNING - Dropping malformed parser tool call 'write_file': 1 validation error for FunctionCall
+arguments
+  Value error, arguments must be valid JSON, got parse error: Expecting ',' delimiter: line 1 column 5666 (char 5665). This usually means the client echoed a previous tool call with a malformed arguments value. Send arguments as a JSON-encoded object string like '{"location": "Tokyo"}'. Received: '{"path":"main_test.go","content":"package main\\n\\nimport (\\n    \\"context\\"\\n    \\"encoding/json\\"\\n    \\"testing\\"\\n...' [type=value_error, input_value='{"path":"main_test.go","...\\n"], "language":"go"}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error. arguments='{"path":"main_test.go","content":"package main\\n\\nimport (\\n    \\"context\\"\\n    \\"encoding/json\\"\\n    \\"testing\\"\\n...'
+2026-12-28 11:31:01,377 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 4968 tokens in 62.91s (79.9 tok/s), prompt: 52360, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.74s, stream_visible_ttft=0.77s
+2026-12-28 11:31:01,532 - omlx.scheduler - INFO - SSD prefetch for 872ea9ec-3bf2-4900-87c3-a1d0d429aa8e started: 101 blocks, 2.22 GB
+2026-12-28 11:31:01,636 - omlx.scheduler - INFO - SSD prefetch for 872ea9ec-3bf2-4900-87c3-a1d0d429aa8e done: 101/101 blocks, 2.19 GB in 0.1s (21611 MB/s)
+2026-12-28 11:31:01,659 - omlx.scheduler - INFO - Prefix cache restore for 872ea9ec-3bf2-4900-87c3-a1d0d429aa8e: source=paged cached=51712 suffix=678 blocks=101 lookup=1.511ms reconstruct=21.314ms promote=True
+2026-12-28 11:31:01,818 - omlx.scheduler - INFO - Reserved prefill capacity for 52390 tokens across 18 caches (+0.05GB)
+2026-12-28 11:31:02,207 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:09,760 - omlx.adapter.harmony - INFO - parse_tool_calls input (616 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user wants to "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2.'...
+2026-12-28 11:31:09,760 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:31:09,760 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:09,760 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:31:09,762 - omlx.scheduler - INFO - Using boundary cache snapshot for 872ea9ec-3bf2-4900-87c3-a1d0d429aa8e: storing 52736/53004 tokens (block aligned, 1 intermediate snapshots)
+2026-12-28 11:31:09,762 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.1ms/182, boundary_capture_sync=223.2ms/182, boundary_snapshot_save=451.3ms/182, cleanup_finished_sync=2.0ms/54, prefix_cache_lookup=56.9ms/54, prefix_cache_reconstruct=884.4ms/53, store_cache_main_boundary=42.8ms/54, store_cache_main_collect=0.6ms/54, store_cache_main_dispatch=3.4ms/54, store_cache_worker_sync=5.2ms/53
+2026-12-28 11:31:09,763 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 614 tokens in 8.34s (81.3 tok/s), prompt: 52390, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.78s, stream_visible_ttft=0.81s
+2026-12-28 11:31:09,869 - omlx.scheduler - INFO - SSD prefetch for ab434d5d-aded-4c66-b0b8-4cafe36563c8 started: 102 blocks, 2.24 GB
+2026-12-28 11:31:10,022 - omlx.scheduler - INFO - SSD prefetch for ab434d5d-aded-4c66-b0b8-4cafe36563c8 done: 102/102 blocks, 2.21 GB in 0.2s (14848 MB/s)
+2026-12-28 11:31:10,047 - omlx.scheduler - INFO - Prefix cache restore for ab434d5d-aded-4c66-b0b8-4cafe36563c8: source=paged cached=52224 suffix=369 blocks=102 lookup=1.660ms reconstruct=23.379ms promote=True
+2026-12-28 11:31:10,218 - omlx.scheduler - INFO - Reserved prefill capacity for 52593 tokens across 18 caches (+0.04GB)
+2026-12-28 11:31:10,473 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:17,264 - omlx.adapter.harmony - INFO - parse_tool_calls input (553 tokens): '<|start|>assistant<|channel|>analysis<|message|>The task: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. Provide'...
+2026-12-28 11:31:17,265 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:31:17,265 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:17,265 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:17,265 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.terminal, content_count=1
+2026-12-28 11:31:17,266 - omlx.scheduler - INFO - Using boundary cache snapshot for ab434d5d-aded-4c66-b0b8-4cafe36563c8: storing 52736/53144 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 11:31:17,267 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.1ms/183, boundary_capture_sync=224.4ms/183, boundary_snapshot_save=454.1ms/183, cleanup_finished_sync=2.1ms/55, prefix_cache_lookup=58.5ms/55, prefix_cache_reconstruct=907.8ms/54, store_cache_main_boundary=43.7ms/55, store_cache_main_collect=0.6ms/55, store_cache_main_dispatch=3.5ms/55, store_cache_worker_sync=5.3ms/54
+2026-12-28 11:31:17,268 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 551 tokens in 7.40s (81.1 tok/s), prompt: 52593, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.61s, stream_visible_ttft=0.63s
+2026-12-28 11:31:17,372 - omlx.scheduler - INFO - SSD prefetch for 845e4495-59d0-4ad0-b598-79777192ad87 started: 102 blocks, 2.24 GB
+2026-12-28 11:31:17,527 - omlx.scheduler - INFO - SSD prefetch for 845e4495-59d0-4ad0-b598-79777192ad87 done: 102/102 blocks, 2.21 GB in 0.2s (14689 MB/s)
+2026-12-28 11:31:17,550 - omlx.scheduler - INFO - Prefix cache restore for 845e4495-59d0-4ad0-b598-79777192ad87: source=paged cached=52224 suffix=598 blocks=102 lookup=1.585ms reconstruct=21.261ms promote=True
+2026-12-28 11:31:17,727 - omlx.scheduler - INFO - Reserved prefill capacity for 52822 tokens across 18 caches (+0.05GB)
+2026-12-28 11:31:18,214 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:21,228 - omlx.adapter.harmony - INFO - parse_tool_calls input (244 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to finish building and addressing any errors.\n\nWe see we attempted to build and vet. It started background processes. Need to wait for them. Then check output.\n\nWe have multiple processes: vet, vet, build.\n\nWe need to wait for each and check er'...
+2026-12-28 11:31:21,229 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:31:21,229 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:21,229 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.tool_call, content_count=1
+2026-12-28 11:31:21,230 - omlx.scheduler - INFO - Using boundary cache snapshot for 845e4495-59d0-4ad0-b598-79777192ad87: storing 52820/53064 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 11:31:21,231 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.1ms/183, boundary_capture_sync=224.4ms/183, boundary_snapshot_save=454.1ms/183, cleanup_finished_sync=2.2ms/56, prefix_cache_lookup=60.1ms/56, prefix_cache_reconstruct=929.0ms/55, store_cache_main_boundary=44.6ms/56, store_cache_main_collect=0.6ms/56, store_cache_main_dispatch=3.6ms/56, store_cache_worker_sync=5.4ms/55
+2026-12-28 11:31:21,231 - omlx.api.parser_tool_calls - WARNING - Dropping malformed parser tool call 'tool_call': 1 validation error for FunctionCall
+arguments
+  Value error, arguments must be valid JSON, got parse error: Expecting ',' delimiter: line 1 column 347 (char 346). This usually means the client echoed a previous tool call with a malformed arguments value. Send arguments as a JSON-encoded object string like '{"location": "Tokyo"}'. Received: '{"calls": [{"name": "process_manage", "arguments": {"action": "wait", "session_id": "proc_7cc5afdd955a", "timeout": 1...' [type=value_error, input_value='{"calls": [{"name": "pro...7fd", "timeout": 120}}]', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error. arguments='{"calls": [{"name": "process_manage", "arguments": {"action": "wait", "session_id": "proc_7cc5afdd955a", "timeout": 1...'
+2026-12-28 11:31:21,232 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 242 tokens in 3.86s (80.2 tok/s), prompt: 52822, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.84s, stream_visible_ttft=0.87s
+2026-12-28 11:31:21,287 - omlx.scheduler - INFO - SSD prefetch for 950b157b-5773-439b-bf86-a4d8e17e5728 started: 102 blocks, 2.24 GB
+2026-12-28 11:31:21,391 - omlx.scheduler - INFO - SSD prefetch for 950b157b-5773-439b-bf86-a4d8e17e5728 done: 102/102 blocks, 2.21 GB in 0.1s (21627 MB/s)
+2026-12-28 11:31:21,453 - omlx.scheduler - INFO - Prefix cache restore for 950b157b-5773-439b-bf86-a4d8e17e5728: source=paged cached=52224 suffix=628 blocks=102 lookup=1.484ms reconstruct=59.810ms promote=True
+2026-12-28 11:31:21,615 - omlx.scheduler - INFO - Reserved prefill capacity for 52852 tokens across 18 caches (+0.05GB)
+2026-12-28 11:31:22,118 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:23,409 - omlx.adapter.harmony - INFO - parse_tool_calls input (107 tokens): '<|start|>assistant<|channel|>analysis<|message|>We need to finish building the code. The build is still running in background. We need to wait for the process to finish. Let\'s call process_manage to wait for session_id "proc_538d3ccfe7fd".<|end|><|start|>assistant<|channel|>commentary to=functions.t'...
+2026-12-28 11:31:23,409 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:31:23,409 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:23,409 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.tool_call, content_count=1
+2026-12-28 11:31:23,411 - omlx.scheduler - INFO - Using boundary cache snapshot for 950b157b-5773-439b-bf86-a4d8e17e5728: storing 52850/52957 tokens (tail terminal, 1 intermediate snapshots)
+2026-12-28 11:31:23,411 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.1ms/183, boundary_capture_sync=224.4ms/183, boundary_snapshot_save=454.1ms/183, cleanup_finished_sync=2.5ms/57, prefix_cache_lookup=61.6ms/57, prefix_cache_reconstruct=988.8ms/56, store_cache_main_boundary=45.5ms/57, store_cache_main_collect=0.6ms/57, store_cache_main_dispatch=3.6ms/57, store_cache_worker_sync=5.5ms/56
+2026-12-28 11:31:23,412 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 105 tokens in 2.13s (81.1 tok/s), prompt: 52852, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.83s, stream_visible_ttft=0.86s
+2026-12-28 11:31:23,476 - omlx.scheduler - INFO - SSD prefetch for 1554841b-f6cd-45f2-89f7-17fbb7ef8e1b started: 104 blocks, 2.27 GB
+2026-12-28 11:31:23,581 - omlx.scheduler - INFO - SSD prefetch for 1554841b-f6cd-45f2-89f7-17fbb7ef8e1b done: 104/104 blocks, 2.24 GB in 0.1s (21916 MB/s)
+2026-12-28 11:31:23,603 - omlx.scheduler - INFO - Prefix cache restore for 1554841b-f6cd-45f2-89f7-17fbb7ef8e1b: source=paged cached=52820 suffix=108 blocks=104 lookup=1.503ms reconstruct=20.694ms promote=True
+2026-12-28 11:31:23,772 - omlx.scheduler - INFO - Reserved prefill capacity for 52928 tokens across 18 caches (+0.03GB)
+2026-12-28 11:31:24,040 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:31:51,710 - omlx.adapter.harmony - INFO - parse_tool_calls input (2228 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked: "Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. P'...
+2026-12-28 11:31:51,712 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:31:51,712 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:31:51,712 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.write_file, content_count=1
+2026-12-28 11:31:51,713 - omlx.scheduler - INFO - Using boundary cache snapshot for 1554841b-f6cd-45f2-89f7-17fbb7ef8e1b: storing 54784/55154 tokens (block aligned, 3 intermediate snapshots)
+2026-12-28 11:31:51,714 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.2ms/187, boundary_capture_sync=229.3ms/187, boundary_snapshot_save=463.6ms/187, cleanup_finished_sync=2.6ms/58, prefix_cache_lookup=63.1ms/58, prefix_cache_reconstruct=1009.5ms/57, store_cache_main_boundary=46.3ms/58, store_cache_main_collect=0.6ms/58, store_cache_main_dispatch=3.7ms/58, store_cache_worker_sync=5.6ms/57
+2026-12-28 11:31:51,714 - omlx.api.parser_tool_calls - WARNING - Dropping malformed parser tool call 'write_file': 1 validation error for FunctionCall
+arguments
+  Value error, arguments must be valid JSON, got parse error: Expecting ',' delimiter: line 1 column 3088 (char 3087). This usually means the client echoed a previous tool call with a malformed arguments value. Send arguments as a JSON-encoded object string like '{"location": "Tokyo"}'. Received: '{"path":"main_test.go","content":"package main\\n\\nimport (\\n    \\"context\\"\\n    \\"encoding/json\\"\\n    \\"testing\\"\\n...' [type=value_error, input_value='{"path":"main_test.go","..."], "overwrite": false}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error. arguments='{"path":"main_test.go","content":"package main\\n\\nimport (\\n    \\"context\\"\\n    \\"encoding/json\\"\\n    \\"testing\\"\\n...'
+2026-12-28 11:31:51,715 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 2226 tokens in 28.24s (80.4 tok/s), prompt: 52928, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.57s, stream_visible_ttft=0.59s
+2026-12-28 11:31:51,816 - omlx.scheduler - INFO - SSD prefetch for 786a6e3d-ac24-44d2-b293-38e18f1c8804 started: 104 blocks, 2.27 GB
+2026-12-28 11:31:51,921 - omlx.scheduler - INFO - SSD prefetch for 786a6e3d-ac24-44d2-b293-38e18f1c8804 done: 104/104 blocks, 2.24 GB in 0.1s (21900 MB/s)
+2026-12-28 11:31:51,943 - omlx.scheduler - INFO - Prefix cache restore for 786a6e3d-ac24-44d2-b293-38e18f1c8804: source=paged cached=52820 suffix=137 blocks=104 lookup=1.464ms reconstruct=20.351ms promote=True
+2026-12-28 11:31:52,116 - omlx.scheduler - INFO - Reserved prefill capacity for 52957 tokens across 18 caches (+0.03GB)
+2026-12-28 11:31:52,278 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:32:01,541 - omlx.adapter.harmony - INFO - parse_tool_calls input (754 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asked:\n\n> Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2.'...
+2026-12-28 11:32:01,542 - omlx.adapter.harmony - INFO - Parsed 2 messages
+2026-12-28 11:32:01,542 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:32:01,542 - omlx.adapter.harmony - INFO - Message 1: channel=commentary, recipient=functions.process_manage, content_count=1
+2026-12-28 11:32:01,544 - omlx.scheduler - INFO - Using boundary cache snapshot for 786a6e3d-ac24-44d2-b293-38e18f1c8804: storing 53248/53709 tokens (block aligned, 0 intermediate snapshots)
+2026-12-28 11:32:01,545 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.3ms/188, boundary_capture_sync=230.5ms/188, boundary_snapshot_save=466.7ms/188, cleanup_finished_sync=2.6ms/59, prefix_cache_lookup=64.6ms/59, prefix_cache_reconstruct=1029.9ms/58, store_cache_main_boundary=47.3ms/59, store_cache_main_collect=0.6ms/59, store_cache_main_dispatch=3.7ms/59, store_cache_worker_sync=5.7ms/58
+2026-12-28 11:32:01,546 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 752 tokens in 9.79s (81.1 tok/s), prompt: 52957, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.52s, stream_visible_ttft=0.54s
+2026-12-28 11:32:01,623 - omlx.scheduler - INFO - SSD prefetch for c2702ec8-d006-4675-a058-1e3dd5840988 started: 104 blocks, 2.27 GB
+2026-12-28 11:32:01,728 - omlx.scheduler - INFO - SSD prefetch for c2702ec8-d006-4675-a058-1e3dd5840988 done: 104/104 blocks, 2.24 GB in 0.1s (21853 MB/s)
+2026-12-28 11:32:01,750 - omlx.scheduler - INFO - Prefix cache restore for c2702ec8-d006-4675-a058-1e3dd5840988: source=paged cached=52820 suffix=212 blocks=104 lookup=1.506ms reconstruct=20.670ms promote=True
+2026-12-28 11:32:01,923 - omlx.scheduler - INFO - Reserved prefill capacity for 53032 tokens across 18 caches (+0.04GB)
+2026-12-28 11:32:02,096 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:32:40,290 - omlx.adapter.harmony - INFO - parse_tool_calls input (3064 tokens): '<|start|>assistant<|channel|>analysis<|message|>The user asks:\n\n> Build a working infrastructure engineering benchmark project in this directory. Implement an AWS multi-account tag compliance pipeline using CloudTrail API events delivered through EventBridge to SQS and a Go Lambda using AWS SDK v2. '...
+2026-12-28 11:32:40,292 - omlx.adapter.harmony - INFO - Parsed 3 messages
+2026-12-28 11:32:40,292 - omlx.adapter.harmony - INFO - Message 0: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:32:40,292 - omlx.adapter.harmony - INFO - Message 1: channel=analysis, recipient=None, content_count=1
+2026-12-28 11:32:40,292 - omlx.adapter.harmony - INFO - Message 2: channel=commentary, recipient=functions.patch, content_count=1
+2026-12-28 11:32:40,294 - omlx.scheduler - INFO - Using boundary cache snapshot for c2702ec8-d006-4675-a058-1e3dd5840988: storing 55808/56094 tokens (block aligned, 5 intermediate snapshots)
+2026-12-28 11:32:40,294 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.4ms/194, boundary_capture_sync=238.0ms/194, boundary_snapshot_save=481.3ms/194, cleanup_finished_sync=2.6ms/60, prefix_cache_lookup=66.1ms/60, prefix_cache_reconstruct=1050.6ms/59, store_cache_main_boundary=48.1ms/60, store_cache_main_collect=0.6ms/60, store_cache_main_dispatch=3.8ms/60, store_cache_worker_sync=5.9ms/59
+2026-12-28 11:32:40,295 - omlx.server - INFO - Chat completion: model=gpt-oss-120b-MXFP4-Q4, 3062 tokens in 38.67s (80.2 tok/s), prompt: 53032, finish_reason=tool_calls, max_tokens=32768, request_max_tokens=None, stream_model_ttft=0.47s, stream_visible_ttft=0.50s
+2026-12-28 11:32:40,400 - omlx.scheduler - INFO - SSD prefetch for 89c83aea-5cd3-4116-a419-484e83af7b33 started: 104 blocks, 2.27 GB
+2026-12-28 11:32:40,503 - omlx.scheduler - INFO - SSD prefetch for 89c83aea-5cd3-4116-a419-484e83af7b33 done: 104/104 blocks, 2.24 GB in 0.1s (22122 MB/s)
+2026-12-28 11:32:40,526 - omlx.scheduler - INFO - Prefix cache restore for 89c83aea-5cd3-4116-a419-484e83af7b33: source=paged cached=52820 suffix=921 blocks=104 lookup=1.521ms reconstruct=21.243ms promote=True
+2026-12-28 11:32:40,701 - omlx.scheduler - INFO - Reserved prefill capacity for 53741 tokens across 18 caches (+0.06GB)
+2026-12-28 11:32:41,169 - omlx.adapter.harmony - INFO - Harmony parser initialized: 7 special tokens, 2 stop tokens
+2026-12-28 11:32:46,653 - omlx.engine.batched - INFO - [stream_generate] Aborting request 89c83aea-5cd3-4116-a419-484e83af7b33 (finished_normally=False)
+2026-12-28 11:32:46,662 - omlx.scheduler - INFO - Using prompt boundary cache snapshot for 89c83aea-5cd3-4116-a419-484e83af7b33: storing 53760/54187 tokens after scheduler-side stop (prompt + output, 1 intermediate snapshots)
+2026-12-28 11:32:46,662 - omlx.scheduler - INFO - Cache phase timings: boundary_capture_extract=4.4ms/195, boundary_capture_sync=239.2ms/195, boundary_snapshot_save=483.7ms/195, cleanup_finished_sync=3.8ms/61, prefix_cache_lookup=67.6ms/61, prefix_cache_reconstruct=1071.8ms/60, store_cache_main_boundary=48.1ms/61, store_cache_main_collect=0.6ms/61, store_cache_main_dispatch=3.9ms/61, store_cache_worker_sync=6.0ms/60
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-12-28 11:32:46,818 - omlx.process_memory_enforcer - INFO - Process memory enforcer stopped
+2026-12-28 11:32:46,818 - omlx.server - INFO - Process memory enforcer stopped
+2026-12-28 11:32:46,818 - omlx.admin.hf_downloader - INFO - HF Downloader shut down
+2026-12-28 11:32:46,818 - omlx.server - INFO - HF Downloader stopped
+2026-12-28 11:32:46,818 - omlx.admin.ms_downloader - INFO - MS Downloader shut down
+2026-12-28 11:32:46,818 - omlx.server - INFO - MS Downloader stopped
+2026-12-28 11:32:46,818 - omlx.engine_pool - INFO - Unloading model: gpt-oss-120b-MXFP4-Q4 (immediate abort)
+2026-12-28 11:32:46,818 - omlx.engine_core - INFO - Engine stopped
+2026-12-28 11:32:46,818 - omlx.scheduler - INFO - Scheduler shutdown initiated...
+2026-12-28 11:32:46,819 - omlx.cache.paged_ssd_cache - INFO - Shutting down PagedSSDCacheManager...
+2026-12-28 11:32:46,819 - omlx.scheduler - INFO - Scheduler shutdown completed
+2026-12-28 11:32:46,819 - omlx.cache.paged_cache - INFO - PagedCacheManager cleared (reset to 256 initial blocks)
+2026-12-28 11:32:46,865 - omlx.scheduler - INFO - Deep reset completed - all caches cleared
+2026-12-28 11:32:46,945 - omlx.engine.batched - INFO - BatchedEngine stopped
+2026-12-28 11:32:47,680 - omlx.engine_pool - INFO - Unloaded model: gpt-oss-120b-MXFP4-Q4, freed=58.05GB (expected>=57.90GB), active_memory: 1.03KB (settled)
+2026-12-28 11:32:47,745 - omlx.engine_pool - INFO - Engine pool shutdown complete
+2026-12-28 11:32:47,746 - omlx.server - INFO - Engine pool shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5671]

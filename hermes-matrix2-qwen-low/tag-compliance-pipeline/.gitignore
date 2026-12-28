@@ -1,0 +1,5 @@
+build/
+*.zip
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate*

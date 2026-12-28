@@ -1,0 +1,11 @@
+ok  	github.com/example/tag-compliance-pipeline/cmd/tag-compliance	1.141s
+?   	github.com/example/tag-compliance-pipeline/internal/applier	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.089s
+ok  	github.com/example/tag-compliance-pipeline/internal/dedup	1.155s
+?   	github.com/example/tag-compliance-pipeline/internal/lambdasqs	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/logging	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/models	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.459s
+ok  	github.com/example/tag-compliance-pipeline/internal/policy	1.095s
+ok  	github.com/example/tag-compliance-pipeline/internal/resolver	1.107s
+exit=0

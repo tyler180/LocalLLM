@@ -1,0 +1,61 @@
+{
+  "version": "0",
+  "id": "eb-1001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T08:00:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "eventID": "evt-runinstances-multi-0001",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA1234567890:deploy-bot",
+      "arn": "arn:aws:sts::111111111111:assumed-role/PlatformAdmin/session-20261228",
+      "accountId": "111111111111",
+      "accessKeyId": "ASIAEXAMPLE",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROA1234567890",
+          "arn": "arn:aws:iam::111111111111:role/PlatformAdmin",
+          "accountId": "111111111111"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T07:59:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "console.ec2.amazonaws.com",
+    "requestParameters": {
+      "minCount": 1,
+      "maxCount": 3,
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tagSet": {
+            "items": [
+              {"Key": "managedby", "Value": "platform-team"},
+              {"Key": "Name", "Value": "web-server"}
+            ]
+          }
+        }
+      ]
+    },
+    "responseElements": {
+      "requestId": "req-abc",
+      "instancesSet": {
+        "items": [
+          {"instanceId": "i-0aaa1111111111aaa", "imageId": "ami-0123456789abcdef0"},
+          {"instanceId": "i-0bbb2222222222bbb", "imageId": "ami-0123456789abcdef0"},
+          {"instanceId": "i-0ccc3333333333ccc", "imageId": "ami-0123456789abcdef0"}
+        ]
+      }
+    },
+    "additionalEventData": {},
+    "recipientAccountId": "111111111111"
+  }
+}

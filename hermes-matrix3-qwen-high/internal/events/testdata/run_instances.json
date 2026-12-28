@@ -1,0 +1,80 @@
+{
+  "version": "0",
+  "id": "9f2c4c1a-0d3e-4f5a-8b6c-1d2e3f4a5b6c",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-28T10:15:30Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAJ7EXAMPLEID:session-deploy-01",
+      "arn": "arn:aws:sts::111111111111:assumed-role/PlatformDeployRole/session-deploy-01",
+      "accountId": "111111111111",
+      "accessKeyId": "ASIAEXAMPLEKEY",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAJ7EXAMPLEID",
+          "arn": "arn:aws:iam::111111111111:role/PlatformDeployRole",
+          "accountId": "111111111111"
+        },
+        "attributes": {
+          "creationDate": "2026-12-28T10:10:00Z",
+          "mfaAuthenticated": "true"
+        }
+      },
+      "invokedBy": null
+    },
+    "eventTime": "2026-12-28T10:15:29Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "deploy-tool/2.4",
+    "requestParameters": {
+      "minCount": 2,
+      "maxCount": 2,
+      "instanceType": "m5.large",
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            {"key": "Name", "value": "web-server"},
+            {"key": "managedby", "value": "terraform"},
+            {"key": "team", "value": "platform"}
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0123456789abcdef0",
+            "instanceType": "m5.large",
+            "state": {"code": 0, "name": "pending"}
+          },
+          {
+            "instanceId": "i-0abcdef0123456789",
+            "instanceType": "m5.large",
+            "state": {"code": 0, "name": "pending"}
+          }
+        ]
+      }
+    },
+    "additionalEventData": {
+      "SignatureVersion": "SigV4",
+      "HostId": "host-example"
+    },
+    "requestID": "req-example-1",
+    "eventID": "evt-example-1",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "111111111111"
+  }
+}

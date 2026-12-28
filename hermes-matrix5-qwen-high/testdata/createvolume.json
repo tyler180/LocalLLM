@@ -1,0 +1,42 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAEXAMPLE1234567890",
+    "arn": "arn:aws:iam::222222222222:user/ci-deployer",
+    "accountId": "222222222222",
+    "accessKeyId": "AKIAEXAMPLE1234567890",
+    "userName": "ci-deployer"
+  },
+  "eventTime": "2026-12-28T14:07:03Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "CreateVolume",
+  "awsRegion": "us-west-2",
+  "sourceIPAddress": "198.51.100.7",
+  "userAgent": "aws-cli/2.15.0",
+  "requestParameters": {
+    "availabilityZone": "us-west-2b",
+    "size": 100,
+    "volumeType": "gp3",
+    "encrypted": true,
+    "tagSpecifications": [
+      {
+        "resourceType": "volume",
+        "tags": [
+          { "Key": "Name", "Value": "data-vol" }
+        ]
+      }
+    ]
+  },
+  "responseElements": {
+    "volumeId": "vol-0fedcba9876543210",
+    "size": 100
+  },
+  "requestID": "6c2d0e87-2222-4c7d-8c9b-2a3b4c5d6e7f",
+  "eventID": "d5c8e0b3-4f6a-5b7c-9d8e-2f3a4b5c6d7e",
+  "eventType": "AwsApiCall",
+  "managementEvent": true,
+  "recipientAccountId": "222222222222",
+  "readOnly": false,
+  "eventCategory": "Management"
+}

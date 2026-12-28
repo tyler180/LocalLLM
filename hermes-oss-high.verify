@@ -1,0 +1,35 @@
+./README.md
+./go.mod
+./go.sum
+./lambda-main
+./lambda.zip
+./lambda_test.go
+./main.go
+./terraform/.terraform.lock.hcl
+./terraform/eventbridge.tf
+./terraform/iam.tf
+./terraform/outputs.tf
+./terraform/provider.tf
+./terraform/sqs.tf
+./terraform/variables.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high go test -timeout 30s -count=1 -race ./...
+ok  	tagcompliance	1.131s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high/terraform terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 5.100.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v5.100.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-oss-high/terraform terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

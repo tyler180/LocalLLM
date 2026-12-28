@@ -1,0 +1,21 @@
+project,seconds,output_tokens,decode_tok_s,checks
+hermes-matrix1-glimmer-high,1014,47773,53.8,Pass
+hermes-matrix1-glimmer-low,465,21586,55.0,Pass
+hermes-matrix1-qwen-high,1020,148231,162.8,Pass
+hermes-matrix1-qwen-low,833,118802,162.8,Pass
+hermes-matrix2-glimmer-high,1080,46198,53.3,Pass
+hermes-matrix2-glimmer-low,474,20781,55.0,Pass
+hermes-matrix2-qwen-high,839,115139,160.6,Pass
+hermes-matrix2-qwen-low,586,71070,160.6,Pass
+hermes-matrix3-glimmer-high,843,40722,53.7,Pass
+hermes-matrix3-glimmer-low,349,16433,55.6,Pass
+hermes-matrix3-qwen-high,1052,134860,158.6,race
+hermes-matrix3-qwen-low,612,77875,160.4,Pass
+hermes-matrix4-glimmer-high,892,42179,53.7,Pass
+hermes-matrix4-glimmer-low,332,15758,55.7,Pass
+hermes-matrix4-qwen-high,955,143836,158.1,"agent error, go vet missing, go test missing, terraform validate missing, go.mod missing, .tf missing, README missing, format, race, ZIP missing, no TF resources"
+hermes-matrix4-qwen-low,1202,76943,162.0,"timeout, README missing, format, check, ZIP missing"
+hermes-matrix5-glimmer-high,1014,49650,53.6,Pass
+hermes-matrix5-glimmer-low,503,23847,55.0,Pass
+hermes-matrix5-qwen-high,1165,162722,161.8,Pass
+hermes-matrix5-qwen-low,783,106049,159.3,Pass

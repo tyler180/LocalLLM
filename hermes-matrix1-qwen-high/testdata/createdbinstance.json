@@ -1,0 +1,37 @@
+{
+  "eventVersion": "1.09",
+  "userIdentity": {
+    "type": "AssumedRole",
+    "principalId": "AROA9876543210:analyst",
+    "arn": "arn:aws:sts::333333333333:assumed-role/DataAnalystRole/analyst",
+    "accountId": "333333333333",
+    "accessKeyId": "ASIAEXAMPLE2",
+    "sessionContext": {
+      "sessionIssuer": {
+        "type": "Role",
+        "principalId": "AROA9876543210",
+        "arn": "arn:aws:iam::333333333333:role/DataAnalystRole",
+        "accountId": "333333333333",
+        "userName": "DataAnalystRole"
+      }
+    }
+  },
+  "eventTime": "2026-12-22T14:15:00Z",
+  "eventSource": "rds.amazonaws.com",
+  "eventName": "CreateDBInstance",
+  "awsRegion": "us-west-2",
+  "sourceIPAddress": "192.0.2.44",
+  "requestParameters": {
+    "dBInstanceIdentifier": "analytics-warehouse-01",
+    "dBInstanceClass": "db.r6g.large",
+    "allocatedStorage": "200",
+    "engine": "postgres",
+    "tags": []
+  },
+  "responseElements": {
+    "dBInstanceIdentifier": "analytics-warehouse-01",
+    "dBInstanceArn": "arn:aws:rds:us-west-2:333333333333:db:analytics-warehouse-01"
+  },
+  "eventID": "770e8400-e29b-41d4-a716-446655440002",
+  "readOnly": false
+}

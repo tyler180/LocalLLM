@@ -1,0 +1,3 @@
+/Users/tylermclean/local-llm/tag-trial/hermes-matrix4-qwen-high terraform fmt -check -recursive
+exit=0
+verify script exit=0

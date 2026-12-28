@@ -1,0 +1,12 @@
+# Build artifacts
+dist/
+terraform/modules/*/.build/
+
+# Terraform state (never commit state; it can contain sensitive values)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# OS noise
+.DS_Store

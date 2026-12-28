@@ -1,0 +1,51 @@
+./go.mod
+./go.sum
+./lambda/bootstrap
+./lambda/bootstrap.zip
+./lambda/main.go
+./lambda/main_test.go
+./tag_compliance
+./terraform/lambda_role.tf
+./terraform/main.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium gofmt -l .
+lambda/main_test.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium go test -timeout 30s -count=1 -race ./...
+ok  	example.com/tag-compliance/lambda	1.132s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium terraform fmt -check -recursive
+terraform/lambda_role.tf
+terraform/main.tf
+exit=3
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium/terraform terraform init -input=false -backend=false -no-color
+
+Error: Terraform encountered problems during initialisation, including problems
+with the configuration, described below.
+
+The Terraform configuration must be valid before initialization so that
+Terraform can determine which modules and providers need to be installed.
+
+
+Error: Duplicate resource "aws_lambda_function" configuration
+
+  on main.tf line 64:
+  64: resource "aws_lambda_function" "tag_compliance" {
+
+A aws_lambda_function resource named "tag_compliance" was already declared at
+lambda_role.tf:42,1-48. Resource names must be unique per type in each
+module.
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-omlx-medium/terraform terraform validate -no-color
+
+Error: Duplicate resource "aws_lambda_function" configuration
+
+  on main.tf line 64:
+  64: resource "aws_lambda_function" "tag_compliance" {
+
+A aws_lambda_function resource named "tag_compliance" was already declared at
+lambda_role.tf:42,1-48. Resource names must be unique per type in each
+module.
+exit=1
+verify script exit=0

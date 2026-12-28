@@ -1,0 +1,39 @@
+{
+  "version": "0",
+  "id": "cbf9f0a1-dddd-eeee-ffff-000011112222",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "arn": "arn:aws:sts::444455556666:assumed-role/db-automator/run-42",
+      "accountId": "444455556666",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "arn": "arn:aws:iam::444455556666:role/db-automator",
+          "sessionName": "run-42"
+        }
+      }
+    },
+    "eventTime": "2026-12-28T10:10:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "eventID": "ev-createdbinstance-1",
+    "requestParameters": {
+      "dBInstance": {
+        "dBInstanceIdentifier": "orders-db-prod",
+        "allocatedStorage": "100",
+        "tags": [{"Key": "Name", "Value": "orders-db"}]
+      }
+    },
+    "responseElements": {
+      "dBInstance": {
+        "dBInstanceIdentifier": "orders-db-prod",
+        "dBInstanceArn": "arn:aws:rds:us-west-2:444455556666:db:orders-db-prod"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": "0",
+  "id": "cbf9f0a1-7777-8888-9999-aaaabbbbcccc",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "arn": "arn:aws:iam::222233334444:user/ci-deployer",
+      "accountId": "222233334444",
+      "accessKeyId": "AKIAEXAMPLE"
+    },
+    "eventTime": "2026-12-28T10:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "eventID": "ev-createvolume-1",
+    "responseElements": {
+      "volumeId": "vol-0deadbeefcafe1234",
+      "tagSet": [{"Key": "Name", "Value": "data-vol"}]
+    }
+  }
+}

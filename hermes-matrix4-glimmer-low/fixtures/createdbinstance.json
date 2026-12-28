@@ -1,0 +1,1 @@
+{"detail":{"eventName":"CreateDBInstance","eventID":"evt-rds-1","awsRegion":"eu-west-1","recipientAccountId":"222222222222","userIdentity":{"type":"IAMUser","accountId":"222222222222","userName":"bob"},"requestParameters":{},"responseElements":{"DBInstanceIdentifier":"mydb"}}}
