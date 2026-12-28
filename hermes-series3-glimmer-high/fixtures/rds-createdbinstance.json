@@ -1,0 +1,40 @@
+{
+  "version": "1",
+  "id": "eb-envelope-createdbinstance-001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "222233334444",
+  "time": "2026-12-27T20:20:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "arn:aws:iam::222233334444:user/bob",
+      "arn": "arn:aws:iam::222233334444:user/bob",
+      "accountId": "222233334444"
+    },
+    "eventTime": "2026-12-27T20:20:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.40",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "DBInstanceIdentifier": "orders-db",
+      "DBInstanceClass": "db.t3.micro",
+      "Engine": "postgres",
+      "MasterUsername": "dbadmin"
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db",
+      "DBInstanceClass": "db.t3.micro",
+      "Engine": "postgres",
+      "DBInstanceStatus": "creating"
+    },
+    "recipientAccountId": "222233334444",
+    "eventID": "55555555-5555-5555-5555-555555555555",
+    "readOnly": false,
+    "eventType": "AwsApiCall"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "account": "999988887777",
+  "region": "us-east-1",
+  "detail": {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "IAMUser",
+      "accountId": "999988887777",
+      "userName": "mallory"
+    },
+    "responseElements": {
+      "instancesSet": { "items": [ { "instanceId": "i-0bbbb222cccc3333d" } ] }
+    },
+    "eventID": "evt-unmapped-001"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": "0",
+  "id": "evt-createvolume-0001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "time": "2026-12-27T12:05:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE",
+      "arn": "arn:aws:iam::111111111111:user/tyler",
+      "accountId": "111111111111",
+      "accessKeyId": "AKIAEXAMPLE",
+      "userName": "tyler"
+    },
+    "eventTime": "2026-12-27T12:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.7",
+    "userAgent": "aws-cli/2.15.0",
+    "requestParameters": {
+      "availabilityZone": "us-east-1a",
+      "size": 40,
+      "volumeType": "gp3",
+      "tagSpecifications": [
+        {
+          "resourceType": "volume",
+          "tags": [
+            { "Key": "Name", "Value": "backup-data" }
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "volumeId": "vol-0abc1234567890def"
+    },
+    "requestID": "req-0002",
+    "eventID": "ev-createvolume-0001",
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "111111111111"
+  }
+}

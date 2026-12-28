@@ -1,0 +1,9 @@
+ok  	github.com/example/tag-compliance-pipeline/cmd/lambda	1.148s
+ok  	github.com/example/tag-compliance-pipeline/internal/errs	1.095s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.103s
+ok  	github.com/example/tag-compliance-pipeline/internal/identity	1.087s
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	4.653s
+ok  	github.com/example/tag-compliance-pipeline/internal/policy	1.091s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagger	1.104s
+?   	github.com/example/tag-compliance-pipeline/internal/taggertest	[no test files]
+exit=0

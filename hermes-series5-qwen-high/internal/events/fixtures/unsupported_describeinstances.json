@@ -1,0 +1,23 @@
+{
+  "version": "0",
+  "id": "e9a0f1b2-4c5d-6e7f-8a9b-0c1d2e3f4a5b",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:15:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLEUSERID",
+      "arn": "arn:aws:iam::111111111111:user/reader",
+      "accountId": "111111111111"
+    },
+    "eventTime": "2026-12-27T12:15:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "readOnly": true
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": "0",
+  "id": "a1b2c3d4-0000-4000-8000-000000000004",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:15:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AutoScaling",
+      "arn": "arn:aws:autoscaling:us-east-1:111111111111:autoScalingGroup:1234:autoScalingGroupName/web-tier-asg",
+      "accountId": "111111111111"
+    },
+    "eventTime": "2026-12-27T12:15:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "autoscaling.amazonaws.com",
+    "userAgent": "auto-scaling.amazonaws.com",
+    "requestParameters": {
+      "instanceType": "t3.medium",
+      "minCount": 1,
+      "maxCount": 1,
+      "launchTemplate": {
+        "launchTemplateSpecification": {
+          "launchTemplateId": "lt-0abc123",
+          "version": "$Latest"
+        }
+      }
+    },
+    "responseElements": {
+      "requestId": "7a6b5c4d-1111-2222-3333-444455556666",
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0asg1111asg2222",
+            "instanceType": "t3.medium"
+          }
+        ]
+      }
+    },
+    "readOnly": false
+  }
+}

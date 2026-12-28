@@ -1,0 +1,46 @@
+{
+  "version": "0",
+  "id": "evt-createdbinstance-0004",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T12:15:00Z",
+  "region": "eu-west-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROADC:dba-automation",
+      "arn": "arn:aws:sts::333333333333:assumed-role/DatabaseAdminRole/dba-automation",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "arn": "arn:aws:iam::333333333333:role/DatabaseAdminRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:15:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "eu-west-1",
+    "requestID": "8d4e5f6a-0004-4b8c-9d2e-3f4a5b6c7d8e",
+    "requestParameters": {
+      "dbInstanceIdentifier": "orders-prod-01",
+      "dbInstanceClass": "db.r6g.large",
+      "engine": "postgres",
+      "tags": [
+        {"Key": "Name", "Value": "orders-prod-01"}
+      ]
+    },
+    "responseElements": {
+      "dbInstanceIdentifier": "orders-prod-01",
+      "dbInstance": {
+        "dbInstanceIdentifier": "orders-prod-01",
+        "dbInstanceArn": "arn:aws:rds:eu-west-1:333333333333:db:orders-prod-01",
+        "dbInstanceStatus": "available"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+?   	example.com/tag-compliance-pipeline/cmd/processor	[no test files]
+ok  	example.com/tag-compliance-pipeline/internal/awsclient	1.102s
+ok  	example.com/tag-compliance-pipeline/internal/compliance	1.119s
+ok  	example.com/tag-compliance-pipeline/internal/config	1.095s
+ok  	example.com/tag-compliance-pipeline/internal/events	1.096s
+ok  	example.com/tag-compliance-pipeline/internal/processor	1.233s
+exit=0

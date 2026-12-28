@@ -1,0 +1,51 @@
+{
+  "version": "0",
+  "id": "f1d2c3a4-1111-4222-8333-111111111111",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111122223333",
+  "time": "2026-12-27T21:00:00Z",
+  "region": "us-east-1",
+  "resources": [
+    { "type": "AWS::EC2::Instance", "ResourceName": "i-0aaaa111bbbb2222c" },
+    { "type": "AWS::EC2::Instance", "ResourceName": "i-0cccc333dddd4444e" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA111122223333:alice",
+      "arn": "arn:aws:sts::111122223333:assumed-role/DevOps/alice",
+      "accountId": "111122223333",
+      "sessionContext": {
+        "sessionName": "alice",
+        "assumedRoleId": "AROA111122223333:alice"
+      }
+    },
+    "eventTime": "2026-12-27T21:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "instanceType": "t3.micro",
+      "imageId": "ami-0123456789abcdef0",
+      "minCount": 1,
+      "maxCount": 2
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          { "instanceId": "i-0aaaa111bbbb2222c", "instanceState": { "name": "pending" } },
+          { "instanceId": "i-0cccc333dddd4444e", "instanceState": { "name": "pending" } }
+        ]
+      },
+      "reservationId": "r-0123456789abcdef0"
+    },
+    "eventID": "evt-runinstances-001",
+    "readOnly": false,
+    "eventType": "AWS API Call",
+    "recipientAccountId": "111122223333"
+  }
+}

@@ -1,0 +1,7 @@
+?   	tagcompliance/cmd/tag-compliance-lambda	[no test files]
+?   	tagcompliance/internal/awsapi	[no test files]
+ok  	tagcompliance/internal/config	1.081s
+ok  	tagcompliance/internal/events	1.090s
+ok  	tagcompliance/internal/identity	1.082s
+ok  	tagcompliance/internal/pipeline	1.178s
+exit=0

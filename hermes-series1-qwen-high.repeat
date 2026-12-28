@@ -1,0 +1,6 @@
+?   	tagpipeline/cmd/tag-lambda	[no test files]
+ok  	tagpipeline/internal/config	1.077s
+ok  	tagpipeline/internal/events	1.089s
+ok  	tagpipeline/internal/pipeline	2.081s
+ok  	tagpipeline/internal/tagger	1.111s
+exit=0

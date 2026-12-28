@@ -1,0 +1,1 @@
+{"detail": {"eventID": "evt-vol-1", "eventName": "CreateVolume", "awsRegion": "us-west-2", "source": "ec2.amazonaws.com", "userIdentity": {"type": "IAMUser", "principalId": "bob", "accountId": "222222222222"}, "responseElements": {"volumeId": "vol-0ccc"}}}

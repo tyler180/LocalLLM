@@ -1,0 +1,39 @@
+{
+  "id": "evt-0003",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T12:02:00Z",
+  "region": "us-west-2",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA9876:tf-session",
+      "arn": "arn:aws:sts::333333333333:assumed-role/TerraformExecutionRole/terraform-2026",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "arn": "arn:aws:iam::333333333333:role/TerraformExecutionRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:01:55Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceClass": "db.r6g.large",
+      "engine": "postgres",
+      "tags": [
+        {"Key": "Name", "Value": "orders-db"},
+        {"Key": "managedby", "Value": "team-orders"}
+      ]
+    },
+    "responseElements": {"dBInstanceIdentifier": "orders-db-prod"},
+    "eventID": "66666666-7777-8888-9999-aaaaaaaaaaaa",
+    "readOnly": false
+  }
+}

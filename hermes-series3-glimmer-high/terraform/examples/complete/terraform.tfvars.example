@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars and replace the placeholder account IDs with
+# real ones. Never commit real account IDs to a public repository.
+central_account_id = "000000000000"
+central_region     = "us-west-2"
+
+source_accounts = {
+  dev = {
+    account_id  = "111122223333"
+    environment = "dev"
+    region      = "us-west-2"
+  }
+  qa = {
+    account_id  = "222233334444"
+    environment = "qa"
+    region      = "us-east-1"
+  }
+  prod = {
+    account_id  = "333344445555"
+    environment = "prod"
+    region      = "eu-west-1"
+  }
+}
+
+dry_run = true

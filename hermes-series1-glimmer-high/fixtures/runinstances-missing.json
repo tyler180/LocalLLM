@@ -1,0 +1,18 @@
+{
+  "account": "111122223333",
+  "region": "us-east-1",
+  "detail": {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "IAMUser",
+      "accountId": "111122223333",
+      "userName": "alice"
+    },
+    "responseElements": {
+      "instancesSet": { "items": [ { "instanceId": "i-0missing0000000000" } ] }
+    },
+    "eventID": "evt-missing-001"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "evt-bad-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:03:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111111111111:user/bob", "accountId": "111111111111"},
+    "eventTime": "2026-12-27T12:02:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": "NOT-JSON",
+    "eventID": "bad-event-1",
+    "readOnly": false
+  }
+}

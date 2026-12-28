@@ -1,0 +1,1 @@
+{"detail": {"eventID": "evt-conflict-1", "eventName": "RunInstances", "awsRegion": "us-east-1", "source": "ec2.amazonaws.com", "userIdentity": {"type": "IAMUser", "principalId": "dave", "accountId": "111111111111"}, "responseElements": {"instancesSet": {"items": [{"instanceId": "i-conflict"}]}}}}

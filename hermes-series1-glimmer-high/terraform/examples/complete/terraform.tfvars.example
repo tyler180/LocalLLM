@@ -1,0 +1,14 @@
+# Example tfvars. Copy to terraform.tfvars and edit before `terraform apply`.
+# Account IDs below are placeholders matching the repository fixtures.
+
+aws_region = "us-east-1"
+name_prefix = "tag-compliance"
+dry_run = true
+
+account_env_mappings = {
+  "111122223333" = "dev"
+  "444455556666" = "qa"
+  "777788889999" = "prod"
+}
+
+# alarm_actions = ["arn:aws:sns:us-east-1:111122223333:tag-compliance-alerts"]

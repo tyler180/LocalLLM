@@ -1,0 +1,12 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/config	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/dedup	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/events	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/identity	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/logx	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/model	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/pipeline	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/policy	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/retry	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/tagger	[no test files]
+exit=0

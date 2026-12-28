@@ -1,0 +1,1 @@
+{"detail-type":"AWS API Call via CloudTrail","source":"aws.ec2","detail":{"eventID":"evt-vol-001","eventName":"CreateVolume","eventSource":"aws.ec2","awsRegion":"us-east-1","userIdentity":{"type":"IAMUser","accountId":"222222222222","principalId":"arn:aws:iam::222222222222:user/alice","userName":"alice"},"responseElements":{"volumeId":"vol-0bbb111"}}}

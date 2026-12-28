@@ -1,0 +1,50 @@
+{
+  "id": "evt-0001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:00:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA1234567890:deploy-session",
+      "arn": "arn:aws:sts::111111111111:assumed-role/OrganizationAccountAccessRole/ci-deploy",
+      "accountId": "111111111111",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "arn": "arn:aws:iam::111111111111:role/OrganizationAccountAccessRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T11:59:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": {
+      "minCount": 2,
+      "maxCount": 2,
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            {"Key": "Name", "Value": "web-tier"},
+            {"Key": "managedby", "Value": "team-platform"}
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {"instanceId": "i-0aaa1111bbbb2222"},
+          {"instanceId": "i-0cccc3333dddd4444"}
+        ]
+      }
+    },
+    "eventID": "d290f1ee-6c54-4b01-90e6-d701748f0851",
+    "readOnly": false
+  }
+}

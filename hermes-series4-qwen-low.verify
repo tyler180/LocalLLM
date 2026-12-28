@@ -1,0 +1,53 @@
+./cmd/tag-compliance-lambda/main.go
+./go.mod
+./go.sum
+./internal/awsapi/awsapi.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/events/testdata/createdbinstance.json
+./internal/events/testdata/createvolume.json
+./internal/events/testdata/failedapicall.json
+./internal/events/testdata/runinstances.json
+./internal/identity/identity.go
+./internal/identity/identity_test.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./terraform/modules/tag-compliance-pipeline/variables.tf
+./terraform/modules/tag-compliance-pipeline/versions.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance/cmd/tag-compliance-lambda	[no test files]
+?   	tagcompliance/internal/awsapi	[no test files]
+ok  	tagcompliance/internal/config	1.081s
+ok  	tagcompliance/internal/events	1.078s
+ok  	tagcompliance/internal/identity	1.076s
+ok  	tagcompliance/internal/pipeline	1.131s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low/terraform/modules/tag-compliance-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/archive versions matching ">= 2.4.0"...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/archive v2.8.1...
+- Installed hashicorp/archive v2.8.1 (signed by HashiCorp)
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-low/terraform/modules/tag-compliance-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

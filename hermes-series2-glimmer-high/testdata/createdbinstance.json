@@ -1,0 +1,33 @@
+{
+  "version": "0",
+  "id": "evt-createdb-1",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T12:10:00Z",
+  "region": "eu-west-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.11",
+    "eventTime": "2026-12-27T12:10:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "203.0.113.12",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "333333333333:db-deploy-role:session-9",
+      "arn": "arn:aws:sts::333333333333:assumed-role/db-deploy-role/session-9",
+      "accountId": "333333333333"
+    },
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-db",
+      "dBInstanceClass": "db.t3.micro",
+      "engine": "postgres"
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db",
+      "dBInstanceArn": "arn:aws:rds:eu-west-1:333333333333:db:orders-db"
+    }
+  }
+}

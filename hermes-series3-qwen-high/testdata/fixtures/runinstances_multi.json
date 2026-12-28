@@ -1,0 +1,36 @@
+{
+  "version": "0",
+  "id": "a1b2c3d4-0002-4a5b-9c8d-000000000002",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-27T12:05:00Z",
+  "region": "eu-west-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE",
+      "arn": "arn:aws:iam::222222222222:user/deployer",
+      "accountId": "222222222222"
+    },
+    "eventTime": "2026-12-27T12:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "eu-west-1",
+    "requestParameters": {
+      "minCount": 3,
+      "maxCount": 3
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          { "instanceId": "i-0aaa1111111111111" },
+          { "instanceId": "i-0bbb2222222222222" },
+          { "instanceId": "i-0ccc3333333333333" }
+        ]
+      }
+    }
+  }
+}

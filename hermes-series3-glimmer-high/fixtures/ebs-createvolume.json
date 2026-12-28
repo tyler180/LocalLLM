@@ -1,0 +1,39 @@
+{
+  "version": "1",
+  "id": "eb-envelope-createvolume-001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "333344445555",
+  "time": "2026-12-27T20:15:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "DataRole:data-session-7",
+      "arn": "arn:aws:sts::333344445555:assumed-role/DataRole/data-session-7",
+      "accountId": "333344445555"
+    },
+    "eventTime": "2026-12-27T20:15:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "203.0.113.30",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "availabilityZone": "eu-west-1a",
+      "size": 20,
+      "volumeType": "gp3",
+      "dryRun": false
+    },
+    "responseElements": {
+      "volumeId": "vol-0abcdef1234567890",
+      "availabilityZone": "eu-west-1a",
+      "state": "creating"
+    },
+    "recipientAccountId": "333344445555",
+    "eventID": "44444444-4444-4444-4444-444444444444",
+    "readOnly": false,
+    "eventType": "AwsApiCall"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": "0",
+  "id": "b6f6d4c2-1e3a-4b5c-9a7f-1c2d3e4f5a6b",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [
+    {
+      "ARNE": "arn:aws:ec2:us-east-1:111111111111:instance/i-0aaa1111bbbb2222",
+      "accountId": "111111111111",
+      "type": "AWS::EC2::Instance"
+    },
+    {
+      "ARNE": "arn:aws:ec2:us-east-1:111111111111:instance/i-0aaa1111bbbb3333",
+      "accountId": "111111111111",
+      "type": "AWS::EC2::Instance"
+    }
+  ],
+  "detail": {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA3PFINGER:terraform-launch",
+      "arn": "arn:aws:sts::111111111111:assumed-role/TerraformLaunchSession/ec2-api",
+      "accountId": "111111111111",
+      "accessKeyId": "ASIAEXAMPLEACCESSKEY",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROA3PFINGER",
+          "arn": "arn:aws:iam::111111111111:role/TerraformLaunchSession",
+          "accountId": "111111111111"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": {
+      "blockDeviceMappings": [],
+      "maxCount": "2",
+      "minCount": "1",
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            { "key": "Name", "value": "web-node" }
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0aaa1111bbbb2222",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceType": "t3.medium"
+          },
+          {
+            "instanceId": "i-0aaa1111bbbb3333",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceType": "t3.medium"
+          }
+        ]
+      },
+      "requestId": "54e856db-1e3a-4b5c-9a7f-1c2d3e4f5a6b",
+      "reservationId": "r-0example11112222"
+    },
+    "readOnly": false
+  }
+}

@@ -1,0 +1,8 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/lambda	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/awsclient	1.094s
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.094s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.095s
+?   	github.com/example/tag-compliance-pipeline/internal/logging	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	11.728s
+ok  	github.com/example/tag-compliance-pipeline/internal/policy	1.099s
+exit=0

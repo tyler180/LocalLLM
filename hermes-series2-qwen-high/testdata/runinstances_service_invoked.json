@@ -1,0 +1,34 @@
+{
+  "id": "evt-0005_service_invoked",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-27T14:10:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROASERVICE777777777:ecs-assumed",
+      "arn": "arn:aws:sts::222222222222:assumed-role/aws-ecs-InstanceRoleContainer:task/abc123",
+      "accountId": "222222222222",
+      "invokedBy": "ecs-tasks.amazonaws.com"
+    },
+    "eventTime": "2026-12-27T14:09:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "eu-west-1",
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0dddd2222333344445",
+            "instanceType": "t3.medium"
+          }
+        ]
+      }
+    },
+    "eventID": "a1b2c3d4-5555-6666-7777-888899990000",
+    "recipientAccountId": "222222222222"
+  }
+}

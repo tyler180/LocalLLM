@@ -1,0 +1,55 @@
+{
+  "version": "0",
+  "id": "evt-createdbinstance-0001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "time": "2026-12-27T12:10:00Z",
+  "region": "us-west-2",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAEXAMPLE2:admin-session",
+      "arn": "arn:aws:sts::222222222222:assumed-role/DataAdmin/admin-session",
+      "accountId": "222222222222",
+      "accessKeyId": "ASIAEXAMPLE2",
+      "sessionIssuer": {
+        "type": "Role",
+        "principalId": "AROAEXAMPLE2",
+        "arn": "arn:aws:iam::222222222222:role/DataAdmin",
+        "accountId": "222222222222",
+        "userName": "DataAdmin"
+      }
+    },
+    "eventTime": "2026-12-27T12:10:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "192.0.2.44",
+    "userAgent": "console.rds.amazonaws.com",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders",
+      "dBInstanceClass": "db.t3.micro",
+      "engine": "postgres",
+      "allocatedStorage": 20,
+      "tags": [
+        { "Key": "Name", "Value": "orders" },
+        { "Key": "team", "Value": "data" }
+      ]
+    },
+    "responseElements": {
+      "dBInstance": {
+        "dBInstanceIdentifier": "orders",
+        "dBInstanceArn": "arn:aws:rds:us-west-2:222222222222:db:orders",
+        "dBInstanceStatus": "available",
+        "engine": "postgres"
+      }
+    },
+    "requestID": "req-0003",
+    "eventID": "ev-createdbinstance-0001",
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "222222222222"
+  }
+}

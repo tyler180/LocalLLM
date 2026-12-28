@@ -1,0 +1,45 @@
+{
+  "version": "0",
+  "id": "f1d2c3a4-2222-4222-8333-222222222222",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "444455556666",
+  "time": "2026-12-27T21:01:00Z",
+  "region": "eu-west-1",
+  "resources": [
+    { "type": "AWS::EC2::Volume", "ResourceName": "vol-0aaaa111bbbb2222c" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDABOB444455556666",
+      "arn": "arn:aws:iam::444455556666:user/bob",
+      "accountId": "444455556666",
+      "userName": "bob"
+    },
+    "eventTime": "2026-12-27T21:01:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "availabilityZone": "eu-west-1a",
+      "size": 20,
+      "volumeType": "gp3"
+    },
+    "responseElements": {
+      "volume": {
+        "volumeId": "vol-0aaaa111bbbb2222c",
+        "size": 20,
+        "volumeType": "gp3",
+        "state": "creating"
+      }
+    },
+    "eventID": "evt-createvolume-001",
+    "readOnly": false,
+    "eventType": "AWS API Call",
+    "recipientAccountId": "444455556666"
+  }
+}

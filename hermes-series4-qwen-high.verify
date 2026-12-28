@@ -1,0 +1,34 @@
+./cmd/tag-compliance-lambda/main.go
+./go.mod
+./go.sum
+./internal/config/config.go
+./internal/dedup/dedup.go
+./internal/events/events.go
+./internal/identity/identity.go
+./internal/logx/logx.go
+./internal/model/model.go
+./internal/pipeline/pipeline.go
+./internal/policy/policy.go
+./internal/retry/retry.go
+./internal/tagger/aws.go
+./internal/tagger/tagger.go
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/config	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/dedup	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/events	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/identity	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/logx	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/model	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/pipeline	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/policy	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/retry	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/tagger	[no test files]
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-qwen-high terraform fmt -check -recursive
+exit=0
+verify script exit=0

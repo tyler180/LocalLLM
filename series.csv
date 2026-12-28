@@ -1,0 +1,11 @@
+project,seconds,output_tokens,decode_tok_s,peak_GiB,checks
+hermes-series1-glimmer-high,444,48322,243.2,19.9,Pass
+hermes-series1-qwen-low,244,69968,338.6,31.51,Pass
+hermes-series2-glimmer-high,219,38527,222.4,18.98,Pass
+hermes-series2-qwen-low,353,94183,320.7,32.84,Pass
+hermes-series3-glimmer-high,298,53462,225.6,19.55,Pass
+hermes-series3-qwen-low,361,89791,325.9,32.4,Pass
+hermes-series4-glimmer-high,266,48687,242.2,19.72,Pass
+hermes-series4-qwen-low,554,160473,288.2,32.87,"README, ZIP absent or invalid, no Terraform resources, agent error"
+hermes-series5-glimmer-high,216,38713,224.3,19.12,Pass
+hermes-series5-qwen-low,303,75137,331.9,32.21,ZIP deferred to Terraform

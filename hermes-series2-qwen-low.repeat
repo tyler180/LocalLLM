@@ -1,0 +1,9 @@
+?   	github.com/example/tag-compliance/cmd/tag-compliance	[no test files]
+?   	github.com/example/tag-compliance/internal/awsclient	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.082s
+ok  	github.com/example/tag-compliance/internal/events	1.085s
+ok  	github.com/example/tag-compliance/internal/handler	1.147s
+ok  	github.com/example/tag-compliance/internal/pipeline	1.363s
+?   	github.com/example/tag-compliance/internal/pipelineerr	[no test files]
+ok  	github.com/example/tag-compliance/internal/policy	1.086s
+exit=0

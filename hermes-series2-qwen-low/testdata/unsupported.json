@@ -1,0 +1,25 @@
+{
+  "version": "0",
+  "id": "evt-unsupported-0005",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:20:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE",
+      "arn": "arn:aws:iam::111111111111:user/someone",
+      "accountId": "111111111111"
+    },
+    "eventTime": "2026-12-27T12:20:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "TerminateInstances",
+    "awsRegion": "us-east-1",
+    "requestID": "9e5f6a7b-0005-4c9d-8e3f-4a5b6c7d8e9f",
+    "responseElements": {}
+  }
+}

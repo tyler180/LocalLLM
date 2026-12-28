@@ -1,0 +1,73 @@
+{
+  "version": "0",
+  "id": "a1b2c3d4-0001-4abc-8def-0123456789ab",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAIT3XPR7BZEXAMPLE:deploy-session",
+      "arn": "arn:aws:sts::111111111111:assumed-role/PlatformDeployRole/deploy-session",
+      "accountId": "111111111111",
+      "accessKeyId": "ASIAEXAMPLEKEY123456",
+      "sessionContext": {
+        "attributes": {
+          "creationDate": "2026-12-27T11:59:00Z",
+          "mfaAuthenticated": "true"
+        },
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAIT3XPR7BZEXAMPLE",
+          "arn": "arn:aws:iam::111111111111:role/PlatformDeployRole",
+          "accountId": "111111111111",
+          "userName": "PlatformDeployRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "console.ec2.amazonaws.com",
+    "requestParameters": {
+      "instanceType": "m5.large",
+      "minCount": "2",
+      "maxCount": "2",
+      "tagSpecifications": [
+        {
+          "resourceType": "instance",
+          "tags": [
+            {"key": "Name", "value": "web-tier"},
+            {"key": "managedby", "value": "terraform"}
+          ]
+        }
+      ]
+    },
+    "responseElements": {
+      "requestId": "575fexample00000reqid",
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0123456789abcdef0",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceState": {"code": 0, "name": "pending"}
+          },
+          {
+            "instanceId": "i-0fedcba9876543210",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceState": {"code": 0, "name": "pending"}
+          }
+        ]
+      }
+    },
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "recipientAccountId": "111111111111"
+  }
+}

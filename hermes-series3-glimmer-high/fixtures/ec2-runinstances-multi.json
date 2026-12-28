@@ -1,0 +1,43 @@
+{
+  "version": "1",
+  "id": "eb-envelope-runinstances-multi-001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222233334444",
+  "time": "2026-12-27T20:05:00Z",
+  "region": "us-east-1",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "arn:aws:iam::222233334444:user/alice",
+      "arn": "arn:aws:iam::222233334444:user/alice",
+      "accountId": "222233334444"
+    },
+    "eventTime": "2026-12-27T20:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.20",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "imageId": "ami-0abcdef1234567890",
+      "instanceType": "t3.small",
+      "minCount": 2,
+      "maxCount": 2,
+      "dryRun": false
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {"instanceId": "i-0aaaa1111bbbb2222", "instanceType": "t3.small", "state": {"name": "pending"}},
+          {"instanceId": "i-0cccc3333dddd4444", "instanceType": "t3.small", "state": {"name": "pending"}}
+        ]
+      }
+    },
+    "recipientAccountId": "222233334444",
+    "eventID": "22222222-2222-2222-2222-222222222222",
+    "readOnly": false,
+    "eventType": "AwsApiCall"
+  }
+}

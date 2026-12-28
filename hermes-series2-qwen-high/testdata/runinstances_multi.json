@@ -1,0 +1,59 @@
+{
+  "id": "evt-0002_multi_instance",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-27T11:20:01Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROACHAINED987654321:chained-session",
+      "arn": "arn:aws:sts::222222222222:assumed-role/CiCdRunner/build-42",
+      "accountId": "222222222222",
+      "accessKeyId": "ASIAEXAMPLE9876543210",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROACHAINED987654321",
+          "arn": "arn:aws:iam::222222222222:role/CiCdRunner",
+          "accountId": "222222222222"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T11:19:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "198.51.100.7",
+    "requestParameters": {
+      "instanceType": "c6i.xlarge",
+      "minCount": 3,
+      "maxCount": 3
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0aaa1111222233334",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceType": "c6i.xlarge"
+          },
+          {
+            "instanceId": "i-0bbb5555666677778",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceType": "c6i.xlarge"
+          },
+          {
+            "instanceId": "i-0ccc9999000011112",
+            "imageId": "ami-0abcdef1234567890",
+            "instanceType": "c6i.xlarge"
+          }
+        ]
+      }
+    },
+    "eventID": "e1f2a3b4-aaaa-bbbb-cccc-dddddddddddd",
+    "recipientAccountId": "222222222222"
+  }
+}

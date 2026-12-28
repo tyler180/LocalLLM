@@ -1,0 +1,44 @@
+{
+  "id": "evt-0004_create_db_instance",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T13:45:10Z",
+  "region": "ap-southeast-2",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROASERVICE555555555:terraform",
+      "arn": "arn:aws:sts::333333333333:assumed-role/TerraformExecutor/terraform-runs",
+      "accountId": "333333333333",
+      "accessKeyId": "ASIAEXAMPLE5555555555",
+      "invokedBy": "terraform.amazonaws.com",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROASERVICE555555555",
+          "arn": "arn:aws:iam::333333333333:role/TerraformExecutor",
+          "accountId": "333333333333"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T13:45:05Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "ap-southeast-2",
+    "sourceIPAddress": "34.120.0.19",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-prod-01",
+      "dBInstanceClass": "db.r6g.large",
+      "allocatedStorage": 200
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-prod-01",
+      "dBInstanceArn": "arn:aws:rds:ap-southeast-2:333333333333:db:orders-prod-01",
+      "dBInstanceStatus": "available"
+    },
+    "eventID": "f6e5d4c3-7777-8888-9999-aaaabbbbcccc",
+    "recipientAccountId": "333333333333"
+  }
+}

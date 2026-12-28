@@ -1,0 +1,56 @@
+{
+  "version": "0",
+  "id": "c3d4e5f6-0003-4abc-8def-0123456789ab",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T12:10:00Z",
+  "region": "us-west-2",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAROLESESSION:db-deploy",
+      "arn": "arn:aws:sts::333333333333:assumed-role/DbProvisionerRole/db-deploy",
+      "accountId": "333333333333",
+      "accessKeyId": "ASIAEXAMPLEDBKEY0001",
+      "sessionContext": {
+        "attributes": {
+          "creationDate": "2026-12-27T12:09:00Z",
+          "mfaAuthenticated": "false"
+        },
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAROLESESSION",
+          "arn": "arn:aws:iam::333333333333:role/DbProvisionerRole",
+          "accountId": "333333333333",
+          "userName": "DbProvisionerRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:10:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "192.0.2.44",
+    "userAgent": "terraform-provider-aws/5.31.0",
+    "requestParameters": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceClass": "db.r6g.large",
+      "engine": "postgres",
+      "allocatedStorage": "200",
+      "tags": [
+        {"Key": "managedby", "Value": "terraform"}
+      ]
+    },
+    "responseElements": {
+      "dBInstanceIdentifier": "orders-db-prod",
+      "dBInstanceStatus": "available",
+      "dBInstanceArn": "arn:aws:rds:us-west-2:333333333333:db:orders-db-prod"
+    },
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "recipientAccountId": "333333333333"
+  }
+}

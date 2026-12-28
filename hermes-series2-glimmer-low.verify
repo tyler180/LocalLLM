@@ -1,0 +1,57 @@
+./README.md
+./build/bootstrap
+./build/function.zip
+./fixtures/autoscaling.json
+./fixtures/createdbinstance.json
+./fixtures/createvolume.json
+./fixtures/environment_conflict.json
+./fixtures/runinstances.json
+./go.mod
+./go.sum
+./internal/client/client.go
+./internal/tagging/tagging.go
+./internal/tagging/tagging_test.go
+./main.go
+./scripts/build.sh
+./terraform/.terraform.lock.hcl
+./terraform/examples/complete/.terraform.lock.hcl
+./terraform/examples/complete/main.tf
+./terraform/iam.tf
+./terraform/main.tf
+./terraform/variables.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance	[no test files]
+?   	tagcompliance/internal/client	[no test files]
+ok  	tagcompliance/internal/tagging	1.439s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low/terraform terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low/terraform terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low/terraform/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-glimmer-low/terraform/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

@@ -1,0 +1,4 @@
+?   	tagcompliance	[no test files]
+?   	tagcompliance/internal/client	[no test files]
+ok  	tagcompliance/internal/tagging	3.104s
+exit=0

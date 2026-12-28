@@ -1,0 +1,6 @@
+?   	tagcompliance/cmd/lambda	[no test files]
+ok  	tagcompliance/internal/config	1.080s
+ok  	tagcompliance/internal/eventparse	1.087s
+ok  	tagcompliance/internal/handler	4.159s
+?   	tagcompliance/internal/tagging	[no test files]
+exit=0

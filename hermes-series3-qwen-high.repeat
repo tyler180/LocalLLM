@@ -1,0 +1,8 @@
+?   	tagcompliance/cmd/tag-compliance-lambda	[no test files]
+ok  	tagcompliance/internal/awsclient	1.104s
+ok  	tagcompliance/internal/config	1.094s
+ok  	tagcompliance/internal/events	1.104s
+?   	tagcompliance/internal/logx	[no test files]
+ok  	tagcompliance/internal/pipeline	1.159s
+ok  	tagcompliance/internal/tags	1.087s
+exit=0

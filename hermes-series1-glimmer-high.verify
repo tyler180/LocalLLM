@@ -1,0 +1,75 @@
+./.gitignore
+./Makefile
+./README.md
+./build/bootstrap
+./build/tag-compliance.zip
+./cmd/lambda/main.go
+./fixtures/createdbinstance.json
+./fixtures/createvolume.json
+./fixtures/runinstances-asg.json
+./fixtures/runinstances-missing.json
+./fixtures/runinstances-multi.json
+./fixtures/runinstances-throttle.json
+./fixtures/runinstances-unmapped.json
+./fixtures/unsupported.json
+./go.mod
+./go.sum
+./internal/client/client.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/event/parse.go
+./internal/event/parse_test.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/tags/tags.go
+./internal/tags/tags_test.go
+./scripts/package.sh
+./terraform/examples/complete/.terraform.lock.hcl
+./terraform/examples/complete/main.tf
+./terraform/examples/complete/outputs.tf
+./terraform/examples/complete/terraform.tfvars.example
+./terraform/examples/complete/variables.tf
+./terraform/modules/tag-compliance/.terraform.lock.hcl
+./terraform/modules/tag-compliance/main.tf
+./terraform/modules/tag-compliance/outputs.tf
+./terraform/modules/tag-compliance/variables.tf
+./terraform/modules/tag-compliance/versions.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance/cmd/lambda	[no test files]
+?   	github.com/example/tag-compliance/internal/client	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.080s
+ok  	github.com/example/tag-compliance/internal/event	1.083s
+ok  	github.com/example/tag-compliance/internal/processor	1.157s
+ok  	github.com/example/tag-compliance/internal/tags	1.080s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high/terraform/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high/terraform/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high/terraform/modules/tag-compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series1-glimmer-high/terraform/modules/tag-compliance terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

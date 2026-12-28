@@ -1,0 +1,98 @@
+./.gitignore
+./Makefile
+./README.md
+./cmd/lambda/composite.go
+./cmd/lambda/handler_test.go
+./cmd/lambda/main.go
+./dist/bootstrap
+./dist/tag-compliance-lambda.zip
+./examples/basic/.terraform.lock.hcl
+./examples/basic/main.tf
+./go.mod
+./go.sum
+./internal/aws/aws.go
+./internal/aws/aws_test.go
+./internal/aws/extract.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/dedup/dedup.go
+./internal/dedup/dedup_test.go
+./internal/events/event.go
+./internal/events/event_test.go
+./internal/identity/identity.go
+./internal/identity/identity_test.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/tagging/tagging.go
+./internal/tagging/tagging_test.go
+./modules/tag-pipeline/.terraform.lock.hcl
+./modules/tag-pipeline/main.tf
+./modules/tag-pipeline/outputs.tf
+./modules/tag-pipeline/variables.tf
+./modules/tag-pipeline/versions.tf
+./modules/tagging-role/.terraform.lock.hcl
+./modules/tagging-role/main.tf
+./modules/tagging-role/outputs.tf
+./modules/tagging-role/variables.tf
+./modules/tagging-role/versions.tf
+./scripts/build.sh
+./testdata/createdbinstance.json
+./testdata/createvolume.json
+./testdata/malformed_message.txt
+./testdata/missing_detail.json
+./testdata/runinstances_error.json
+./testdata/runinstances_multi.json
+./testdata/runinstances_service_invoked.json
+./testdata/runinstances_single.json
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high go test -timeout 30s -count=1 -race ./...
+ok  	github.com/example/tag-compliance-pipeline/cmd/lambda	1.150s
+ok  	github.com/example/tag-compliance-pipeline/internal/aws	1.109s
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.097s
+ok  	github.com/example/tag-compliance-pipeline/internal/dedup	1.097s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.101s
+ok  	github.com/example/tag-compliance-pipeline/internal/identity	1.091s
+ok  	github.com/example/tag-compliance-pipeline/internal/processor	1.140s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagging	1.097s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/examples/basic terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/examples/basic terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/modules/tag-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/modules/tag-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/modules/tagging-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series2-qwen-high/modules/tagging-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

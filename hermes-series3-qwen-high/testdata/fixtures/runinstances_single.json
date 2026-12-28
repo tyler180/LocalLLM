@@ -1,0 +1,43 @@
+{
+  "version": "0",
+  "id": "a1b2c3d4-0001-4a5b-9c8d-000000000001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAEXAMPLE:session",
+      "arn": "arn:aws:sts::111111111111:assumed-role/DeployRole/pipeline-session",
+      "accountId": "111111111111",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAEXAMPLE",
+          "arn": "arn:aws:iam::111111111111:role/DeployRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "requestParameters": {
+      "minCount": 1,
+      "maxCount": 1
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0abcdef1234567890"
+          }
+        ]
+      }
+    }
+  }
+}

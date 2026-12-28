@@ -1,0 +1,38 @@
+{
+  "version": "0",
+  "id": "6f7a1c2e-0000-4000-8000-000000000003",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "222233334444",
+  "time": "2026-12-27T22:02:00Z",
+  "region": "eu-west-1",
+  "resources": [
+    { "type": "AWS::RDS::DBInstance", "id": "arn:aws:rds:eu-west-1:222233334444:db:orders-db" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE2",
+      "arn": "arn:aws:iam::222233334444:user/dba",
+      "accountId": "222233334444",
+      "userName": "dba"
+    },
+    "eventTime": "2026-12-27T22:02:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "203.0.113.12",
+    "userAgent": "aws-cli/2.15.0 Python/3.11.6",
+    "recipientAccountId": "222233334444",
+    "eventID": "33333333-3333-4333-8333-333333333333",
+    "requestParameters": {
+      "dbInstanceIdentifier": "orders-db",
+      "dbInstanceClass": "db.t3.micro",
+      "engine": "postgres"
+    },
+    "responseElements": {
+      "dbInstance": { "dbInstanceIdentifier": "orders-db", "dbInstanceStatus": "creating", "engine": "postgres" }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "evt-0007_missing_detail",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "time": "2026-12-27T16:00:00Z",
+  "region": "us-east-1"
+}

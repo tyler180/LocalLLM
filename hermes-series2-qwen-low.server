@@ -1,0 +1,236 @@
+Splash model mlx-community/Qwen4-35B-A3B-6bit-text is already installed in /Users/tylermclean/Library/Application Support/Splash/models/.selections/57f34eb251516b45e196d33cc956337ae4467cebc2799fc99aad9303c80f2136
+21:28:50 Loading · mlx-community/Qwen4-35B-A3B-6bit-text
+21:28:51 Chat template · renders later system messages in place, declares later tools with the top-level tools, generation prompt 4-5 tokens
+21:28:54 Weights loaded in 3.86 s.
+21:28:54 Decode cycles verify the rows of the step their measured costs choose (--verify-rows auto): greedy and seeded outputs can differ from run to run.
+21:28:54 SSD cache: up to 32.0 GiB of temporary files in /var/folders/r1/slc7k2hj5x3f59phxckjgjnm0000gn/T/ (its automatic quota, while its volume has room beyond the 10.0 GiB it keeps free); KV pages of 352 KiB and states of 19 MiB, a state's write staging through 19 MiB of the memory plan; --max-cache-disk 0 turns it off.
+21:28:54 Table model.layers.1.ple.ple_embedding.ngram_embedding.0 streams from its file: 15869 MiB stay on the SSD; row cache of 2097152 rows in 254 MiB, the most --ple-memory auto takes: the rows of every id a 128K-token prompt stages; 32 readers.
+21:28:54 Routed experts load with their layers: memory holds their 24961 MiB (--expert-memory auto).
+21:28:54 Long requests keep their KV on the SSD cache: 131072 tokens of context (bound: asked; window 1048576, resident 1048576, spilled 1048576, disk 1048576); hot block cache 487 MiB (floor 487 MiB); history staging in 2 buffers; SSD room for active KV 32.0 GiB.
+21:28:54 Decode step costs of 1 lane as an earlier start measured them: 1:8:8.086458 2:8:8.915334 3:8:9.043292 8:8:10.785083 9:16:10.823958 15:16:11.888208 16:16:11.618
+21:28:54 Decode step costs of 2 lanes as an earlier start measured them: 3:8:9.031625 8:8:9.896125 9:8:10.610375 15:8:11.473209 16:8:11.297167 16:16:11.358041 17:16:11.720458 32:16:13.575625
+21:28:54 Decode step costs of 3 lanes as an earlier start measured them: 3:8:9.647042 8:8:11.111917 9:8:11.136584 15:8:12.643625 16:8:12.551708 17:8:13.503084 24:8:14.740875 24:16:15.051209 25:16:15.331542 32:16:15.927792 33:16:17.101459 48:16:18.666875
+21:28:54 Decode step costs of 4 lanes as an earlier start measured them: 4:8:10.56325 8:8:11.52 9:8:11.870791 15:8:13.064208 16:8:13.356375 17:8:14.291833 32:8:16.681 32:16:16.608166 33:16:18.141875 48:16:19.729459 49:16:19.654875 64:16:20.721292
+21:28:54 Warming up · 0 of 16 steps
+21:28:54 Warming up · 1 of 16 steps
+21:28:54 Warming up · 2 of 16 steps
+21:28:54 Warming up · 3 of 16 steps
+21:28:54 Warming up · 4 of 16 steps
+21:28:54 Warming up · 5 of 16 steps
+21:28:54 Warming up · 6 of 16 steps
+21:28:54 Warming up · 7 of 16 steps
+21:28:54 Warming up · 8 of 16 steps
+21:28:54 Warming up · 9 of 16 steps
+21:28:54 Warming up · 10 of 16 steps
+21:28:54 Warming up · 11 of 16 steps
+21:28:54 Decode step costs as an earlier start measured them, checked: a step of 16 rows over 1 lane takes 12.18 9.92 9.72 ms, the table's 11.62 ms
+21:28:54 Warming up · 12 of 16 steps
+21:28:54 Warming up · 13 of 16 steps
+21:28:54 Warming up · 14 of 16 steps
+21:28:54 Warming up · 15 of 16 steps
+21:28:54 Warming up · 16 of 16 steps
+21:28:54 Runtime precision on GPU family 10 with 64 cores: weights original, as their files store them (--weights), KV cache int8 (--kv-format), cached states int8 (--cached-states), activations auto, int8 in a prompt's attention queries and weights, residual streams in bf16 (--activations).
+21:28:54 Ready · mlx-community/Qwen4-35B-A3B-6bit-text · context 128K · text only · http://127.0.0.1:18217
+21:28:55 Started · request 1 · input 4,773 · cached 0 · reuse ended: nothing matched · effort low · thinking on
+21:28:56 TTFT of request 1: 521.827 ms: own prefill 520.782, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.04479
+21:29:05 Done · request 1 · input 4,773 · cached 0 · output 2,132 · tools 8·a1790004 · TTFT 0.5s · 220.5 tok/s · 2.5 tok/cycle
+21:29:06 Started · request 2 · input 7,092 · cached 6,880 · reuse ended: prompt parts from the cache at 6,880 · effort low · thinking on
+21:29:06 TTFT of request 2: 58.0979 ms: own prefill 57.5022, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.595667
+21:29:12 Done · request 2 · input 7,092 · cached 6,880 · output 1,538 · tools 8·a1790004 · TTFT 0.1s · 246.7 tok/s · 3.0 tok/cycle
+21:29:12 Started · request 3 · input 9,073 · cached 8,608 · reuse ended: prompt parts from the cache at 8,608 · effort low · thinking on
+21:29:12 TTFT of request 3: 70.9356 ms: own prefill 70.4752, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.460417
+21:30:23 Done · request 3 · input 9,073 · cached 8,608 · output 18,525 · tools 8·a1790004 · TTFT 0.1s · 263.2 tok/s · 3.0 tok/cycle
+21:30:23 Started · request 4 · input 27,838 · cached 25,568 · reuse ended: KV matched 32 tokens past the last state · effort low · thinking on
+21:30:23 TTFT of request 4: 219.76 ms: own prefill 219.025, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.734333
+21:30:25 Done · request 4 · input 27,838 · cached 25,568 · deduplicated 32 · output 1,158 · tools 8·a1790004 · TTFT 0.2s · 603.9 tok/s · 8.0 tok/cycle
+21:30:26 Started · request 5 · input 29,996 · cached 28,992 · reuse ended: prompt parts from the cache at 28,992 · effort low · thinking on
+21:30:26 TTFT of request 5: 115.082 ms: own prefill 114.273, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.808833
+21:30:53 Done · request 5 · input 29,996 · cached 28,992 · output 8,430 · tools 8·a1790004 · TTFT 0.1s · 314.6 tok/s · 3.8 tok/cycle
+21:30:53 Started · request 6 · input 38,640 · cached 38,400 · reuse ended: prompt parts from the cache at 38,400 · effort low · thinking on
+21:30:53 TTFT of request 6: 52.4867 ms: own prefill 51.8665, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.620126
+21:31:09 Done · request 6 · input 38,640 · cached 38,400 · output 6,075 · tools 8·a1790004 · TTFT 0.1s · 372.9 tok/s · 4.6 tok/cycle
+21:31:10 Started · request 7 · input 44,994 · cached 44,704 · reuse ended: prompt parts from the cache at 44,704 · effort low · thinking on
+21:31:10 TTFT of request 7: 60.0924 ms: own prefill 59.2041, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.888333
+21:31:11 Done · request 7 · input 44,994 · cached 44,704 · output 349 · tools 8·a1790004 · TTFT 0.1s · 412.4 tok/s · 5.6 tok/cycle
+21:31:12 Started · request 8 · input 46,109 · cached 45,312 · reuse ended: prompt parts from the cache at 45,312 · effort low · thinking on
+21:31:12 TTFT of request 8: 103.648 ms: own prefill 102.666, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.982
+21:31:13 Done · request 8 · input 46,109 · cached 45,312 · output 665 · tools 8·a1790004 · TTFT 0.1s · 560.6 tok/s · 7.5 tok/cycle
+21:31:13 Started · request 9 · input 47,532 · cached 46,752 · reuse ended: prompt parts from the cache at 46,752 · effort low · thinking on
+21:31:14 TTFT of request 9: 101.388 ms: own prefill 100.582, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.805792
+21:31:15 Done · request 9 · input 47,532 · cached 46,752 · output 765 · tools 8·a1790004 · TTFT 0.1s · 472.1 tok/s · 6.1 tok/cycle
+21:31:16 Started · request 10 · input 49,243 · cached 48,288 · reuse ended: prompt parts from the cache at 48,288 · effort low · thinking on
+21:31:17 TTFT of request 10: 114.095 ms: own prefill 112.913, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.18125
+21:31:17 Done · request 10 · input 49,243 · cached 48,288 · output 406 · tools 8·a1790004 · TTFT 0.1s · 444.9 tok/s · 6.1 tok/cycle
+21:31:18 Started · request 11 · input 49,975 · cached 49,632 · reuse ended: prompt parts from the cache at 49,632 · effort low · thinking on
+21:31:18 TTFT of request 11: 63.9839 ms: own prefill 63.4051, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.578791
+21:31:28 Done · request 11 · input 49,975 · cached 49,632 · output 3,787 · tools 8·a1790004 · TTFT 0.1s · 379.2 tok/s · 4.7 tok/cycle
+21:31:29 Started · request 12 · input 53,899 · cached 53,760 · reuse ended: prompt parts from the cache at 53,760 · effort low · thinking on
+21:31:29 TTFT of request 12: 45.3478 ms: own prefill 44.6132, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.734625
+21:31:29 Done · request 12 · input 53,899 · cached 53,760 · output 213 · tools 8·a1790004 · TTFT 0.0s · 363.3 tok/s · 5.0 tok/cycle
+21:31:30 Started · request 13 · input 54,385 · cached 54,080 · reuse ended: prompt parts from the cache at 54,080 · effort low · thinking on
+21:31:30 TTFT of request 13: 62.0859 ms: own prefill 61.295, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.790833
+21:31:30 Done · request 13 · input 54,385 · cached 54,080 · output 318 · tools 8·a1790004 · TTFT 0.1s · 375.0 tok/s · 5.0 tok/cycle
+21:31:31 Started · request 14 · input 55,007 · cached 54,688 · reuse ended: prompt parts from the cache at 54,688 · effort low · thinking on
+21:31:31 TTFT of request 14: 63.0343 ms: own prefill 62.4473, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.587
+21:31:31 Done · request 14 · input 55,007 · cached 54,688 · output 316 · tools 8·a1790004 · TTFT 0.1s · 535.1 tok/s · 7.5 tok/cycle
+21:31:32 Started · request 15 · input 55,856 · cached 55,296 · reuse ended: prompt parts from the cache at 55,296 · effort low · thinking on
+21:31:32 TTFT of request 15: 85.9821 ms: own prefill 85.066, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.916125
+21:31:33 Done · request 15 · input 55,856 · cached 55,296 · output 314 · tools 8·a1790004 · TTFT 0.1s · 493.8 tok/s · 6.8 tok/cycle
+21:31:33 Started · request 16 · input 56,773 · cached 56,160 · reuse ended: prompt parts from the cache at 56,160 · effort low · thinking on
+21:31:34 TTFT of request 16: 85.2851 ms: own prefill 84.3547, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.930417
+21:31:34 Done · request 16 · input 56,773 · cached 56,160 · output 272 · tools 8·a1790004 · TTFT 0.1s · 537.6 tok/s · 7.5 tok/cycle
+21:31:34 Started · request 17 · input 57,299 · cached 57,024 · reuse ended: prompt parts from the cache at 57,024 · effort low · thinking on
+21:31:34 TTFT of request 17: 60.3735 ms: own prefill 59.8184, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.555083
+21:31:39 Done · request 17 · input 57,299 · cached 57,024 · output 1,506 · tools 8·a1790004 · TTFT 0.1s · 340.2 tok/s · 4.4 tok/cycle
+21:31:40 Started · request 18 · input 59,022 · cached 58,784 · reuse ended: prompt parts from the cache at 58,784 · effort low · thinking on
+21:31:40 TTFT of request 18: 52.2798 ms: own prefill 51.3485, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.931374
+21:31:45 Done · request 18 · input 59,022 · cached 58,784 · output 2,681 · tools 8·a1790004 · TTFT 0.1s · 486.7 tok/s · 6.5 tok/cycle
+21:31:46 Started · request 19 · input 62,388 · cached 61,696 · reuse ended: prompt parts from the cache at 61,696 · effort low · thinking on
+21:31:46 TTFT of request 19: 90.3989 ms: own prefill 89.4155, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.983334
+21:31:54 Done · request 19 · input 62,388 · cached 61,696 · output 3,846 · tools 8·a1790004 · TTFT 0.1s · 465.0 tok/s · 6.1 tok/cycle
+21:31:55 Started · request 20 · input 66,719 · cached 66,208 · reuse ended: prompt parts from the cache at 66,208 · effort low · thinking on
+21:31:55 TTFT of request 20: 73.488 ms: own prefill 72.4537, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.03433
+21:31:55 Done · request 20 · input 66,719 · cached 66,208 · output 170 · tools 8·a1790004 · TTFT 0.1s · 311.2 tok/s · 4.1 tok/cycle
+21:31:57 Started · request 21 · input 66,993 · cached 66,880 · reuse ended: prompt parts from the cache at 66,880 · effort low · thinking on
+21:31:57 TTFT of request 21: 42.7403 ms: own prefill 41.7408, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.9995
+21:32:11 Done · request 21 · input 66,993 · cached 66,880 · output 6,112 · tools 8·a1790004 · TTFT 0.0s · 419.1 tok/s · 5.5 tok/cycle
+21:32:12 Started · request 22 · input 73,277 · cached 73,088 · reuse ended: prompt parts from the cache at 73,088 · effort low · thinking on
+21:32:12 TTFT of request 22: 47.88 ms: own prefill 46.8923, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.987792
+21:32:13 Done · request 22 · input 73,277 · cached 73,088 · output 695 · tools 8·a1790004 · TTFT 0.0s · 476.3 tok/s · 6.5 tok/cycle
+21:32:14 Started · request 23 · input 74,733 · cached 73,952 · reuse ended: prompt parts from the cache at 73,952 · effort low · thinking on
+21:32:14 TTFT of request 23: 99.3058 ms: own prefill 98.1379, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.16787
+21:32:17 Done · request 23 · input 74,733 · cached 73,952 · output 1,196 · tools 8·a1790004 · TTFT 0.1s · 431.1 tok/s · 5.6 tok/cycle
+21:32:19 Started · request 24 · input 76,103 · cached 75,904 · reuse ended: prompt parts from the cache at 75,904 · effort low · thinking on
+21:32:19 TTFT of request 24: 54.4682 ms: own prefill 53.3721, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.09613
+21:32:19 Done · request 24 · input 76,103 · cached 75,904 · output 109 · tools 8·a1790004 · TTFT 0.1s · 359.3 tok/s · 5.1 tok/cycle
+21:32:21 Started · request 25 · input 76,930 · cached 76,192 · reuse ended: prompt parts from the cache at 76,192 · effort low · thinking on
+21:32:22 TTFT of request 25: 99.4316 ms: own prefill 98.2874, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.14425
+21:32:26 Done · request 25 · input 76,930 · cached 76,192 · output 1,248 · tools 8·a1790004 · TTFT 0.1s · 275.9 tok/s · 3.6 tok/cycle
+21:32:27 Started · request 26 · input 78,812 · cached 78,176 · reuse ended: prompt parts from the cache at 78,176 · effort low · thinking on
+21:32:27 TTFT of request 26: 90.5764 ms: own prefill 89.3988, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.17754
+21:32:31 Done · request 26 · input 78,812 · cached 78,176 · output 1,369 · tools 8·a1790004 · TTFT 0.1s · 307.7 tok/s · 3.9 tok/cycle
+21:32:32 Started · request 27 · input 81,240 · cached 80,160 · reuse ended: prompt parts from the cache at 80,160 · effort low · thinking on
+21:32:33 TTFT of request 27: 125.536 ms: own prefill 124.407, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.12842
+21:32:35 Done · request 27 · input 81,240 · cached 80,160 · output 966 · tools 8·a1790004 · TTFT 0.1s · 358.3 tok/s · 4.8 tok/cycle
+21:32:36 Started · request 28 · input 82,609 · cached 82,176 · reuse ended: prompt parts from the cache at 82,176 · effort low · thinking on
+21:32:36 TTFT of request 28: 71.9443 ms: own prefill 70.8189, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.12542
+21:32:37 Done · request 28 · input 82,609 · cached 82,176 · output 408 · tools 8·a1790004 · TTFT 0.1s · 261.4 tok/s · 3.3 tok/cycle
+21:32:38 Started · request 29 · input 83,388 · cached 83,008 · reuse ended: prompt parts from the cache at 83,008 · effort low · thinking on
+21:32:38 TTFT of request 29: 67.173 ms: own prefill 65.9237, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.24929
+21:32:41 Done · request 29 · input 83,388 · cached 83,008 · output 1,021 · tools 8·a1790004 · TTFT 0.1s · 365.2 tok/s · 4.6 tok/cycle
+21:32:42 Started · request 30 · input 84,852 · cached 84,384 · reuse ended: prompt parts from the cache at 84,384 · effort low · thinking on
+21:32:42 TTFT of request 30: 72.8786 ms: own prefill 71.9333, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.94525
+21:32:42 Done · request 30 · input 84,852 · cached 84,384 · output 230 · tools 8·a1790004 · TTFT 0.1s · 306.8 tok/s · 3.9 tok/cycle
+21:32:45 Started · request 31 · input 85,262 · cached 85,056 · reuse ended: prompt parts from the cache at 85,056 · effort low · thinking on
+21:32:45 TTFT of request 31: 54.7843 ms: own prefill 53.248, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.53629
+21:32:53 Done · request 31 · input 85,262 · cached 85,056 · output 2,958 · tools 8·a1790004 · TTFT 0.1s · 340.3 tok/s · 4.4 tok/cycle
+21:32:54 Started · request 32 · input 88,703 · cached 88,192 · reuse ended: prompt parts from the cache at 88,192 · effort low · thinking on
+21:32:54 TTFT of request 32: 73.7688 ms: own prefill 72.7352, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.03363
+21:32:58 Done · request 32 · input 88,703 · cached 88,192 · output 1,740 · tools 8·a1790004 · TTFT 0.1s · 382.9 tok/s · 4.9 tok/cycle
+21:32:58 Started · request 33 · input 14,423 · cached 0 · reuse ended: nothing matched · effort absent · thinking on
+21:32:59 Started · request 34 · input 90,807 · cached 90,432 · reuse ended: prompt parts from the cache at 90,432 · effort low · thinking on
+21:32:59 TTFT of request 34: 175.151 ms: own prefill 65.4597, claim wait 0, decode 0, other prefill 109.287, unit wait 0, rest 0.404459
+21:33:00 TTFT of request 33: 1815.18 ms: own prefill 1324.25, claim wait 0, decode 486.356, other prefill 0, unit wait 0, rest 4.57037
+21:33:05 Done · request 34 · input 90,807 · cached 90,432 · output 2,074 · tools 8·a1790004 · TTFT 0.2s · 347.1 tok/s · 6.3 tok/cycle
+21:33:05 Started · request 35 · input 93,367 · cached 92,864 · reuse ended: prompt parts from the cache at 92,864 · effort low · thinking on
+21:33:05 TTFT of request 35: 64.2358 ms: own prefill 61.841, claim wait 0, decode 2.20929, other prefill 0, unit wait 0, rest 0.185499
+21:33:21 Done · request 33 · input 14,423 · cached 0 · output 5,392 · TTFT 1.8s · 257.4 tok/s · 3.9 tok/cycle
+21:33:23 Done · request 35 · input 93,367 · cached 92,864 · output 4,055 · tools 8·a1790004 · TTFT 0.1s · 233.4 tok/s · 3.4 tok/cycle
+21:33:23 Started · request 36 · input 97,757 · cached 97,408 · reuse ended: prompt parts from the cache at 97,408 · effort low · thinking on
+21:33:23 TTFT of request 36: 62.8501 ms: own prefill 62.1738, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.676333
+21:33:24 Done · request 36 · input 97,757 · cached 97,408 · output 293 · tools 8·a1790004 · TTFT 0.1s · 370.1 tok/s · 4.9 tok/cycle
+21:33:24 Started · request 37 · input 53,188 · cached 0 · reuse ended: KV matched 4,032 tokens past the last state · effort low · thinking on
+21:33:29 TTFT of request 37: 4413.36 ms: own prefill 4408.69, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 4.66988
+21:33:29 Done · request 37 · input 53,188 · cached 0 · deduplicated 4,032 · output 198 · tools 8·a1790004 · TTFT 4.4s · 424.0 tok/s · 5.2 tok/cycle
+21:33:31 Started · request 38 · input 53,829 · cached 53,376 · reuse ended: prompt parts from the cache at 53,376 · effort low · thinking on
+21:33:31 TTFT of request 38: 77.3328 ms: own prefill 76.049, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.28383
+21:33:34 Done · request 38 · input 53,829 · cached 53,376 · output 1,199 · tools 8·a1790004 · TTFT 0.1s · 415.4 tok/s · 5.5 tok/cycle
+21:33:42 Started · request 39 · input 55,478 · cached 55,008 · reuse ended: prompt parts from the cache at 55,008 · effort low · thinking on
+21:33:42 TTFT of request 39: 82.9486 ms: own prefill 82.074, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.874583
+21:33:45 Done · request 39 · input 55,478 · cached 55,008 · output 651 · tools 8·a1790004 · TTFT 0.1s · 283.3 tok/s · 3.5 tok/cycle
+21:33:45 Started · request 40 · input 56,223 · cached 56,128 · reuse ended: prompt parts from the cache at 56,128 · effort low · thinking on
+21:33:45 TTFT of request 40: 37.4555 ms: own prefill 36.9913, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.464125
+21:33:46 Done · request 40 · input 56,223 · cached 56,128 · output 426 · tools 8·a1790004 · TTFT 0.0s · 297.3 tok/s · 3.7 tok/cycle
+21:33:48 Started · request 41 · input 56,707 · cached 56,640 · reuse ended: prompt parts from the cache at 56,640 · effort low · thinking on
+21:33:48 TTFT of request 41: 43.4342 ms: own prefill 42.5846, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.849667
+21:33:49 Done · request 41 · input 56,707 · cached 56,640 · output 220 · tools 8·a1790004 · TTFT 0.0s · 311.4 tok/s · 3.9 tok/cycle
+21:33:50 Started · request 42 · input 57,133 · cached 56,896 · reuse ended: prompt parts from the cache at 56,896 · effort low · thinking on
+21:33:50 TTFT of request 42: 58.1789 ms: own prefill 57.2602, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.918749
+21:33:51 Done · request 42 · input 57,133 · cached 56,896 · output 377 · tools 8·a1790004 · TTFT 0.1s · 274.4 tok/s · 3.4 tok/cycle
+21:33:52 Started · request 43 · input 57,885 · cached 57,504 · reuse ended: prompt parts from the cache at 57,504 · effort low · thinking on
+21:33:52 TTFT of request 43: 68.0245 ms: own prefill 67.1872, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.837292
+21:33:53 Done · request 43 · input 57,885 · cached 57,504 · output 174 · tools 8·a1790004 · TTFT 0.1s · 259.8 tok/s · 3.2 tok/cycle
+21:33:53 Started · request 44 · input 58,091 · cached 58,048 · reuse ended: prompt parts from the cache at 58,048 · effort low · thinking on
+21:33:53 TTFT of request 44: 29.7918 ms: own prefill 28.9421, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.849709
+21:33:54 Done · request 44 · input 58,091 · cached 58,048 · output 210 · tools 8·a1790004 · TTFT 0.0s · 351.9 tok/s · 4.4 tok/cycle
+21:33:54 Started · request 45 · input 58,405 · cached 58,272 · reuse ended: prompt parts from the cache at 58,272 · effort low · thinking on
+21:33:54 TTFT of request 45: 40.0955 ms: own prefill 39.7757, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.31975
+21:33:54 Done · request 45 · input 58,405 · cached 58,272 · output 66 · tools 8·a1790004 · TTFT 0.0s · 374.7 tok/s · 5.0 tok/cycle
+21:33:55 Started · request 46 · input 58,519 · cached 58,464 · reuse ended: prompt parts from the cache at 58,464 · effort low · thinking on
+21:33:55 TTFT of request 46: 38.2332 ms: own prefill 37.431, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.802209
+21:33:57 Done · request 46 · input 58,519 · cached 58,464 · output 1,052 · tools 8·a1790004 · TTFT 0.0s · 424.4 tok/s · 5.5 tok/cycle
+21:33:57 Started · request 47 · input 60,494 · cached 59,552 · reuse ended: prompt parts from the cache at 59,552 · effort low · thinking on
+21:33:57 TTFT of request 47: 111.271 ms: own prefill 110.869, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.401084
+21:33:58 Done · request 47 · input 60,494 · cached 59,552 · output 127 · tools 8·a1790004 · TTFT 0.1s · 338.8 tok/s · 4.2 tok/cycle
+21:34:03 Started · request 48 · input 60,715 · cached 60,608 · reuse ended: prompt parts from the cache at 60,608 · effort low · thinking on
+21:34:03 TTFT of request 48: 49.826 ms: own prefill 49.0549, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.771083
+21:34:03 Done · request 48 · input 60,715 · cached 60,608 · output 159 · tools 8·a1790004 · TTFT 0.0s · 477.1 tok/s · 6.9 tok/cycle
+21:34:03 Started · request 49 · input 61,218 · cached 60,864 · reuse ended: prompt parts from the cache at 60,864 · effort low · thinking on
+21:34:03 TTFT of request 49: 64.7032 ms: own prefill 64.149, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.554249
+21:34:04 Done · request 49 · input 61,218 · cached 60,864 · output 185 · tools 8·a1790004 · TTFT 0.1s · 330.4 tok/s · 4.3 tok/cycle
+21:34:06 Started · request 50 · input 61,560 · cached 61,376 · reuse ended: prompt parts from the cache at 61,376 · effort low · thinking on
+21:34:06 TTFT of request 50: 52.1975 ms: own prefill 51.2114, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.986083
+21:34:06 Done · request 50 · input 61,560 · cached 61,376 · output 121 · tools 8·a1790004 · TTFT 0.1s · 311.3 tok/s · 4.1 tok/cycle
+21:34:07 Started · request 51 · input 61,712 · cached 61,664 · reuse ended: prompt parts from the cache at 61,664 · effort low · thinking on
+21:34:07 TTFT of request 51: 32.6819 ms: own prefill 31.7802, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.901666
+21:34:07 Done · request 51 · input 61,712 · cached 61,664 · output 281 · tools 8·a1790004 · TTFT 0.0s · 409.3 tok/s · 5.5 tok/cycle
+21:34:08 Started · request 52 · input 62,099 · cached 61,984 · reuse ended: prompt parts from the cache at 61,984 · effort low · thinking on
+21:34:08 TTFT of request 52: 42.4166 ms: own prefill 41.6587, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.757916
+21:34:08 Done · request 52 · input 62,099 · cached 61,984 · output 160 · tools 8·a1790004 · TTFT 0.0s · 268.7 tok/s · 3.5 tok/cycle
+21:34:09 Started · request 53 · input 62,327 · cached 62,240 · reuse ended: prompt parts from the cache at 62,240 · effort low · thinking on
+21:34:09 TTFT of request 53: 40.2902 ms: own prefill 39.4297, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.860501
+21:34:09 Done · request 53 · input 62,327 · cached 62,240 · output 246 · tools 8·a1790004 · TTFT 0.0s · 371.2 tok/s · 5.2 tok/cycle
+21:34:09 Started · request 54 · input 62,911 · cached 62,560 · reuse ended: prompt parts from the cache at 62,560 · effort low · thinking on
+21:34:09 TTFT of request 54: 64.3127 ms: own prefill 63.8209, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.491875
+21:34:10 Done · request 54 · input 62,911 · cached 62,560 · output 263 · tools 8·a1790004 · TTFT 0.1s · 519.0 tok/s · 7.3 tok/cycle
+21:34:10 Started · request 55 · input 63,469 · cached 63,168 · reuse ended: prompt parts from the cache at 63,168 · effort low · thinking on
+21:34:10 TTFT of request 55: 57.5571 ms: own prefill 57.1627, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.394375
+21:34:11 Done · request 55 · input 63,469 · cached 63,168 · output 215 · tools 8·a1790004 · TTFT 0.1s · 429.7 tok/s · 6.1 tok/cycle
+21:34:11 Started · request 56 · input 64,027 · cached 63,680 · reuse ended: prompt parts from the cache at 63,680 · effort low · thinking on
+21:34:11 TTFT of request 56: 64.4559 ms: own prefill 63.8886, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.567333
+21:34:12 Done · request 56 · input 64,027 · cached 63,680 · output 257 · tools 8·a1790004 · TTFT 0.1s · 279.8 tok/s · 3.6 tok/cycle
+21:34:21 Started · request 57 · input 64,356 · cached 64,256 · reuse ended: prompt parts from the cache at 64,256 · effort low · thinking on
+21:34:21 TTFT of request 57: 47.203 ms: own prefill 46.2458, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.957208
+21:34:22 Done · request 57 · input 64,356 · cached 64,256 · output 289 · tools 8·a1790004 · TTFT 0.0s · 304.3 tok/s · 3.9 tok/cycle
+21:34:24 Started · request 58 · input 65,005 · cached 64,640 · reuse ended: prompt parts from the cache at 64,640 · effort low · thinking on
+21:34:24 TTFT of request 58: 69.0755 ms: own prefill 68.0164, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.05908
+21:34:25 Done · request 58 · input 65,005 · cached 64,640 · output 202 · tools 8·a1790004 · TTFT 0.1s · 268.9 tok/s · 3.5 tok/cycle
+21:34:25 Started · request 59 · input 67,133 · cached 65,184 · reuse ended: prompt parts from the cache at 65,184 · effort low · thinking on
+21:34:25 TTFT of request 59: 199.905 ms: own prefill 199.185, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.7195
+21:34:27 Done · request 59 · input 67,133 · cached 65,184 · output 769 · tools 8·a1790004 · TTFT 0.2s · 389.8 tok/s · 5.0 tok/cycle
+21:34:28 Started · request 60 · input 68,708 · cached 67,872 · reuse ended: prompt parts from the cache at 67,872 · effort low · thinking on
+21:34:28 TTFT of request 60: 101.795 ms: own prefill 100.896, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.899417
+21:34:29 Done · request 60 · input 68,708 · cached 67,872 · output 439 · tools 8·a1790004 · TTFT 0.1s · 457.6 tok/s · 6.4 tok/cycle
+21:34:29 Started · request 61 · input 69,740 · cached 69,120 · reuse ended: prompt parts from the cache at 69,120 · effort low · thinking on
+21:34:29 TTFT of request 61: 85.6797 ms: own prefill 84.7, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.979667
+21:34:30 Done · request 61 · input 69,740 · cached 69,120 · output 346 · tools 8·a1790004 · TTFT 0.1s · 362.0 tok/s · 4.9 tok/cycle
+21:34:30 Started · request 62 · input 70,228 · cached 70,080 · reuse ended: prompt parts from the cache at 70,080 · effort low · thinking on
+21:34:30 TTFT of request 62: 39.0444 ms: own prefill 38.6738, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.370583
+21:34:31 Done · request 62 · input 70,228 · cached 70,080 · output 94 · tools 8·a1790004 · TTFT 0.0s · 392.9 tok/s · 5.2 tok/cycle
+21:34:31 Started · request 63 · input 71,906 · cached 70,304 · reuse ended: prompt parts from the cache at 70,304 · effort low · thinking on
+21:34:31 TTFT of request 63: 159.302 ms: own prefill 158.664, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.637834
+21:34:31 Done · request 63 · input 71,906 · cached 70,304 · output 312 · tools 8·a1790004 · TTFT 0.2s · 629.5 tok/s · 8.6 tok/cycle
+21:34:32 Started · request 64 · input 72,577 · cached 72,192 · reuse ended: prompt parts from the cache at 72,192 · effort low · thinking on
+21:34:32 TTFT of request 64: 67.0102 ms: own prefill 65.997, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.01317
+21:34:32 Done · request 64 · input 72,577 · cached 72,192 · output 137 · tools 8·a1790004 · TTFT 0.1s · 373.9 tok/s · 5.0 tok/cycle
+21:34:35 Started · request 65 · input 72,903 · cached 72,704 · reuse ended: prompt parts from the cache at 72,704 · effort low · thinking on
+21:34:35 TTFT of request 65: 54.5683 ms: own prefill 53.4878, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.0805
+21:34:36 Done · request 65 · input 72,903 · cached 72,704 · output 348 · tools 8·a1790004 · TTFT 0.1s · 358.9 tok/s · 4.6 tok/cycle
+21:34:40 Started · request 66 · input 73,531 · cached 73,248 · reuse ended: prompt parts from the cache at 73,248 · effort low · thinking on
+21:34:40 TTFT of request 66: 61.3051 ms: own prefill 60.4961, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 0.809042
+21:34:41 Done · request 66 · input 73,531 · cached 73,248 · output 284 · tools 8·a1790004 · TTFT 0.1s · 246.0 tok/s · 3.2 tok/cycle
+21:34:42 Started · request 67 · input 74,427 · cached 73,792 · reuse ended: prompt parts from the cache at 73,792 · effort low · thinking on
+21:34:42 TTFT of request 67: 87.7 ms: own prefill 86.5915, claim wait 0, decode 0, other prefill 0, unit wait 0, rest 1.10854
+21:34:46 Done · request 67 · input 74,427 · cached 73,792 · output 1,044 · tools 8·a1790004 · TTFT 0.1s · 242.2 tok/s · 3.1 tok/cycle
+21:34:47 Stopping · running requests get up to 5 s to finish; a second stop signal ends them now
+21:34:47 Stopping · releasing engine resources

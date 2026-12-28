@@ -1,0 +1,50 @@
+{
+  "version": "0",
+  "id": "f1d2c3a4-3333-4222-8333-333333333333",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "777788889999",
+  "time": "2026-12-27T21:02:00Z",
+  "region": "us-west-2",
+  "resources": [
+    { "type": "AWS::RDS::DBInstance", "ResourceName": "orders-db" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROA777788889999:carol",
+      "arn": "arn:aws:sts::777788889999:assumed-role/DBAdmin/carol",
+      "accountId": "777788889999",
+      "sessionContext": {
+        "sessionName": "carol",
+        "assumedRoleId": "AROA777788889999:carol"
+      }
+    },
+    "eventTime": "2026-12-27T21:02:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "203.0.113.12",
+    "userAgent": "aws-cli/2.17.0",
+    "requestParameters": {
+      "dbInstanceIdentifier": "orders-db",
+      "dbInstanceClass": "db.t3.micro",
+      "engine": "postgres",
+      "allocatedStorage": 20
+    },
+    "responseElements": {
+      "DBInstance": {
+        "DBInstanceIdentifier": "orders-db",
+        "DBInstanceClass": "db.t3.micro",
+        "Engine": "postgres",
+        "DBInstanceArn": "arn:aws:rds:us-west-2:777788889999:db:orders-db",
+        "DBInstanceStatus": "creating"
+      }
+    },
+    "eventID": "evt-createdbinstance-001",
+    "readOnly": false,
+    "eventType": "AWS API Call",
+    "recipientAccountId": "777788889999"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "account": "111122223333",
+  "region": "us-east-1",
+  "detail": {
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "accountId": "111122223333",
+      "sessionContext": { "sessionName": "alice" }
+    },
+    "responseElements": {
+      "instancesSet": { "items": [ { "instanceId": "i-0aaaa111bbbb2222c" } ] }
+    },
+    "eventID": "evt-asg-001"
+  }
+}

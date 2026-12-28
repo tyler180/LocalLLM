@@ -1,0 +1,82 @@
+./.gitignore
+./README.md
+./cmd/lambda/main.go
+./dist/tag-compliance.zip
+./fixtures/ebs_create_volume.json
+./fixtures/ec2_asg_managed.json
+./fixtures/ec2_failed_api.json
+./fixtures/ec2_run_instances_multi.json
+./fixtures/ec2_unsupported.json
+./fixtures/malformed.txt
+./fixtures/rds_create_db_instance.json
+./go.mod
+./go.sum
+./internal/awsclients/clients.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/tagging/tagging.go
+./internal/tagging/tagging_test.go
+./scripts/build.sh
+./terraform/examples/cross-account-role/.terraform.lock.hcl
+./terraform/examples/cross-account-role/main.tf
+./terraform/examples/handler/.terraform.lock.hcl
+./terraform/examples/handler/main.tf
+./terraform/module/.terraform.lock.hcl
+./terraform/module/main.tf
+./terraform/module/outputs.tf
+./terraform/module/variables.tf
+./terraform/module/versions.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance/cmd/lambda	[no test files]
+?   	tagcompliance/internal/awsclients	[no test files]
+ok  	tagcompliance/internal/config	1.089s
+ok  	tagcompliance/internal/events	1.089s
+ok  	tagcompliance/internal/processor	1.174s
+ok  	tagcompliance/internal/tagging	1.078s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/examples/cross-account-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/examples/cross-account-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/examples/handler terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/examples/handler terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/module terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series4-glimmer-high/terraform/module terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

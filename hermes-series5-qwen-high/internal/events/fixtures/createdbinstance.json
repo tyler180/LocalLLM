@@ -1,0 +1,44 @@
+{
+  "version": "0",
+  "id": "d8f9e0a1-3b4c-5d6e-7f8a-9b0c1d2e3f4a",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.rds",
+  "account": "333333333333",
+  "time": "2026-12-27T12:10:00Z",
+  "region": "us-west-2",
+  "detail": {
+    "eventVersion": "1.09",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROARDSEXAMPLE:session-2026",
+      "arn": "arn:aws:sts::333333333333:assumed-role/OrgAccountAccessRole/cloudformation",
+      "accountId": "333333333333",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROARDSEXAMPLE",
+          "arn": "arn:aws:iam::333333333333:role/OrgAccountAccessRole"
+        }
+      }
+    },
+    "eventTime": "2026-12-27T12:10:00Z",
+    "eventSource": "rds.amazonaws.com",
+    "eventName": "CreateDBInstance",
+    "awsRegion": "us-west-2",
+    "requestParameters": {
+      "dBInstanceClass": "db.t4g.micro",
+      "dBInstanceIdentifier": "orders-prod-01",
+      "engine": "postgres",
+      "tags": [
+        { "Key": "application", "Value": "orders" }
+      ]
+    },
+    "responseElements": {
+      "dBInstanceArn": "arn:aws:rds:us-west-2:333333333333:db:orders-prod-01",
+      "dBInstanceIdentifier": "orders-prod-01",
+      "dBInstanceStatus": "available",
+      "allocatedStorage": 20
+    },
+    "readOnly": false
+  }
+}

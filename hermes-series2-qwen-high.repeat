@@ -1,0 +1,9 @@
+ok  	github.com/example/tag-compliance-pipeline/cmd/lambda	1.197s
+ok  	github.com/example/tag-compliance-pipeline/internal/aws	1.111s
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.110s
+ok  	github.com/example/tag-compliance-pipeline/internal/dedup	1.135s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.110s
+ok  	github.com/example/tag-compliance-pipeline/internal/identity	1.097s
+ok  	github.com/example/tag-compliance-pipeline/internal/processor	1.249s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagging	1.097s
+exit=0

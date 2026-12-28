@@ -1,0 +1,21 @@
+{
+  "version": "0",
+  "id": "evt-0004-failed",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111111111111",
+  "detail": {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "IAMUser",
+      "arn": "arn:aws:iam::111111111111:user/bob",
+      "userName": "bob"
+    },
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "errorCode": "Client.UnauthorizedOperation",
+    "errorMessage": "You are not authorized to perform this operation.",
+    "eventID": "ct-evt-0004",
+    "readOnly": false
+  }
+}

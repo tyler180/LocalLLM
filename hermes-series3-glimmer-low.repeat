@@ -1,0 +1,7 @@
+?   	tagcompliance/cmd/tagcompliance	[no test files]
+?   	tagcompliance/internal/clients	[no test files]
+?   	tagcompliance/internal/config	[no test files]
+ok  	tagcompliance/internal/eventparse	1.094s
+ok  	tagcompliance/internal/handler	1.105s
+ok  	tagcompliance/internal/tagger	1.087s
+exit=0

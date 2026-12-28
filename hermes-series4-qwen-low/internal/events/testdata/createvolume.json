@@ -1,0 +1,33 @@
+{
+  "version": "0",
+  "id": "evt-0002-createvolume",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "222222222222",
+  "time": "2026-12-27T12:05:00Z",
+  "region": "eu-west-1",
+  "detail": {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE1234",
+      "arn": "arn:aws:iam::222222222222:user/alice",
+      "accountId": "222222222222",
+      "accessKeyId": "AKIAEXAMPLE",
+      "userName": "alice"
+    },
+    "eventTime": "2026-12-27T12:05:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "CreateVolume",
+    "awsRegion": "eu-west-1",
+    "requestParameters": {
+      "availabilityZone": "eu-west-1a",
+      "size": 100
+    },
+    "responseElements": {
+      "volumeId": "vol-0ccc3333ccc3333cc"
+    },
+    "eventID": "ct-evt-0002",
+    "readOnly": false
+  }
+}

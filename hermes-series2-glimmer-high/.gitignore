@@ -1,0 +1,9 @@
+# Local build / Terraform artifacts
+build/
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Go
+*.test

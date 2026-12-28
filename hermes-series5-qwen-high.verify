@@ -1,0 +1,89 @@
+./.gitignore
+./Makefile
+./README.md
+./build/bootstrap
+./build/tag-compliance-lambda.zip
+./cmd/tag-compliance-lambda/main.go
+./go.mod
+./go.sum
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/events/fixtures/createdbinstance.json
+./internal/events/fixtures/createvolume.json
+./internal/events/fixtures/malformed.txt
+./internal/events/fixtures/runinstances_failed.json
+./internal/events/fixtures/runinstances_multiple.json
+./internal/events/fixtures/unsupported_describeinstances.json
+./internal/logging/logging.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/remediation/aws.go
+./internal/remediation/aws_test.go
+./internal/remediation/tagger.go
+./internal/tags/tags.go
+./internal/tags/tags_test.go
+./terraform/examples/default/.terraform.lock.hcl
+./terraform/examples/default/main.tf
+./terraform/modules/tag-compliance-pipeline/.terraform.lock.hcl
+./terraform/modules/tag-compliance-pipeline/alarms.tf
+./terraform/modules/tag-compliance-pipeline/iam.tf
+./terraform/modules/tag-compliance-pipeline/lambda.tf
+./terraform/modules/tag-compliance-pipeline/main.tf
+./terraform/modules/tag-compliance-pipeline/outputs.tf
+./terraform/modules/tag-compliance-pipeline/variables.tf
+./terraform/modules/tag-compliance-pipeline/versions.tf
+./terraform/modules/tag-compliance-target-role/.terraform.lock.hcl
+./terraform/modules/tag-compliance-target-role/main.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.079s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.077s
+?   	github.com/example/tag-compliance-pipeline/internal/logging	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.160s
+ok  	github.com/example/tag-compliance-pipeline/internal/remediation	1.102s
+ok  	github.com/example/tag-compliance-pipeline/internal/tags	1.067s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/examples/default terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/examples/default terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/modules/tag-compliance-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/modules/tag-compliance-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/modules/tag-compliance-target-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-qwen-high/terraform/modules/tag-compliance-target-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

@@ -1,0 +1,42 @@
+{
+  "version": "0",
+  "id": "6f7a1c2e-0000-4000-8000-000000000001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111122223333",
+  "time": "2026-12-27T22:00:00Z",
+  "region": "us-east-1",
+  "resources": [
+    { "type": "AWS::EC2::Instance", "id": "arn:aws:ec2:us-east-1:111122223333:instance/i-0aaa111" },
+    { "type": "AWS::EC2::Instance", "id": "arn:aws:ec2:us-east-1:111122223333:instance/i-0bbb222" }
+  ],
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDAEXAMPLE",
+      "arn": "arn:aws:iam::111122223333:user/deploy-bot",
+      "accountId": "111122223333",
+      "userName": "deploy-bot"
+    },
+    "eventTime": "2026-12-27T22:00:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0 Python/3.11.6",
+    "recipientAccountId": "111122223333",
+    "eventID": "11111111-1111-4111-8111-111111111111",
+    "requestParameters": {
+      "instancesSet": { "items": [{ "instanceId": "i-0aaa111" }, { "instanceId": "i-0bbb222" }] },
+      "imageId": "ami-0123456789abcdef0",
+      "minCount": 2,
+      "maxCount": 2,
+      "instanceType": "t3.micro"
+    },
+    "responseElements": {
+      "instancesSet": { "items": [{ "instanceId": "i-0aaa111" }, { "instanceId": "i-0bbb222" }] },
+      "requestId": "req-111"
+    }
+  }
+}

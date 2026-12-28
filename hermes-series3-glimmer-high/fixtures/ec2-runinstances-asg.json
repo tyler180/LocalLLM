@@ -1,0 +1,50 @@
+{
+  "version": "1",
+  "id": "eb-envelope-runinstances-asg-001",
+  "detail-type": "AWS API Call via CloudTrail",
+  "source": "aws.ec2",
+  "account": "111122223333",
+  "time": "2026-12-27T20:10:00Z",
+  "region": "us-west-2",
+  "detail": {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "AWSService",
+      "principalId": "autoscaling.amazonaws.com",
+      "arn": "arn:aws:iam::111122223333:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling",
+      "accountId": "111122223333"
+    },
+    "eventTime": "2026-12-27T20:10:00Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "RunInstances",
+    "awsRegion": "us-west-2",
+    "sourceIPAddress": "aws-internal",
+    "userAgent": "aws-internal",
+    "requestParameters": {
+      "imageId": "ami-0123456789abcdef0",
+      "instanceType": "t3.micro",
+      "minCount": 1,
+      "maxCount": 1,
+      "dryRun": false
+    },
+    "responseElements": {
+      "instancesSet": {
+        "items": [
+          {
+            "instanceId": "i-0asg0000000000001",
+            "instanceType": "t3.micro",
+            "state": {"name": "pending"},
+            "tags": [
+              {"key": "aws:autoscaling:groupName", "value": "web-asg"},
+              {"key": "Name", "value": "web-asg-0abc"}
+            ]
+          }
+        ]
+      }
+    },
+    "recipientAccountId": "111122223333",
+    "eventID": "33333333-3333-3333-3333-333333333333",
+    "readOnly": false,
+    "eventType": "AwsApiCall"
+  }
+}

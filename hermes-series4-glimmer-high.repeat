@@ -1,0 +1,7 @@
+?   	tagcompliance/cmd/lambda	[no test files]
+?   	tagcompliance/internal/awsclients	[no test files]
+ok  	tagcompliance/internal/config	1.094s
+ok  	tagcompliance/internal/events	1.101s
+ok  	tagcompliance/internal/processor	1.563s
+ok  	tagcompliance/internal/tagging	1.088s
+exit=0

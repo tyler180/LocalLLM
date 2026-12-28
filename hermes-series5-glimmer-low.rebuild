@@ -1,0 +1,5 @@
+Built build/bootstrap.zip
+Archive:  build/bootstrap.zip
+    testing: bootstrap                OK
+No errors detected in compressed data of build/bootstrap.zip.
+build/bootstrap: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=u0YSPMq3tt5pfCq6yIe_/Z9Xm7XAAvQaVFjBURzwI/8mtSpE27g1_Qgoid_VwA/L0Nu2Pd2EN4KIZva8NS_, BuildID[sha1]=fd058ef7623ee92d92b7ffc486436854f23ada81, stripped

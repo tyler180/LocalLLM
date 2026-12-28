@@ -1,0 +1,135 @@
+./README.md
+./cmd/lambda/main.go
+./go.mod
+./go.sum
+./internal/tagcompliance/config.go
+./internal/tagcompliance/handler.go
+./internal/tagcompliance/handler_test.go
+./internal/tagcompliance/parse.go
+./internal/tagcompliance/sdk.go
+./scripts/build.sh
+./terraform/examples/basic/.terraform.lock.hcl
+./terraform/examples/basic/cross_account_role_policy.json
+./terraform/examples/basic/main.tf
+./terraform/modules/tag-compliance/main.tf
+./terraform/modules/tag-compliance/variables.tf
+./testdata/fixtures/createdbinstance.json
+./testdata/fixtures/createvolume.json
+./testdata/fixtures/runinstances.json
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance/cmd/lambda	[no test files]
+ok  	tagcompliance/internal/tagcompliance	1.235s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low/terraform/examples/basic terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low/terraform/examples/basic terraform validate -no-color
+
+Warning: Deprecated value used
+
+  with module.tag_compliance.aws_iam_policy.lambda,
+  on ../../modules/tag-compliance/main.tf line 79, in resource "aws_iam_policy" "lambda":
+  79:   policy = jsonencode({
+  80:     Version = "2012-10-17"
+  81:     Statement = [
+  82:       {
+  83:         Effect = "Allow"
+  84:         Action = [
+  85:           "logs:CreateLogGroup",
+  86:           "logs:CreateLogStream",
+  87:           "logs:PutLogEvents"
+  88:         ]
+  89:         Resource = "arn:aws:logs:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:log-group:/aws/lambda/${var.name_prefix}:*"
+  90:       },
+  91:       {
+  92:         Effect = "Allow"
+  93:         Action = [
+  94:           "sqs:ReceiveMessage",
+  95:           "sqs:DeleteMessage",
+  96:           "sqs:GetQueueAttributes"
+  97:         ]
+  98:         Resource = aws_sqs_queue.main.arn
+  99:       },
+ 100:       {
+ 101:         Effect   = "Allow"
+ 102:         Action   = ["sts:AssumeRole"]
+ 103:         Resource = distinct(values(var.roles))
+ 104:       }
+ 105:     ]
+ 106:   })
+
+  The deprecation originates from module.tag_compliance.data.aws_region.current.name
+
+name is deprecated. Use region instead.
+Success! The configuration is valid, but there were some validation warnings
+as shown above.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low/terraform/modules/tag-compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-series5-glimmer-low/terraform/modules/tag-compliance terraform validate -no-color
+
+Warning: Deprecated value used
+
+  with aws_iam_policy.lambda,
+  on main.tf line 79, in resource "aws_iam_policy" "lambda":
+  79:   policy = jsonencode({
+  80:     Version = "2012-10-17"
+  81:     Statement = [
+  82:       {
+  83:         Effect = "Allow"
+  84:         Action = [
+  85:           "logs:CreateLogGroup",
+  86:           "logs:CreateLogStream",
+  87:           "logs:PutLogEvents"
+  88:         ]
+  89:         Resource = "arn:aws:logs:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:log-group:/aws/lambda/${var.name_prefix}:*"
+  90:       },
+  91:       {
+  92:         Effect = "Allow"
+  93:         Action = [
+  94:           "sqs:ReceiveMessage",
+  95:           "sqs:DeleteMessage",
+  96:           "sqs:GetQueueAttributes"
+  97:         ]
+  98:         Resource = aws_sqs_queue.main.arn
+  99:       },
+ 100:       {
+ 101:         Effect   = "Allow"
+ 102:         Action   = ["sts:AssumeRole"]
+ 103:         Resource = distinct(values(var.roles))
+ 104:       }
+ 105:     ]
+ 106:   })
+
+  The deprecation originates from data.aws_region.current.name
+
+name is deprecated. Use region instead.
+Success! The configuration is valid, but there were some validation warnings
+as shown above.
+
+exit=0
+verify script exit=0
