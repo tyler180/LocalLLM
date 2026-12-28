@@ -1,0 +1,10 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-enforcer	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/awsapi	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.087s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.087s
+?   	github.com/example/tag-compliance-pipeline/internal/logging	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.457s
+ok  	github.com/example/tag-compliance-pipeline/internal/resolve	1.076s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagger	1.121s
+ok  	github.com/example/tag-compliance-pipeline/internal/tags	1.082s
+exit=0

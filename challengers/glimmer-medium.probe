@@ -1,0 +1,41 @@
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000005 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000007 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000001 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000003 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000009 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000008 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000004 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000010 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000002 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000006 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+    extra_limit_test.go:33: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000009 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000003 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000001 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000007 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000005 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000006 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000010 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000008 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000004 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000002 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+    extra_limit_test.go:33: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000009 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000003 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000005 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000007 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000001 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=3 kind=ec2-instance id=i-00000000000000008 account=111111111111 region=us-east-1 event_id=event3 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=1 kind=ec2-instance id=i-00000000000000004 account=111111111111 region=us-east-1 event_id=event1 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=0 kind=ec2-instance id=i-00000000000000002 account=111111111111 region=us-east-1 event_id=event0 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=2 kind=ec2-instance id=i-00000000000000006 account=111111111111 region=us-east-1 event_id=event2 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+2026/12/27 14:17:12 INFO tags applied message_id=4 kind=ec2-instance id=i-00000000000000010 account=111111111111 region=us-east-1 event_id=event4 dry_run=false applied="map[createdby:deploy-role environment:dev managedby:tag-compliance]"
+    extra_limit_test.go:33: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.16s)
+PASS
+ok  	tagpipeline/internal/processor	1.619s

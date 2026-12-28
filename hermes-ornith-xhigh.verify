@@ -1,0 +1,43 @@
+./cmd/tag-compliance/main.go
+./go.mod
+./go.sum
+./internal/caller/caller.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/ctevent/ctevent.go
+./internal/ctevent/ctevent_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/logx/logx.go
+./internal/model/types.go
+./internal/store/aws.go
+./internal/store/fake.go
+./internal/store/store.go
+./internal/tagger/tagger.go
+./internal/tagger/tagger_test.go
+./testdata/create_db_conflict.json
+./testdata/create_volume_missing_createdby.json
+./testdata/malformed.json
+./testdata/run_instances_asg_managed.json
+./testdata/run_instances_compliant.json
+./testdata/run_instances_crossaccount.json
+./testdata/run_instances_missing_managedby.json
+./testdata/run_instances_multi_missing_createdby.json
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-xhigh gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-xhigh go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-xhigh go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance/cmd/tag-compliance	[no test files]
+?   	github.com/example/tag-compliance/internal/caller	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.160s
+ok  	github.com/example/tag-compliance/internal/ctevent	1.164s
+ok  	github.com/example/tag-compliance/internal/handler	1.387s
+?   	github.com/example/tag-compliance/internal/logx	[no test files]
+?   	github.com/example/tag-compliance/internal/model	[no test files]
+?   	github.com/example/tag-compliance/internal/store	[no test files]
+ok  	github.com/example/tag-compliance/internal/tagger	1.110s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-xhigh terraform fmt -check -recursive
+exit=0
+verify script exit=0

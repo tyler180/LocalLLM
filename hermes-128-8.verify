@@ -1,0 +1,134 @@
+./.gitignore
+./Makefile
+./README.md
+./build/bootstrap
+./build/tag-enforcer
+./build/tag-enforcer.zip
+./cmd/tag-enforcer/main.go
+./go.mod
+./go.sum
+./internal/awsapi/awsapi.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/events/helpers_test.go
+./internal/logging/logging.go
+./internal/pipeline/dedup.go
+./internal/pipeline/dedup_test.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/resolve/resolve.go
+./internal/resolve/resolve_test.go
+./internal/tagger/tagger.go
+./internal/tagger/tagger_test.go
+./internal/tags/tags.go
+./internal/tags/tags_test.go
+./terraform/environments/example/.terraform.lock.hcl
+./terraform/environments/example/main.tf
+./terraform/modules/alarms/.terraform.lock.hcl
+./terraform/modules/alarms/main.tf
+./terraform/modules/alarms/versions.tf
+./terraform/modules/cross-account-role/.terraform.lock.hcl
+./terraform/modules/cross-account-role/main.tf
+./terraform/modules/cross-account-role/versions.tf
+./terraform/modules/event-rule/.terraform.lock.hcl
+./terraform/modules/event-rule/main.tf
+./terraform/modules/event-rule/versions.tf
+./terraform/modules/lambda/.terraform.lock.hcl
+./terraform/modules/lambda/main.tf
+./terraform/modules/lambda/versions.tf
+./terraform/modules/queue/.terraform.lock.hcl
+./terraform/modules/queue/main.tf
+./terraform/modules/queue/versions.tf
+./testdata/createdbinstance.json
+./testdata/createvolume.json
+./testdata/malformed.txt
+./testdata/runinstances-asg.json
+./testdata/runinstances-multi.json
+./testdata/runinstances-throttled.json
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8 gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8 go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8 go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-enforcer	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/awsapi	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.183s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.190s
+?   	github.com/example/tag-compliance-pipeline/internal/logging	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.263s
+ok  	github.com/example/tag-compliance-pipeline/internal/resolve	1.151s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagger	1.184s
+ok  	github.com/example/tag-compliance-pipeline/internal/tags	1.139s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8 terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/environments/example terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/environments/example terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/alarms terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/alarms terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/cross-account-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/cross-account-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/event-rule terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/event-rule terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/lambda terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/lambda terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/queue terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128-8/terraform/modules/queue terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0

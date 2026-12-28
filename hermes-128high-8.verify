@@ -1,0 +1,81 @@
+./.gitignore
+./README.md
+./build/stage/bootstrap
+./build/tag-compliance-lambda.zip
+./cmd/tag-compliance-lambda/main.go
+./go.mod
+./go.sum
+./internal/awsclient/awsclient.go
+./internal/awsclient/awsclient_test.go
+./internal/awsclient/resolver.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/pipeline/sink.go
+./internal/sqsadapter/sqsadapter.go
+./internal/sqsadapter/sqsadapter_test.go
+./internal/tagging/tagging.go
+./internal/tagging/tagging_test.go
+./scripts/package-lambda.sh
+./terraform/examples/multi-account/.terraform.lock.hcl
+./terraform/examples/multi-account/main.tf
+./terraform/modules/tag-compliance-pipeline/.terraform.lock.hcl
+./terraform/modules/tag-compliance-pipeline/alarms.tf
+./terraform/modules/tag-compliance-pipeline/events.tf
+./terraform/modules/tag-compliance-pipeline/lambda.tf
+./terraform/modules/tag-compliance-pipeline/main.tf
+./terraform/modules/tag-compliance-pipeline/outputs.tf
+./terraform/modules/tag-compliance-pipeline/queue.tf
+./terraform/modules/tag-compliance-pipeline/variables.tf
+./testdata/createdbinstance.json
+./testdata/createvolume_bare.json
+./testdata/failed_call.json
+./testdata/runinstances_asg.json
+./testdata/runinstances_multi.json
+./testdata/unknown_account.json
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8 gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8 go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8 go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance-lambda	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/awsclient	1.109s
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.100s
+ok  	github.com/example/tag-compliance-pipeline/internal/events	1.097s
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.105s
+ok  	github.com/example/tag-compliance-pipeline/internal/sqsadapter	1.137s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagging	1.098s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8 terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8/terraform/examples/multi-account terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 5.100.0 of hashicorp/aws from the dependency lock file
+- Reusing version 2.8.1 of hashicorp/archive from the dependency lock file
+- Using previously-installed hashicorp/aws v5.100.0
+- Using previously-installed hashicorp/archive v2.8.1
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8/terraform/examples/multi-account terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8/terraform/modules/tag-compliance-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 5.100.0 of hashicorp/aws from the dependency lock file
+- Reusing version 2.8.1 of hashicorp/archive from the dependency lock file
+- Using previously-installed hashicorp/aws v5.100.0
+- Using previously-installed hashicorp/archive v2.8.1
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-128high-8/terraform/modules/tag-compliance-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0

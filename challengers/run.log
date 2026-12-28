@@ -1,0 +1,25 @@
+Sun Dec 27 14:11:29 2026 hermes-glimmer-low load
+Sun Dec 27 14:11:59 2026 mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit {'thinks': True, 'efforts': ['low', 'medium', 'high', 'xhigh'], 'default': 'xhigh'} 131072
+Sun Dec 27 14:14:27 2026 hermes-glimmer-low 0
+Sun Dec 27 14:14:31 2026 hermes-glimmer-medium load
+Sun Dec 27 14:14:45 2026 mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit {'thinks': True, 'efforts': ['low', 'medium', 'high', 'xhigh'], 'default': 'xhigh'} 131072
+Sun Dec 27 14:17:05 2026 hermes-glimmer-medium 0
+Sun Dec 27 14:17:10 2026 hermes-glimmer-high load
+Sun Dec 27 14:17:14 2026 mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit {'thinks': True, 'efforts': ['low', 'medium', 'high', 'xhigh'], 'default': 'xhigh'} 131072
+Sun Dec 27 14:21:28 2026 hermes-glimmer-high 0
+Sun Dec 27 14:21:32 2026 hermes-glimmer-xhigh load
+Sun Dec 27 14:21:36 2026 mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit {'thinks': True, 'efforts': ['low', 'medium', 'high', 'xhigh'], 'default': 'xhigh'} 131072
+Sun Dec 27 14:31:07 2026 hermes-glimmer-xhigh 0
+Sun Dec 27 14:31:11 2026 hermes-ornith-low load
+Sun Dec 27 14:31:49 2026 ornith-ai/Ornith-1.5-122B-MLX-4bit {'thinks': True, 'efforts': [], 'default': None} 131072
+Sun Dec 27 14:40:20 2026 hermes-ornith-low 1
+Sun Dec 27 14:40:25 2026 hermes-ornith-medium load
+Sun Dec 27 14:40:34 2026 ornith-ai/Ornith-1.5-122B-MLX-4bit {'thinks': True, 'efforts': [], 'default': None} 131072
+Sun Dec 27 14:48:48 2026 hermes-ornith-medium 1
+Sun Dec 27 14:48:53 2026 hermes-ornith-high load
+Sun Dec 27 14:49:02 2026 ornith-ai/Ornith-1.5-122B-MLX-4bit {'thinks': True, 'efforts': [], 'default': None} 131072
+Sun Dec 27 14:56:13 2026 hermes-ornith-high 1
+Sun Dec 27 14:56:17 2026 hermes-ornith-xhigh load
+Sun Dec 27 14:56:26 2026 ornith-ai/Ornith-1.5-122B-MLX-4bit {'thinks': True, 'efforts': [], 'default': None} 131072
+Sun Dec 27 15:07:58 2026 hermes-ornith-xhigh 1
+Sun Dec 27 15:08:03 2026 restoring Qwen 64525

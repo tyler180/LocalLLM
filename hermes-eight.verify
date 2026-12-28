@@ -1,0 +1,32 @@
+./cmd/tag-pipeline/main.go
+./go.mod
+./go.sum
+./internal/events/events.go
+./internal/handler/handler.go
+./internal/policy/policy.go
+./internal/tagger/tagger.go
+/Users/tylermclean/local-llm/tag-trial/hermes-eight gofmt -l .
+cmd/tag-pipeline/main.go
+internal/events/events.go
+internal/handler/handler.go
+internal/policy/policy.go
+internal/tagger/tagger.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-eight go vet ./...
+# github.com/example/tag-compliance/cmd/tag-pipeline
+# [github.com/example/tag-compliance/cmd/tag-pipeline]
+vet: cmd/tag-pipeline/main.go:192:4: unknown field MessageWaitTimeSeconds in struct literal of type sqs.ReceiveMessageInput
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-eight go test -timeout 30s -count=1 -race ./...
+# github.com/example/tag-compliance/cmd/tag-pipeline
+cmd/tag-pipeline/main.go:192:4: unknown field MessageWaitTimeSeconds in struct literal of type sqs.ReceiveMessageInput
+cmd/tag-pipeline/main.go:193:27: cannot use aws.Int32(0) (value of type *int32) as int32 value in struct literal
+FAIL	github.com/example/tag-compliance/cmd/tag-pipeline [build failed]
+?   	github.com/example/tag-compliance/internal/events	[no test files]
+?   	github.com/example/tag-compliance/internal/handler	[no test files]
+?   	github.com/example/tag-compliance/internal/policy	[no test files]
+?   	github.com/example/tag-compliance/internal/tagger	[no test files]
+FAIL
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-eight terraform fmt -check -recursive
+exit=0

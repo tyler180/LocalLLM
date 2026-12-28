@@ -1,0 +1,97 @@
+./.gitignore
+./Makefile
+./README.md
+./bootstrap.zip
+./cmd/lambda/main.go
+./go.mod
+./go.sum
+./internal/apply/apply.go
+./internal/apply/apply_test.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/events/events.go
+./internal/events/events_test.go
+./internal/pipeline/pipeline.go
+./internal/pipeline/pipeline_test.go
+./internal/tags/tags.go
+./internal/tags/tags_test.go
+./scripts/build.sh
+./terraform/examples/basic/.terraform.lock.hcl
+./terraform/examples/basic/main.tf
+./terraform/modules/cross-account-tag-role/main.tf
+./terraform/modules/cross-account-tag-role/versions.tf
+./terraform/modules/tag-pipeline/main.tf
+./terraform/modules/tag-pipeline/outputs.tf
+./terraform/modules/tag-pipeline/versions.tf
+./testdata/fixtures/createdbinstance.json
+./testdata/fixtures/createvolume.json
+./testdata/fixtures/createvolume_no_resource.json
+./testdata/fixtures/malformed.json
+./testdata/fixtures/runinstances_asg_managed.json
+./testdata/fixtures/runinstances_two_instances.json
+/Users/tylermclean/local-llm/tag-trial/hermes-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low go test -timeout 30s -count=1 -race ./...
+?   	tagcompliance/pipeline/cmd/lambda	[no test files]
+ok  	tagcompliance/pipeline/internal/apply	1.110s
+ok  	tagcompliance/pipeline/internal/config	1.097s
+ok  	tagcompliance/pipeline/internal/events	1.106s
+ok  	tagcompliance/pipeline/internal/pipeline	1.186s
+ok  	tagcompliance/pipeline/internal/tags	1.099s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/examples/basic terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 2.8.1 of hashicorp/archive from the dependency lock file
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/archive v2.8.1
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/examples/basic terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/modules/cross-account-tag-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/modules/cross-account-tag-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/modules/tag-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/archive versions matching ">= 2.4.0"...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+- Installing hashicorp/archive v2.8.1...
+- Installed hashicorp/archive v2.8.1 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-low/terraform/modules/tag-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0

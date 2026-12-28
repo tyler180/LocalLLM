@@ -1,0 +1,74 @@
+./Makefile
+./README.md
+./build/bootstrap
+./build/lambda.zip
+./cmd/lambda/main.go
+./go.mod
+./go.sum
+./internal/awsclient/client.go
+./internal/handler/fixtures_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/tagging/engine.go
+./internal/tagging/fixtures_test.go
+./internal/tagging/parse.go
+./internal/tagging/tagging_test.go
+./internal/tagging/types.go
+./terraform/examples/complete/.terraform.lock.hcl
+./terraform/examples/complete/main.tf
+./terraform/modules/tag-pipeline/main.tf
+./terraform/modules/tag-pipeline/outputs.tf
+./terraform/modules/tag-pipeline/variables.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance-pipeline/cmd/lambda	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/awsclient	[no test files]
+2026/12/27 14:15:26 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:26 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:26 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:26 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=evt-111111111111-1 resource=i-good kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+--- FAIL: TestMixedBatchPartialFailureAndConcurrentDuplicates (0.00s)
+    handler_test.go:61: bad must fail: {BatchItemFailures:[]}
+FAIL
+FAIL	github.com/example/tag-compliance-pipeline/internal/handler	0.107s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagging	1.209s
+FAIL
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low/terraform/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low/terraform/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low/terraform/modules/tag-pipeline terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-low/terraform/modules/tag-pipeline terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

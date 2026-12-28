@@ -1,0 +1,14 @@
+var liveWrites,peakWrites,totalWrites atomic.Int32
+func trackWrite()func(){
+totalWrites.Add(1)
+x:=liveWrites.Add(1)
+for m:=peakWrites.Load();x>m&&!peakWrites.CompareAndSwap(m,x);m=peakWrites.Load(){}
+time.Sleep(80*time.Millisecond)
+return func(){liveWrites.Add(-1)}
+}
+func checkLimit(t *testing.T){
+t.Helper()
+defer peakWrites.Store(0);defer totalWrites.Store(0)
+t.Logf("peak=%d total=%d",peakWrites.Load(),totalWrites.Load())
+if peakWrites.Load()>5||totalWrites.Load()!=10{t.Error("expected 10 writes and at most 5 in flight")}
+}

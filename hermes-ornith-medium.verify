@@ -1,0 +1,49 @@
+./cmd/tag-compliance/main.go
+./fixtures/ebs_create_volume.json
+./fixtures/ec2_run_instances_multi.json
+./fixtures/ec2_run_instances_single.json
+./fixtures/malformed.json
+./fixtures/rds_create_db_instance.json
+./fixtures/sqs_batch.json
+./fixtures/ssm_describe_instances_readonly.json
+./go.mod
+./go.sum
+./internal/awssvc/client.go
+./internal/awssvc/client_test.go
+./internal/compliance/batch.go
+./internal/compliance/batch_test.go
+./internal/compliance/engine.go
+./internal/compliance/engine_test.go
+./internal/compliance/tagdiff.go
+./internal/event/event.go
+./internal/event/event_test.go
+./internal/logging/log.go
+./internal/model/model.go
+./internal/policy/policy.go
+./internal/policy/policy_test.go
+./terraform/modules/tag_compliance/variables.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium go test -timeout 30s -count=1 -race ./...
+?   	github.com/tylermclean/tag-compliance/cmd/tag-compliance	[no test files]
+ok  	github.com/tylermclean/tag-compliance/internal/awssvc	1.089s
+ok  	github.com/tylermclean/tag-compliance/internal/compliance	1.093s
+ok  	github.com/tylermclean/tag-compliance/internal/event	1.063s
+?   	github.com/tylermclean/tag-compliance/internal/logging	[no test files]
+?   	github.com/tylermclean/tag-compliance/internal/model	[no test files]
+ok  	github.com/tylermclean/tag-compliance/internal/policy	1.064s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium/terraform/modules/tag_compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-medium/terraform/modules/tag_compliance terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

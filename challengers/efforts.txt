@@ -1,0 +1,10 @@
+mlx-community--Muse-Glimmer-1.5-30B-MLX-4bit 1ede117ae1ba2dc0b9fa8bc840bf5bd809d6b607
+low 802 4fe005f7c43a4521a5a9
+medium 803 adafaed10b7baaeaa4f2
+high 804 f861ee3e452f9c663814
+xhigh 804 56ba2510fb74bd1b4d35
+ornith-ai--Ornith-1.5-122B-MLX-4bit 06a57aba4fbae218efc9716bcdf7d6b3035331c8
+low 128 3ddfd564ef42a063cb0f
+medium 128 3ddfd564ef42a063cb0f
+high 128 3ddfd564ef42a063cb0f
+xhigh 128 3ddfd564ef42a063cb0f

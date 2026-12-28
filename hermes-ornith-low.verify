@@ -1,0 +1,95 @@
+./cmd/lambda/main.go
+./cmd/tagcompliance/main.go
+./fixtures/ebs-create-volume.json
+./fixtures/ec2-run-instances-assumed-role.json
+./fixtures/ec2-run-instances-autoscaling.json
+./fixtures/rds-create-db-instance.json
+./go.mod
+./go.sum
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/ctevent/event.go
+./internal/ctevent/event_test.go
+./internal/handler/handler.go
+./internal/logging/logging.go
+./internal/plan/plan.go
+./internal/plan/plan_test.go
+./internal/processor/dedupe.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/tagger/factory.go
+./internal/tagger/tagger.go
+./internal/taggertest/fake.go
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-low gofmt -l .
+internal/processor/processor_test.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-low go vet ./...
+# github.com/example/tag-compliance/internal/processor
+# [github.com/example/tag-compliance/internal/processor]
+vet: internal/processor/processor_test.go:72:62: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want (io.Writer, *slog.HandlerOptions)
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-low go test -timeout 30s -count=1 -race ./...
+# github.com/example/tag-compliance/internal/processor [github.com/example/tag-compliance/internal/processor.test]
+internal/processor/processor_test.go:72:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:103:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:122:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:139:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:158:33: missing key in map literal
+internal/processor/processor_test.go:159:37: missing key in map literal
+internal/processor/processor_test.go:160:36: missing key in map literal
+internal/processor/processor_test.go:161:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:206:36: missing key in map literal
+internal/processor/processor_test.go:207:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:207:42: too many errors
+?   	github.com/example/tag-compliance/cmd/lambda	[no test files]
+?   	github.com/example/tag-compliance/cmd/tagcompliance	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.150s
+--- FAIL: TestParseCreateVolume (0.00s)
+    event_test.go:40: Parse error: CreateVolume responseElements: unexpected end of JSON input
+--- FAIL: TestParseCreateDBInstance (0.00s)
+    event_test.go:53: Parse error: CreateDBInstance responseElements: unexpected end of JSON input
+--- FAIL: TestCreatedBy (0.00s)
+    --- FAIL: TestCreatedBy/assumed-role_verbatim (0.00s)
+        event_test.go:94: Parse error: RunInstances responseElements: unexpected end of JSON input
+    --- FAIL: TestCreatedBy/assumed-role_reconstructed (0.00s)
+        event_test.go:94: Parse error: RunInstances responseElements: unexpected end of JSON input
+    --- FAIL: TestCreatedBy/iam_user (0.00s)
+        event_test.go:94: Parse error: RunInstances responseElements: unexpected end of JSON input
+    --- FAIL: TestCreatedBy/empty_identity (0.00s)
+        event_test.go:94: Parse error: RunInstances responseElements: unexpected end of JSON input
+--- FAIL: TestIsAutoScalingCaller (0.00s)
+    event_test.go:108: expected Auto Scaling detection
+FAIL
+FAIL	github.com/example/tag-compliance/internal/ctevent	0.145s
+?   	github.com/example/tag-compliance/internal/handler	[no test files]
+?   	github.com/example/tag-compliance/internal/logging	[no test files]
+--- FAIL: TestPlanDesiredTags (0.00s)
+    plan_test.go:36: Plan error: could not derive createdby from caller for instance i-1
+--- FAIL: TestPlanPreserveExistingNonManaged (0.00s)
+    plan_test.go:60: Plan error: could not derive createdby from caller for instance i-1
+--- FAIL: TestPlanConflict (0.00s)
+    plan_test.go:80: Plan error: could not derive createdby from caller for instance i-1
+FAIL
+FAIL	github.com/example/tag-compliance/internal/plan	0.135s
+FAIL	github.com/example/tag-compliance/internal/processor [build failed]
+?   	github.com/example/tag-compliance/internal/tagger	[no test files]
+?   	github.com/example/tag-compliance/internal/taggertest	[no test files]
+FAIL
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-low terraform fmt -check -recursive
+exit=0
+verify script exit=0

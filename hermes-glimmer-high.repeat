@@ -1,0 +1,7 @@
+?   	example.com/tagcompliance/cmd/lambda	[no test files]
+?   	example.com/tagcompliance/internal/awsclient	[no test files]
+ok  	example.com/tagcompliance/internal/config	1.081s
+ok  	example.com/tagcompliance/internal/event	1.086s
+ok  	example.com/tagcompliance/internal/handler	1.099s
+ok  	example.com/tagcompliance/internal/retry	1.075s
+exit=0

@@ -1,0 +1,43 @@
+./cmd/tag-compliance/main.go
+./fixtures/autoscaling_managed.json
+./fixtures/createdbinstance.json
+./fixtures/createvolume.json
+./fixtures/malformed.txt
+./fixtures/runinstances_multi.json
+./fixtures/runinstances_single.json
+./go.mod
+./go.sum
+./internal/awsclient/awsclient.go
+./internal/awsclient/fake.go
+./internal/config/config.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/model/model.go
+./internal/tagger/tagger.go
+./internal/tagger/tagger_test.go
+./internal/testsupport/testsupport.go
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-high gofmt -l .
+internal/awsclient/awsclient.go
+internal/awsclient/fake.go
+internal/handler/handler_test.go
+internal/model/model.go
+internal/tagger/tagger_test.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-high go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-high go test -timeout 30s -count=1 -race ./...
+?   	github.com/nousresearch/tag-compliance/cmd/tag-compliance	[no test files]
+?   	github.com/nousresearch/tag-compliance/internal/awsclient	[no test files]
+?   	github.com/nousresearch/tag-compliance/internal/config	[no test files]
+--- FAIL: TestHandleConcurrentDuplicateDelivery (0.00s)
+    handler_test.go:157: want 25 applied writes, got 1
+FAIL
+FAIL	github.com/nousresearch/tag-compliance/internal/handler	0.953s
+?   	github.com/nousresearch/tag-compliance/internal/model	[no test files]
+ok  	github.com/nousresearch/tag-compliance/internal/tagger	1.140s
+?   	github.com/nousresearch/tag-compliance/internal/testsupport	[no test files]
+FAIL
+exit=1
+/Users/tylermclean/local-llm/tag-trial/hermes-ornith-high terraform fmt -check -recursive
+exit=0
+verify script exit=0

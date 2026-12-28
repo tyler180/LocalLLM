@@ -1,0 +1,93 @@
+./.gitignore
+./Makefile
+./README.md
+./cmd/tagcompliance/main.go
+./examples/basic/.terraform.lock.hcl
+./examples/basic/main.tf
+./examples/basic/outputs.tf
+./examples/basic/terraform.tfvars.example
+./examples/basic/variables.tf
+./fixtures/cloudtrail_error.json
+./fixtures/ebs_create_volume.json
+./fixtures/ec2_assumed_role.json
+./fixtures/ec2_autoscaling_caller.json
+./fixtures/ec2_run_instances_multi.json
+./fixtures/malformed.json
+./fixtures/rds_create_db_instance.json
+./fixtures/unknown_event.json
+./go.mod
+./go.sum
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/eventparse/eventparse.go
+./internal/eventparse/eventparse_test.go
+./internal/handler/handler.go
+./internal/handler/handler_test.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/retry/retry.go
+./internal/retry/retry_test.go
+./internal/tagclient/tagclient.go
+./internal/tagclient/tagclient_test.go
+./scripts/build.sh
+./terraform/modules/cross-account-role/.terraform.lock.hcl
+./terraform/modules/cross-account-role/main.tf
+./terraform/modules/cross-account-role/outputs.tf
+./terraform/modules/cross-account-role/variables.tf
+./terraform/modules/cross-account-role/versions.tf
+./terraform/modules/tag-compliance/.terraform.lock.hcl
+./terraform/modules/tag-compliance/main.tf
+./terraform/modules/tag-compliance/outputs.tf
+./terraform/modules/tag-compliance/variables.tf
+./terraform/modules/tag-compliance/versions.tf
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh go test -timeout 30s -count=1 -race ./...
+?   	github.com/example/tag-compliance/cmd/tagcompliance	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.121s
+ok  	github.com/example/tag-compliance/internal/eventparse	1.127s
+ok  	github.com/example/tag-compliance/internal/handler	1.094s
+ok  	github.com/example/tag-compliance/internal/processor	1.453s
+ok  	github.com/example/tag-compliance/internal/retry	1.065s
+ok  	github.com/example/tag-compliance/internal/tagclient	1.092s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/examples/basic terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/examples/basic terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/terraform/modules/cross-account-role terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/terraform/modules/cross-account-role terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/terraform/modules/tag-compliance terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-xhigh/terraform/modules/tag-compliance terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

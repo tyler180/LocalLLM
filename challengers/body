@@ -1,0 +1,4 @@
+func multiBody(t *testing.T,i int)string{
+base,err:=os.ReadFile(os.Getenv("BENCH_FIXTURE"));if err!=nil{t.Fatal(err)}
+return strings.NewReplacer("evt-ec2-multi-001",fmt.Sprintf("event%d",i),"eb-11111111-2222-3333-4444-555555555555",fmt.Sprintf("ev%d",i),"i-0aaa1111111111111",fmt.Sprintf("i-%017d",2*i+1),"i-0bbb2222222222222",fmt.Sprintf("i-%017d",2*i+2)).Replace(string(base))
+}

@@ -1,0 +1,11 @@
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+PASS
+ok  	github.com/example/tag-compliance-pipeline/internal/processor	1.694s

@@ -1,0 +1,41 @@
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000003 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000005 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000001 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000004 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000006 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000009 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000002 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000007 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000010 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000008 kind=ec2 action=tagged conflicts=[]
+    extra_limit_test.go:38: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000007 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000009 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000003 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000008 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000010 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000001 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000005 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000004 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000002 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000006 kind=ec2 action=tagged conflicts=[]
+    extra_limit_test.go:38: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.16s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000009 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000003 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000005 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event1 resource=i-00000000000000004 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000001 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event4 resource=i-00000000000000010 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000007 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event0 resource=i-00000000000000002 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event2 resource=i-00000000000000006 kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:26 INFO result event_id=event3 resource=i-00000000000000008 kind=ec2 action=tagged conflicts=[]
+    extra_limit_test.go:38: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+PASS
+ok  	github.com/example/tag-compliance-pipeline/internal/handler	1.637s

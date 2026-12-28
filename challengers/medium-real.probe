@@ -1,0 +1,15 @@
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:34: peak=0 total=0
+    extra_limit_test.go:34: expected 10 writes and at most 5 in flight
+--- FAIL: TestCrossMessageLimit (0.00s)
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:34: peak=0 total=0
+    extra_limit_test.go:34: expected 10 writes and at most 5 in flight
+--- FAIL: TestCrossMessageLimit (0.00s)
+=== RUN   TestCrossMessageLimit
+    extra_limit_test.go:34: peak=0 total=0
+    extra_limit_test.go:34: expected 10 writes and at most 5 in flight
+--- FAIL: TestCrossMessageLimit (0.00s)
+FAIL
+FAIL	tagpipeline/internal/processor	0.148s
+FAIL

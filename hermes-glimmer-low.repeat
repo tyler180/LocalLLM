@@ -1,0 +1,45 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/lambda	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/awsclient	[no test files]
+2026/12/27 14:15:36 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource=i-good kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+--- FAIL: TestMixedBatchPartialFailureAndConcurrentDuplicates (0.00s)
+    handler_test.go:61: bad must fail: {BatchItemFailures:[]}
+2026/12/27 14:15:36 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource=i-good kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+--- FAIL: TestMixedBatchPartialFailureAndConcurrentDuplicates (0.00s)
+    handler_test.go:61: bad must fail: {BatchItemFailures:[]}
+2026/12/27 14:15:36 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource=i-good kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+--- FAIL: TestMixedBatchPartialFailureAndConcurrentDuplicates (0.00s)
+    handler_test.go:61: bad must fail: {BatchItemFailures:[]}
+2026/12/27 14:15:36 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource=i-bad kind=ec2 action=error conflicts=[]
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 WARN malformed_message message_id=m-malformed err="malformed message: envelope: invalid character 'b' looking for beginning of object key string"
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource=i-good kind=ec2 action=tagged conflicts=[]
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+2026/12/27 14:15:36 INFO duplicate_event event_id=evt-111111111111-1
+2026/12/27 14:15:36 INFO result event_id=evt-111111111111-1 resource="" kind="" action=duplicate conflicts=[]
+--- FAIL: TestMixedBatchPartialFailureAndConcurrentDuplicates (0.00s)
+    handler_test.go:61: bad must fail: {BatchItemFailures:[]}
+FAIL
+FAIL	github.com/example/tag-compliance-pipeline/internal/handler	0.094s
+ok  	github.com/example/tag-compliance-pipeline/internal/tagging	1.608s
+FAIL
+exit=1

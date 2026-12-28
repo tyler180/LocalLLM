@@ -1,0 +1,41 @@
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000001 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000009 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000005 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000007 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000003 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000006 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000008 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000004 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000002 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000010 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+    extra_limit_test.go:40: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.16s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000007 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000005 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000009 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000001 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000003 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000004 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000010 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000006 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000008 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000002 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+    extra_limit_test.go:40: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000003 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000005 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000007 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000009 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000001 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=3 event_id=event3 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000008 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=1 event_id=event1 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000004 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=4 event_id=event4 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000010 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=0 event_id=event0 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000002 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+2026/12/27 14:31:55 INFO applied tag changes message_id=2 event_id=event2 account=111111111111 region=us-east-1 resource_type=ec2-instance resource_id=i-00000000000000006 event_name=RunInstances changes="map[createdby:alice environment:dev managedby:pipeline]"
+    extra_limit_test.go:40: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+PASS
+ok  	github.com/example/tag-compliance/internal/processor	1.636s

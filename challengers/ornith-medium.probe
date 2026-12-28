@@ -1,0 +1,41 @@
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:49:05 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000009 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000003 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000005 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000010 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000001 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000006 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000004 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000002 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000007 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000008 outcome=tagged reason="applied 3 tag(s)"
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:49:05 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000001 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000005 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000003 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000007 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000006 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000004 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000009 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000008 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000002 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:05 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000010 outcome=tagged reason="applied 3 tag(s)"
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+=== RUN   TestCrossMessageLimit
+2026/12/27 14:49:06 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000007 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000001 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000009 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=3 ref=ec2-instance:us-east-1:i-00000000000000008 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000003 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=4 ref=ec2-instance:us-east-1:i-00000000000000010 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000005 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=1 ref=ec2-instance:us-east-1:i-00000000000000004 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=2 ref=ec2-instance:us-east-1:i-00000000000000006 outcome=tagged reason="applied 3 tag(s)"
+2026/12/27 14:49:06 INFO decision messageID=0 ref=ec2-instance:us-east-1:i-00000000000000002 outcome=tagged reason="applied 3 tag(s)"
+    extra_limit_test.go:36: peak=5 total=10
+--- PASS: TestCrossMessageLimit (0.17s)
+PASS
+ok  	github.com/tylermclean/tag-compliance/internal/compliance	1.636s

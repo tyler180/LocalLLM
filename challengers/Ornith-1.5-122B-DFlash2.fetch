@@ -1,0 +1,3 @@
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:00,  5.74it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00,  7.24it/s]Fetching 6 files: 100%|██████████| 6/6 [00:04<00:00,  1.13it/s]Fetching 6 files: 100%|██████████| 6/6 [00:04<00:00,  1.40it/s]
+[32m✓ Downloaded[0m
+  path: /Users/tylermclean/.cache/huggingface/hub/models--incoai--Ornith-1.5-122B-DFlash2/snapshots/6668257f793cb89aa5ac8adf1efdcf106fc62d74

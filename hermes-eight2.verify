@@ -1,0 +1,48 @@
+./.git/HEAD
+./.git/config
+./.git/description
+./.git/hooks/applypatch-msg.sample
+./.git/hooks/commit-msg.sample
+./.git/hooks/fsmonitor-watchman.sample
+./.git/hooks/post-update.sample
+./.git/hooks/pre-applypatch.sample
+./.git/hooks/pre-commit.sample
+./.git/hooks/pre-merge-commit.sample
+./.git/hooks/pre-push.sample
+./.git/hooks/pre-rebase.sample
+./.git/hooks/pre-receive.sample
+./.git/hooks/prepare-commit-msg.sample
+./.git/hooks/push-to-checkout.sample
+./.git/hooks/sendemail-validate.sample
+./.git/hooks/update.sample
+./.git/info/exclude
+./cmd/tag-compliance-lambda/main.go
+./go.mod
+./go.sum
+./internal/config/config.go
+./internal/consumer/clients.go
+./internal/consumer/handler.go
+./internal/events/events.go
+./internal/logging/logging.go
+./internal/policy/policy.go
+/Users/tylermclean/local-llm/tag-trial/hermes-eight2 gofmt -l .
+cmd/tag-compliance-lambda/main.go
+internal/config/config.go
+internal/consumer/clients.go
+internal/consumer/handler.go
+internal/events/events.go
+internal/logging/logging.go
+internal/policy/policy.go
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-eight2 go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-eight2 go test -timeout 30s -count=1 -race ./...
+?   	example.com/tagcompliance/cmd/tag-compliance-lambda	[no test files]
+?   	example.com/tagcompliance/internal/config	[no test files]
+?   	example.com/tagcompliance/internal/consumer	[no test files]
+?   	example.com/tagcompliance/internal/events	[no test files]
+?   	example.com/tagcompliance/internal/logging	[no test files]
+?   	example.com/tagcompliance/internal/policy	[no test files]
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-eight2 terraform fmt -check -recursive
+exit=0

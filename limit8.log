@@ -1,0 +1,15 @@
+=== RUN   TestCrossMessageLimit
+    limit_test.go:28: peak concurrent ApplyTags calls = 10
+    limit_test.go:30: exceeded 5
+--- FAIL: TestCrossMessageLimit (0.25s)
+=== RUN   TestCrossMessageLimit
+    limit_test.go:28: peak concurrent ApplyTags calls = 10
+    limit_test.go:30: exceeded 5
+--- FAIL: TestCrossMessageLimit (0.25s)
+=== RUN   TestCrossMessageLimit
+    limit_test.go:28: peak concurrent ApplyTags calls = 10
+    limit_test.go:30: exceeded 5
+--- FAIL: TestCrossMessageLimit (0.25s)
+FAIL
+FAIL	github.com/example/tag-compliance-pipeline/internal/pipeline	0.897s
+FAIL

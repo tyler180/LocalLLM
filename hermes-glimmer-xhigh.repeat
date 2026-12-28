@@ -1,0 +1,8 @@
+?   	github.com/example/tag-compliance/cmd/tagcompliance	[no test files]
+ok  	github.com/example/tag-compliance/internal/config	1.090s
+ok  	github.com/example/tag-compliance/internal/eventparse	1.092s
+ok  	github.com/example/tag-compliance/internal/handler	1.112s
+ok  	github.com/example/tag-compliance/internal/processor	2.935s
+ok  	github.com/example/tag-compliance/internal/retry	1.096s
+ok  	github.com/example/tag-compliance/internal/tagclient	1.113s
+exit=0

@@ -1,0 +1,11 @@
+=== RUN   TestCrossMessageLimit
+    limit_test.go:51: peak concurrent CreateTags calls = 5, total = 10
+--- PASS: TestCrossMessageLimit (0.21s)
+=== RUN   TestCrossMessageLimit
+    limit_test.go:51: peak concurrent CreateTags calls = 5, total = 10
+--- PASS: TestCrossMessageLimit (0.21s)
+=== RUN   TestCrossMessageLimit
+    limit_test.go:51: peak concurrent CreateTags calls = 5, total = 10
+--- PASS: TestCrossMessageLimit (0.21s)
+PASS
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.831s

@@ -1,0 +1,90 @@
+./.gitignore
+./README.md
+./bin/bootstrap
+./cmd/lambda/main.go
+./examples/complete/.terraform.lock.hcl
+./examples/complete/main.tf
+./go.mod
+./go.sum
+./internal/awsclient/client.go
+./internal/config/config.go
+./internal/config/config_test.go
+./internal/eventparse/event.go
+./internal/eventparse/event_test.go
+./internal/processor/processor.go
+./internal/processor/processor_test.go
+./internal/tagging/tagging.go
+./internal/tagging/tagging_test.go
+./lambda.zip
+./scripts/build.sh
+./terraform/modules/hub/alarms.tf
+./terraform/modules/hub/main.tf
+./terraform/modules/hub/outputs.tf
+./terraform/modules/hub/variables.tf
+./terraform/modules/source/main.tf
+./terraform/modules/source/outputs.tf
+./testdata/fixtures/create_db_instance.json
+./testdata/fixtures/create_volume_iam_user.json
+./testdata/fixtures/run_instances_assumed_role.json
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium gofmt -l .
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium go vet ./...
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium go test -timeout 30s -count=1 -race ./...
+?   	tagpipeline/cmd/lambda	[no test files]
+?   	tagpipeline/internal/awsclient	[no test files]
+ok  	tagpipeline/internal/config	1.079s
+ok  	tagpipeline/internal/eventparse	1.073s
+ok  	tagpipeline/internal/processor	1.085s
+ok  	tagpipeline/internal/tagging	1.068s
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium terraform fmt -check -recursive
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/examples/complete terraform init -input=false -backend=false -no-color
+Initializing modules...
+
+Initializing provider plugins...
+- Reusing version 6.75.0 of hashicorp/aws from the dependency lock file
+- Using previously-installed hashicorp/aws v6.75.0
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/examples/complete terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/terraform/modules/hub terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/terraform/modules/hub terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/terraform/modules/source terraform init -input=false -backend=false -no-color
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching ">= 5.0.0"...
+- Installing hashicorp/aws v6.75.0...
+- Installed hashicorp/aws v6.75.0 (signed by HashiCorp)
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+exit=0
+/Users/tylermclean/local-llm/tag-trial/hermes-glimmer-medium/terraform/modules/source terraform validate -no-color
+Success! The configuration is valid.
+
+exit=0
+verify script exit=0

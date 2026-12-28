@@ -1,0 +1,26 @@
+# github.com/example/tag-compliance/internal/processor [github.com/example/tag-compliance/internal/processor.test]
+internal/processor/processor_test.go:72:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:103:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:122:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:139:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:158:33: missing key in map literal
+internal/processor/processor_test.go:159:37: missing key in map literal
+internal/processor/processor_test.go:160:36: missing key in map literal
+internal/processor/processor_test.go:161:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:206:36: missing key in map literal
+internal/processor/processor_test.go:207:42: not enough arguments in call to slog.NewTextHandler
+	have ()
+	want ("io".Writer, *slog.HandlerOptions)
+internal/processor/processor_test.go:207:42: too many errors
+FAIL	github.com/example/tag-compliance/internal/processor [build failed]
+FAIL

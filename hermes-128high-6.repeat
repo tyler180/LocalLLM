@@ -1,0 +1,6 @@
+?   	github.com/example/tag-compliance-pipeline/cmd/tag-compliance	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/config	1.078s
+?   	github.com/example/tag-compliance-pipeline/internal/logx	[no test files]
+?   	github.com/example/tag-compliance-pipeline/internal/model	[no test files]
+ok  	github.com/example/tag-compliance-pipeline/internal/pipeline	1.937s
+exit=0
